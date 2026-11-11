@@ -14,9 +14,11 @@ Long-form write-ups of the larger cases are on Substack and linked from each cas
 
 ## Reading a case
 
-Its scope says what it can prove: operator-scope evidence can link infrastructure to the same operator; kit-scope evidence can only say two things run the same software; context evidence supports but never links.
+Operator-scope evidence can link infrastructure to the same operator, kit-scope evidence can only say two things run the same software, and context evidence supports a claim without linking anything.
 
-Indicators are published only from cases I have decided, after sandbox verification where a package or page was involved. Verification bundles are kept privately; their SHA-256 hashes are published with the case so an artefact can be requested and checked.
+An operator-level link is never created automatically. It needs accepted operator-scope evidence behind it, and only I can assert one.
+
+Indicators are published only from cases I have decided, after sandbox verification where a package or page was involved. Verification bundles are kept privately, and their SHA-256 hashes are published with the case so an artefact can be requested and checked.
 
 ## Using the feed
 
