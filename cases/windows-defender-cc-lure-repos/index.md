@@ -6,17 +6,29 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/windows-defender
 
 ## Summary
 
-GitHub accounts created on a handful of days in June, August and September 2026 each got one placeholder repository and were then left alone. From 2026-10-01 at the latest those accounts began carrying a lure: a README dressed as a free, "pre-activated" copy of commercial software that tells the reader to paste one command. 354 lure repositories are known.
+Someone looking for a free copy of paid software finds a GitHub repository that appears to offer it. The README is dressed as a "pre-activated" release and tells the reader to paste one command. That command is written to download and run a script from one of the delivery hosts listed in this case. On the hosts where the chain was run here, it ends in a program built to steal data, although it was never observed stealing anything. This case lists the repositories carrying that lure and the hosts behind them.
 
-The lures use two groups of delivery hosts, and what this case says about the stealer applies to the first group only. For `devtools8[.]lol` (with `toolget2[.]lol`) and `quickrun31[.]cc` the chain was run end to end in a public Windows sandbox: a loader script, a password-protected RAR archive and an unpacker, then the program inside. For `ps-ps[.]cc`, `power-shell[.]cc`, `git-software[.]cc` and `windows-defender[.]cc` the scripts were never retrieved here and the hosts served nothing or no longer resolved on 2026-11-20. Other researchers report a different chain for `git-software[.]cc` (HiLleywyn/ward) and for an earlier host with the same script path (Zero-winter, 2026-09-04); what these lures deliver was not verified. `monolit[.]sbs` takes its archive from a file-sharing link and was not run on Windows.
+## What the victim runs
 
-The program is an information stealer with a download-and-run task feature. It exited within seconds in the sandbox. Its unpacked code was read statically: it checks for virtual machines, analysis tools and ten interface languages, and it is built to take browser data, wallets, password-manager and messenger data and developer secrets. It was never observed stealing anything. It decrypts its server address, `meta3[.]grovestack[.]one:443`, from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. The server was never contacted. A second build, delivered from `quickrun31[.]cc` on 2026-11-20, has its own key, page and contract and decrypts its server address to `log[.]travelvault[.]today:443`. That server was never contacted either.
-
-The contract was created by a wallet that has created contracts since 2026-10-08. That all of them are resolvers of this kind is an inference; only three are tied to a malware build (the two builds here and the sibling build). A sibling build from the same download host was analysed first by Ethan Kawley ([Ethan-Ka/toolget2-malware-analysis](https://github.com/Ethan-Ka/toolget2-malware-analysis), 2026-11-03); its contract comes from the same wallet, and its server is listed below as his finding. Much of the reported behaviour overlaps Elastic Security Labs' description of REVSTEALER, with differences, and Elastic's detection rule does not match this sample, so the family is an inference.
+On the Windows hosts tested here, the pasted command fetched a PowerShell loader script. For `devtools8[.]lol` (with `toolget2[.]lol`) and for `quickrun31[.]cc` the chain was run end to end in a public Windows sandbox. The chain went from the loader to a password-protected archive and an unpacker, and then to the program inside. For `ps-ps[.]cc`, `power-shell[.]cc`, `git-software[.]cc` and `windows-defender[.]cc` the scripts were never retrieved here, so what those lures deliver was not verified. Those hosts served nothing or no longer resolved on 2026-11-20. Other researchers report a different chain for `git-software[.]cc` (HiLleywyn/ward) and for an earlier host with the same script path (Zero-winter, 2026-09-04). `monolit[.]sbs` takes its archive from a file-sharing link and was not run on Windows.
 
 Three lures from 2026-11-17 also carry a macOS command for `appget29[.]tools`. In a public macOS sandbox the file it downloads profiled the machine and showed a fake "System Settings" password prompt. Its family and what it takes afterwards are not known.
 
-Accounts of the same make were also seen carrying a different lure kit on other hosts. The shape or batch of an account therefore does not show whose lure a repository holds; the host in the command does.
+## What the program does
+
+What this section says applies only to the hosts whose chain was run. The program is an information stealer that can also download and run further tasks. It exited within seconds in the sandbox and was never observed stealing anything. What it is built to do was read statically from its unpacked code. The unpacked code checks for virtual machines, analysis tools and ten interface languages. It is built to take browser data, wallets, password-manager and messenger data and developer secrets. It decrypts its server address from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. For the first build that address is `meta3[.]grovestack[.]one:443`, and the server was never contacted.
+
+A second build, delivered from `quickrun31[.]cc` on 2026-11-20, has its own key, page and contract and decrypts its server address to `log[.]travelvault[.]today:443`. The three decryptions were repeated here, and that server was never contacted either.
+
+The contract was created by a wallet that has created many contracts since 2026-10-08. That all of them are resolvers of this kind is an inference, and only three are tied to a malware build. A sibling build from the same download host was analysed first by Ethan Kawley ([Ethan-Ka/toolget2-malware-analysis](https://github.com/Ethan-Ka/toolget2-malware-analysis), 2026-11-03). Its contract comes from the same wallet, and its server is listed below as his finding. Much of the reported behaviour overlaps Elastic Security Labs' description of REVSTEALER, with differences, and Elastic's detection rule does not match this sample, so the family is an inference.
+
+## How the lures are set up
+
+The lure repositories sit on GitHub accounts that were created in batches in June, August and September 2026. Each account got one placeholder repository and was then left alone. From 2026-10-01 at the latest those accounts began carrying the lure README. More than 400 lure repositories are listed in this case's indicator file. Accounts of the same make were also seen carrying a different lure kit on other hosts. Whose lure a repository holds is therefore shown by the host in the command and not by the shape or batch of the account.
+
+## How the lures collect stars
+
+Between 15 and 24 November 2026, dozens of the lure repositories received their stars in bursts. Within each of two groups, the same accounts appeared on one lure after another on the same day. I do not know whether one operator runs both groups, who controls the accounts, or whether the stars were bought from a service.
 
 ## Reading the indicators
 
@@ -26,14 +38,6 @@ Accounts of the same make were also seen carrying a different lure kit on other 
 - `deployer_wallet`: kit scope. Whether the wallet belongs to one operator or to a service used by many is not known.
 - `third_party_c2`: reported by another researcher and credited to him; not re-derived here.
 - Files, in the order listed below: the loader script served at `devtools8[.]lol/j2sj9blzc` (PowerShell, 14,841 bytes); the loader script served at `monolit[.]sbs` (PowerShell, 4,819 bytes, retrieved 2026-11-18); the password-protected archive `67q65idtq.rar` served by `toolget2[.]lol` (3,286,078 bytes); and the stealer as delivered, `bh3xm14ke1.exe` (packed, self-signed, 3,460,200 bytes). Then the second build as delivered from `quickrun31[.]cc`, `pt12owjk2s.exe` (packed, 2,622,928 bytes); its archive `l1d2va.rar` as served on 2026-11-20; and the macOS program served by `appget29[.]tools` (universal Mach-O, 811,040 bytes). The unpacker the loader downloads is reported to be a genuine UnRAR build and is deliberately not listed.
-
-## Star rings
-
-Two groups of GitHub accounts starred lure repositories of this case in coordinated bursts on 21 and 22 November 2026. Within each group the same accounts appeared on one lure after another on the same day. This section records what was seen and names no accounts.
-
-### What this does and does not show
-
-I do not know whether one operator runs both, who controls the accounts, or whether the stars were bought from a service.
 
 Nothing in this case is attributed to a person or group.
 
