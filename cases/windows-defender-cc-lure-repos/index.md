@@ -27,6 +27,14 @@ Accounts of the same make were also seen carrying a different lure kit on other 
 - `third_party_c2`: reported by another researcher and credited to him; not re-derived here.
 - Files, in the order listed below: the loader script served at `devtools8[.]lol/j2sj9blzc` (PowerShell, 14,841 bytes); the loader script served at `monolit[.]sbs` (PowerShell, 4,819 bytes, retrieved 2026-11-18); the password-protected archive `67q65idtq.rar` served by `toolget2[.]lol` (3,286,078 bytes); and the stealer as delivered, `bh3xm14ke1.exe` (packed, self-signed, 3,460,200 bytes). Then the second build as delivered from `quickrun31[.]cc`, `pt12owjk2s.exe` (packed, 2,622,928 bytes); its archive `l1d2va.rar` as served on 2026-11-20; and the macOS program served by `appget29[.]tools` (universal Mach-O, 811,040 bytes). The unpacker the loader downloads is reported to be a genuine UnRAR build and is deliberately not listed.
 
+## Star rings
+
+Two groups of GitHub accounts starred lure repositories of this case in coordinated bursts on 21 and 22 November 2026. Within each group the same accounts appeared on one lure after another on the same day. This section records what was seen and names no accounts.
+
+### What this does and does not show
+
+I do not know whether one operator runs both, who controls the accounts, or whether the stars were bought from a service.
+
 Nothing in this case is attributed to a person or group.
 
 ## Evidence
