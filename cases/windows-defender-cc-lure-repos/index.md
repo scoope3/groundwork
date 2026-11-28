@@ -63,6 +63,8 @@ Nothing in this case is attributed to a person or group.
 | lure_delivery_domain | operator | 0% | `fastpkg64.cc` |
 | lure_page_host | operator | 0% | `activation-suite.xyz` |
 | lure_page_host | operator | 0% | `unlock-tool.cc` |
+| lure_page_host | operator | 0% | `activation-gateway.com` |
+| lure_page_host | operator | 0% | `activation-gateway.cc` |
 | lure_repo | operator | 0% | `https://github.com/dreamtherapistcrypt/Chaos-Enscape-Collection-Free-Professional-3D-Rendering` |
 | lure_repo | operator | 0% | `https://github.com/petacockatooblock/Chaos-Corona-Collection-Free-Professional-Architectural-Rendering` |
 | lure_repo | operator | 0% | `https://github.com/Blizzardteawning/IK-Multimedia-AmpliTube-5-MAX-v2-Free-Guitar-Bass-Modeling` |
@@ -955,6 +957,8 @@ Nothing in this case is attributed to a person or group.
 | url | `https://github.com/Falsevumonitor91/assimilate-scratch-full-version` | lure_repo |
 | url | `https://github.com/shieldserpenthex/avid-media-composer-enterprise` | lure_repo |
 | url | `https://github.com/FeelingCraneCraft/Boris-FX-Suite` | lure_repo |
+| domain | `activation-gateway.com` | lure_page_host |
+| domain | `activation-gateway.cc` | lure_page_host |
 
 ## Files
 

@@ -9,3 +9,5 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-11-28T12:13:00Z,url,https://github.com/Falsevumonitor91/assimilate-scratch-full-version,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-26T22:26:10Z,lure repository,monolit.sbs,readme command
 2026-11-28T12:13:00Z,url,https://github.com/shieldserpenthex/avid-media-composer-enterprise,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-26T22:26:10Z,lure repository,monolit.sbs,readme command
 2026-11-28T12:13:00Z,url,https://github.com/FeelingCraneCraft/Boris-FX-Suite,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-26T22:26:10Z,lure repository,monolit.sbs,readme command
+2026-11-28T23:24:29Z,domain,activation-gateway.com,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_page_host,2026-11-28T23:23:35Z,lure page download host,,lure page
+2026-11-28T23:24:29Z,domain,activation-gateway.cc,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_page_host,2026-11-28T23:23:35Z,lure page download host,,lure page
