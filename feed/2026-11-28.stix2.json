@@ -141,6 +141,34 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--93870712-7829-54f1-b8dc-c5bad78de582",
+   "created": "2026-11-28T00:00:00Z",
+   "name": "domain activation-gateway.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-28T00:00:00Z",
+   "pattern": "[domain-name:value = 'activation-gateway.com']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--77925000-a2e7-569c-87cc-b06be3e94aa0",
+   "created": "2026-11-28T00:00:00Z",
+   "name": "domain activation-gateway.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-28T00:00:00Z",
+   "pattern": "[domain-name:value = 'activation-gateway.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }
