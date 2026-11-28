@@ -79,6 +79,20 @@
     "value": "https://github.com/FeelingCraneCraft/Boris-FX-Suite",
     "to_ids": true,
     "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "activation-gateway.com",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "activation-gateway.cc",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_page_host"
    }
   ]
  }

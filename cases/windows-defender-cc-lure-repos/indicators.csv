@@ -450,3 +450,5 @@ url,https://github.com/tempestlouseapplaud/portrait-displays-calman-studio,lure_
 url,https://github.com/Falsevumonitor91/assimilate-scratch-full-version,lure_repo,operator,lure repository,GitHub repository recorded as a lure for the delivery host in linked_to,monolit.sbs,2026-11-26,,readme command,
 url,https://github.com/shieldserpenthex/avid-media-composer-enterprise,lure_repo,operator,lure repository,GitHub repository recorded as a lure for the delivery host in linked_to,monolit.sbs,2026-11-26,,readme command,
 url,https://github.com/FeelingCraneCraft/Boris-FX-Suite,lure_repo,operator,lure repository,GitHub repository recorded as a lure for the delivery host in linked_to,monolit.sbs,2026-11-26,,readme command,
+domain,activation-gateway.com,lure_page_host,operator,lure page download host,Host set as the download address in a web page that a lure repository links to,,2026-11-28,registered=2026-11-17,lure page,
+domain,activation-gateway.cc,lure_page_host,operator,lure page download host,Host set as the download address in a web page that a lure repository links to,,2026-11-28,registered=2026-10-30,lure page,
