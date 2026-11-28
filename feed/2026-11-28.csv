@@ -11,3 +11,11 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-11-28T12:13:00Z,url,https://github.com/FeelingCraneCraft/Boris-FX-Suite,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-26T22:26:10Z,lure repository,monolit.sbs,readme command
 2026-11-28T23:24:29Z,domain,activation-gateway.com,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_page_host,2026-11-28T23:23:35Z,lure page download host,,lure page
 2026-11-28T23:24:29Z,domain,activation-gateway.cc,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_page_host,2026-11-28T23:23:35Z,lure page download host,,lure page
+2026-11-28T23:27:28Z,url,https://github.com/talk2niko/balena-etcher-usb-flash-install-guide,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-28T23:27:28Z,url,https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-28T23:27:28Z,url,https://github.com/FalihPrada/claude-code-gateway,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-28T23:27:28Z,url,https://github.com/trioalchey/ozone-mastering-suite,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-28T23:27:28Z,url,https://github.com/Isha800zaima/phantom-blade-zero-trainer,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-28T23:27:28Z,url,https://github.com/IrishXi14/mobile-unlock-toolkit,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-28T23:27:28Z,url,https://github.com/colinbrooks69/launchbox-desktop,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-28T23:27:28Z,url,https://github.com/benjaminbryant-89/shadps4-desktop,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-11-28T23:27:18Z,lure repository,,
