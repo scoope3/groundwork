@@ -493,6 +493,14 @@ Nothing in this case is attributed to a person or group.
 | lure_repo | operator | 0% | `https://github.com/Falsevumonitor91/assimilate-scratch-full-version` |
 | lure_repo | operator | 0% | `https://github.com/shieldserpenthex/avid-media-composer-enterprise` |
 | lure_repo | operator | 0% | `https://github.com/FeelingCraneCraft/Boris-FX-Suite` |
+| lure_repo | operator | 0% | `https://github.com/talk2niko/balena-etcher-usb-flash-install-guide` |
+| lure_repo | operator | 0% | `https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime` |
+| lure_repo | operator | 0% | `https://github.com/FalihPrada/claude-code-gateway` |
+| lure_repo | operator | 0% | `https://github.com/trioalchey/ozone-mastering-suite` |
+| lure_repo | operator | 0% | `https://github.com/Isha800zaima/phantom-blade-zero-trainer` |
+| lure_repo | operator | 0% | `https://github.com/IrishXi14/mobile-unlock-toolkit` |
+| lure_repo | operator | 0% | `https://github.com/colinbrooks69/launchbox-desktop` |
+| lure_repo | operator | 0% | `https://github.com/benjaminbryant-89/shadps4-desktop` |
 | lure_repo_template | kit | 0% | `github-repo-set:windows-defender-cc` |
 | next_stage_host | operator | 0% | `toolget2.lol` |
 | resolver_contract | operator | 0% | `0x1ee6A331881102B84d2DebdD5eefd2E591a65f14` |
@@ -959,6 +967,14 @@ Nothing in this case is attributed to a person or group.
 | url | `https://github.com/FeelingCraneCraft/Boris-FX-Suite` | lure_repo |
 | domain | `activation-gateway.com` | lure_page_host |
 | domain | `activation-gateway.cc` | lure_page_host |
+| url | `https://github.com/talk2niko/balena-etcher-usb-flash-install-guide` | lure_repo |
+| url | `https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime` | lure_repo |
+| url | `https://github.com/FalihPrada/claude-code-gateway` | lure_repo |
+| url | `https://github.com/trioalchey/ozone-mastering-suite` | lure_repo |
+| url | `https://github.com/Isha800zaima/phantom-blade-zero-trainer` | lure_repo |
+| url | `https://github.com/IrishXi14/mobile-unlock-toolkit` | lure_repo |
+| url | `https://github.com/colinbrooks69/launchbox-desktop` | lure_repo |
+| url | `https://github.com/benjaminbryant-89/shadps4-desktop` | lure_repo |
 
 ## Files
 
