@@ -5,6 +5,216 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--5e0a766f-bfce-536c-bd5e-88195bc12819",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/DirectorDawn/boris-fx-suite",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/DirectorDawn/boris-fx-suite']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8f5af251-cc7f-51f5-a50d-7f8f058b22b8",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/TalonInfiltratorGrab/assimilate-scratch-full-version",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/TalonInfiltratorGrab/assimilate-scratch-full-version']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--35922542-299d-5f7e-8fa5-fe1a98890294",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/WishAdvocate/vmix-pro-full-version",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/WishAdvocate/vmix-pro-full-version']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--90bf0753-f8c2-5102-b9ae-2ca6ef57f834",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/RegionContemplate/telestream-wirecast-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/RegionContemplate/telestream-wirecast-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--badc7e5c-0419-5300-a2e4-26a5faf13ca1",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3267b794-f251-593b-b6e8-756dddcccbe8",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/Tiledelrevolution/topaz-video-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/Tiledelrevolution/topaz-video-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f075aae0-3d97-53e1-a051-e954e471924c",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/NoonJackdaw61/colourlab-ai-suite",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/NoonJackdaw61/colourlab-ai-suite']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8187f2e0-5cee-5a4e-89f6-ceab91a95b19",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/PhantomHealerConsole/telestream-switch-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/PhantomHealerConsole/telestream-switch-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b33c03fe-7fe4-5fb4-873c-a246c0bc5a19",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/dikebreathlead/video-village-filmbox-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/dikebreathlead/video-village-filmbox-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--71a96994-5b5d-50ee-88c6-a87afa5a0e6d",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/EnamelJaguar/portrait-displays-calman-studio",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/EnamelJaguar/portrait-displays-calman-studio']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--603d18da-f0be-58ba-8ff5-320f8ce64b29",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/tailnovicedone/filmworkz-phoenix-ultimate",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/tailnovicedone/filmworkz-phoenix-ultimate']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b71fc9f0-73ee-5418-a512-592f881ffbc4",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/portlegislatoradze/singular-live-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/portlegislatoradze/singular-live-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--474f59ea-ca38-5add-8f4b-26024f88be5a",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/Purpledelsheave/newblue-captivate-broadcast",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/Purpledelsheave/newblue-captivate-broadcast']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--77b0511b-285b-54e8-9feb-82f3c8a1d86f",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/Hurricaneaistar/disguise-designer-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/Hurricaneaistar/disguise-designer-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8f558a5e-fa25-5065-87b0-2516cc023105",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/UrbanWizardFind/drastic-net-x-convert",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/UrbanWizardFind/drastic-net-x-convert']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--6a63e5e4-2d3f-5ad9-aadb-8200ea99880a",
    "created": "2026-11-29T00:00:00Z",
    "name": "domain activation-suite.xyz",
@@ -207,6 +417,20 @@
    "pattern_type": "stix",
    "valid_from": "2026-11-29T00:00:00Z",
    "pattern": "[url:value = 'https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d6814e8b-b3f0-54eb-9700-ef827a38ab43",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/Dikoks/acrobat-pro-master-pdf-2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/Dikoks/acrobat-pro-master-pdf-2026']",
    "labels": [
     "malicious-activity",
     "infrastructure-setup-patterns"
