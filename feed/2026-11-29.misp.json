@@ -226,6 +226,13 @@
     "value": "https://github.com/Dikoks/acrobat-pro-master-pdf-2026",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wildcatnews4/acronis-standalone-setup",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
    }
   ]
  }
