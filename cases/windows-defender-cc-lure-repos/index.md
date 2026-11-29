@@ -489,6 +489,21 @@ Nothing in this case is attributed to a person or group.
 | lure_repo | operator | 0% | `https://github.com/Falsevumonitor91/assimilate-scratch-full-version` |
 | lure_repo | operator | 0% | `https://github.com/shieldserpenthex/avid-media-composer-enterprise` |
 | lure_repo | operator | 0% | `https://github.com/FeelingCraneCraft/Boris-FX-Suite` |
+| lure_repo | operator | 0% | `https://github.com/DirectorDawn/boris-fx-suite` |
+| lure_repo | operator | 0% | `https://github.com/TalonInfiltratorGrab/assimilate-scratch-full-version` |
+| lure_repo | operator | 0% | `https://github.com/WishAdvocate/vmix-pro-full-version` |
+| lure_repo | operator | 0% | `https://github.com/RegionContemplate/telestream-wirecast-pro` |
+| lure_repo | operator | 0% | `https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise` |
+| lure_repo | operator | 0% | `https://github.com/Tiledelrevolution/topaz-video-pro` |
+| lure_repo | operator | 0% | `https://github.com/NoonJackdaw61/colourlab-ai-suite` |
+| lure_repo | operator | 0% | `https://github.com/PhantomHealerConsole/telestream-switch-pro` |
+| lure_repo | operator | 0% | `https://github.com/dikebreathlead/video-village-filmbox-pro` |
+| lure_repo | operator | 0% | `https://github.com/EnamelJaguar/portrait-displays-calman-studio` |
+| lure_repo | operator | 0% | `https://github.com/tailnovicedone/filmworkz-phoenix-ultimate` |
+| lure_repo | operator | 0% | `https://github.com/portlegislatoradze/singular-live-pro` |
+| lure_repo | operator | 0% | `https://github.com/Purpledelsheave/newblue-captivate-broadcast` |
+| lure_repo | operator | 0% | `https://github.com/Hurricaneaistar/disguise-designer-pro` |
+| lure_repo | operator | 0% | `https://github.com/UrbanWizardFind/drastic-net-x-convert` |
 | lure_repo_template | kit | 0% | `github-repo-set:windows-defender-cc` |
 | next_stage_host | operator | 0% | `toolget2.lol` |
 | resolver_contract | operator | 0% | `0x1ee6A331881102B84d2DebdD5eefd2E591a65f14` |
@@ -951,6 +966,21 @@ Nothing in this case is attributed to a person or group.
 | url | `https://github.com/Falsevumonitor91/assimilate-scratch-full-version` | lure_repo |
 | url | `https://github.com/shieldserpenthex/avid-media-composer-enterprise` | lure_repo |
 | url | `https://github.com/FeelingCraneCraft/Boris-FX-Suite` | lure_repo |
+| url | `https://github.com/DirectorDawn/boris-fx-suite` | lure_repo |
+| url | `https://github.com/TalonInfiltratorGrab/assimilate-scratch-full-version` | lure_repo |
+| url | `https://github.com/WishAdvocate/vmix-pro-full-version` | lure_repo |
+| url | `https://github.com/RegionContemplate/telestream-wirecast-pro` | lure_repo |
+| url | `https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise` | lure_repo |
+| url | `https://github.com/Tiledelrevolution/topaz-video-pro` | lure_repo |
+| url | `https://github.com/NoonJackdaw61/colourlab-ai-suite` | lure_repo |
+| url | `https://github.com/PhantomHealerConsole/telestream-switch-pro` | lure_repo |
+| url | `https://github.com/dikebreathlead/video-village-filmbox-pro` | lure_repo |
+| url | `https://github.com/EnamelJaguar/portrait-displays-calman-studio` | lure_repo |
+| url | `https://github.com/tailnovicedone/filmworkz-phoenix-ultimate` | lure_repo |
+| url | `https://github.com/portlegislatoradze/singular-live-pro` | lure_repo |
+| url | `https://github.com/Purpledelsheave/newblue-captivate-broadcast` | lure_repo |
+| url | `https://github.com/Hurricaneaistar/disguise-designer-pro` | lure_repo |
+| url | `https://github.com/UrbanWizardFind/drastic-net-x-convert` | lure_repo |
 
 ## Files
 

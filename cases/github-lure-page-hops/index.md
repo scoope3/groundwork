@@ -42,6 +42,7 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 | lure_repo | operator | 0% | `https://github.com/lucianolimascp-source/discord-quest-helper` |
 | lure_repo | operator | 0% | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` |
 | lure_repo | operator | 0% | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` |
+| lure_repo | operator | 0% | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` |
 
 ## Indicators
 
@@ -62,3 +63,4 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 | url | `https://github.com/lucianolimascp-source/discord-quest-helper` | lure_repo |
 | url | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` | lure_repo |
 | url | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` | lure_repo |
+| url | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` | lure_repo |
