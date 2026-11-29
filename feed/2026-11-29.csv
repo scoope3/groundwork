@@ -3,11 +3,14 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-11-29T01:41:11Z,domain,unlock-tool.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-11-26T16:09:51Z,lure page download host,,lure page
 2026-11-29T01:41:11Z,domain,activation-gateway.com,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-11-28T23:23:35Z,lure page download host,,lure page
 2026-11-29T01:41:11Z,domain,activation-gateway.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-11-28T23:23:35Z,lure page download host,,lure page
-2026-11-29T01:41:11Z,url,https://github.com/talk2niko/balena-etcher-usb-flash-install-guide,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
-2026-11-29T01:41:11Z,url,https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
-2026-11-29T01:41:11Z,url,https://github.com/FalihPrada/claude-code-gateway,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
-2026-11-29T01:41:11Z,url,https://github.com/trioalchey/ozone-mastering-suite,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
-2026-11-29T01:41:11Z,url,https://github.com/Isha800zaima/phantom-blade-zero-trainer,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
-2026-11-29T01:41:11Z,url,https://github.com/IrishXi14/mobile-unlock-toolkit,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-29T01:41:11Z,url,https://github.com/talk2niko/balena-etcher-usb-flash-install-guide,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,activation-gateway.com,lure page
+2026-11-29T01:41:11Z,url,https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,activation-gateway.com,lure page
+2026-11-29T01:41:11Z,url,https://github.com/FalihPrada/claude-code-gateway,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,activation-gateway.com,lure page
+2026-11-29T01:41:11Z,url,https://github.com/trioalchey/ozone-mastering-suite,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,activation-gateway.com,lure page
+2026-11-29T01:41:11Z,url,https://github.com/Isha800zaima/phantom-blade-zero-trainer,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,activation-gateway.com,lure page
+2026-11-29T01:41:11Z,url,https://github.com/IrishXi14/mobile-unlock-toolkit,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,activation-gateway.cc,lure page
 2026-11-29T01:41:11Z,url,https://github.com/colinbrooks69/launchbox-desktop,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
 2026-11-29T01:41:11Z,url,https://github.com/benjaminbryant-89/shadps4-desktop,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-28T23:27:18Z,lure repository,,
+2026-11-29T13:57:53Z,url,https://github.com/lucianolimascp-source/discord-quest-helper,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-29T13:57:47Z,lure repository,activation-gateway.com,lure page
+2026-11-29T13:57:53Z,url,https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-29T13:57:47Z,lure repository,activation-gateway.com,lure page
+2026-11-29T13:57:53Z,url,https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-11-29T13:57:47Z,lure repository,activation-gateway.com,lure page

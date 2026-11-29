@@ -10,10 +10,10 @@ Someone looking for a free copy of paid software finds a GitHub repository that 
 
 ## The two routes seen so far
 
-- **A GitHub Pages site.** Six of the repositories link to a `github.io` page on the same account. That page sets one of the hosts in this case as its download address: `activation-gateway[.]com` or `activation-gateway[.]cc`. Both domains were young when they were recorded, and the registration details are listed with each host.
+- **A GitHub Pages site.** Nine of the repositories link to a `github.io` page on the same account. That page sets one of the hosts in this case as its download address: `activation-gateway[.]com` or `activation-gateway[.]cc`. The `linked_to` column names, for each of them, the host its page led to when it was looked at. Both domains were young when they were recorded, and the registration details are listed with each host.
 - **A share link.** Two of the repositories link to a `share.google` short link. It leads to a `telegra.ph` page, which links to a ZIP file of about 100 MB hosted on GitLab. The file was downloaded in an isolated virtual machine and was never opened. Its file listing shows one Windows program, two text files and one other large file. What the program does has not been tested.
 
-`activation-suite[.]xyz` and `unlock-tool[.]cc` were found earlier, on 2026-11-26, as the download address of pages that lure repositories link to.
+`activation-suite[.]xyz` and `unlock-tool[.]cc` were found earlier, on 2026-11-26, as the download address of such pages. Two of those pages were looked at again on 2026-11-28 and 2026-11-29. By then one pointed at `activation-gateway[.]com` and the other at `activation-gateway[.]cc`.
 
 ## Relation to the README-command lures
 
@@ -39,6 +39,9 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 | lure_repo | operator | 0% | `https://github.com/IrishXi14/mobile-unlock-toolkit` |
 | lure_repo | operator | 0% | `https://github.com/colinbrooks69/launchbox-desktop` |
 | lure_repo | operator | 0% | `https://github.com/benjaminbryant-89/shadps4-desktop` |
+| lure_repo | operator | 0% | `https://github.com/lucianolimascp-source/discord-quest-helper` |
+| lure_repo | operator | 0% | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` |
+| lure_repo | operator | 0% | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` |
 
 ## Indicators
 
@@ -56,3 +59,6 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 | url | `https://github.com/IrishXi14/mobile-unlock-toolkit` | lure_repo |
 | url | `https://github.com/colinbrooks69/launchbox-desktop` | lure_repo |
 | url | `https://github.com/benjaminbryant-89/shadps4-desktop` | lure_repo |
+| url | `https://github.com/lucianolimascp-source/discord-quest-helper` | lure_repo |
+| url | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` | lure_repo |
+| url | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` | lure_repo |

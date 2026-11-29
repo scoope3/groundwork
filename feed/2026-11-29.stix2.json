@@ -169,6 +169,48 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d2abec07-d935-5790-a566-ee8d3b1c97f6",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/lucianolimascp-source/discord-quest-helper",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/lucianolimascp-source/discord-quest-helper']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ce455c8c-8794-500e-ac81-9d3920f36545",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8e8b31f9-09f3-5910-a21a-edd1be5abb3f",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }
