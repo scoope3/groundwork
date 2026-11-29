@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-11-29
+
+* **New case `github-lure-page-hops`, twelve indicators moved from `windows-defender-cc-lure-repos`.** In these lures the README has no command to paste. It links to a web page, and the download is set one or two steps further on. The four lure page hosts (`activation-suite.xyz`, `unlock-tool.cc`, `activation-gateway.com`, `activation-gateway.cc`) and the eight lure repositories that were followed through such a page now have their own case. No indicator was added, withdrawn or re-graded, and the total stays 468. Because a STIX id is built from type, value and case, the twelve have new ids. They appear in `feed/2026-11-29.csv` and in `rolling-30d.csv` under the new case with that day's date, and their earlier rows are no longer listed under the old case. Nothing in this entry is attributed to a person or to a group.
+
 ## 2026-11-26
 
 * **Feed and case lists, layout change.** Case `indicators.csv` files gained two columns, `source` and `source_detail`, described under "Source" in `METHOD.md`. Day CSV files gained `role`, `linked_to` and `source`, and `rolling-30d.csv` gained `role`, `description`, `linked_to`, `source` and `details`. Every day CSV file published before this change was rewritten once to add its three columns, with no row added or removed, and the STIX and MISP day files were not changed. `files.csv` gained `kind`, `delivered_by` and `source`, each filled only where recorded. The layout change itself added, withdrew or re-graded no indicator, and indicators added on the same day are listed in the next entry.
