@@ -281,6 +281,20 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--044f65f6-db8e-57e4-9089-78897a3383e9",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }
