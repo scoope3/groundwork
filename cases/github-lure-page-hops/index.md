@@ -44,6 +44,7 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 | lure_repo | operator | 0% | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` |
 | lure_repo | operator | 0% | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` |
 | lure_repo | operator | 0% | `https://github.com/wildcatnews4/acronis-standalone-setup` |
+| lure_repo | operator | 0% | `https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer` |
 
 ## Indicators
 
@@ -66,3 +67,4 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 | url | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` | lure_repo |
 | url | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` | lure_repo |
 | url | `https://github.com/wildcatnews4/acronis-standalone-setup` | lure_repo |
+| url | `https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer` | lure_repo |
