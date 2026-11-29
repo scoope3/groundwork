@@ -11,6 +11,111 @@
   ],
   "Attribute": [
    {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DirectorDawn/boris-fx-suite",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/TalonInfiltratorGrab/assimilate-scratch-full-version",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/WishAdvocate/vmix-pro-full-version",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/RegionContemplate/telestream-wirecast-pro",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/BoundaryLouseDisplay/avid-media-composer-enterprise",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Tiledelrevolution/topaz-video-pro",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/NoonJackdaw61/colourlab-ai-suite",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/PhantomHealerConsole/telestream-switch-pro",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/dikebreathlead/video-village-filmbox-pro",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/EnamelJaguar/portrait-displays-calman-studio",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/tailnovicedone/filmworkz-phoenix-ultimate",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/portlegislatoradze/singular-live-pro",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Purpledelsheave/newblue-captivate-broadcast",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Hurricaneaistar/disguise-designer-pro",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/UrbanWizardFind/drastic-net-x-convert",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
     "type": "domain",
     "category": "Network activity",
     "value": "activation-suite.xyz",
@@ -112,6 +217,13 @@
     "type": "url",
     "category": "Network activity",
     "value": "https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Dikoks/acrobat-pro-master-pdf-2026",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_repo"
    }
