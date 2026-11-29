@@ -44,11 +44,11 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 
 `recorded` is the day an observation was written into my store, and it is not a sighting. For indicators that came in with a batch research import it is the day of the import, so many rows share one day.
 
-`linked_to` can be filled for a lure repository with the delivery host recorded for it in the evidence. It can also be filled for a dead-drop page with the command-and-control host its encrypted value decrypts to. The cell only ever holds a host name, and it is filled only when that host is itself a row of the same file with the matching evidence type. In every other case the cell is empty and the sentence says nothing about a link. A dead-drop value that decrypts to an IP address or to anything else that is not a host name gives no link. A row that carries two evidence types that could each hold a link has no link at all. When a linked host is taken back, the link and its sentence leave the rows that named it at the next publication.
+`linked_to` can be filled for a lure repository with the delivery host recorded for it in the evidence. When the repository's README names no host, it can instead be filled with the lure page download host that a web page the repository links to sets as its download address. It can also be filled for a dead-drop page with the command-and-control host its encrypted value decrypts to. The cell only ever holds a host name, and it is filled only when that host is itself a row of the same file with the matching evidence type. In every other case the cell is empty and the sentence says nothing about a link. A dead-drop value that decrypts to an IP address or to anything else that is not a host name gives no link. A row that carries two evidence types that could each hold a link has no link at all. When a linked host is taken back, the link and its sentence leave the rows that named it at the next publication.
 
 | Evidence type | role | description | details keys |
 | --- | --- | --- | --- |
-| lure_repo | lure repository | "GitHub repository recorded as a lure for the delivery host in linked_to" when `linked_to` is filled, and "GitHub repository accepted as a lure of this case" when it is empty | owner_account_created, status, status_since |
+| lure_repo | lure repository | "GitHub repository recorded as a lure for the delivery host in linked_to" when `linked_to` is filled with a delivery host, "GitHub repository whose linked web page sends the reader to the download host in linked_to" when it is filled with a lure page download host, and "GitHub repository accepted as a lure of this case" when it is empty | owner_account_created, status, status_since |
 | lure_delivery_domain | delivery host | "Domain that lure repository READMEs named as the place to download from" | registered, registrar |
 | lure_page_host | lure page download host | "Host set as the download address in a web page that a lure repository links to" | registered, registrar |
 | next_stage_host | next-stage host | "Host the first-stage script fetched its next stage from" | none |
@@ -99,7 +99,7 @@ A status describes the address and says nothing about what the repository holds 
 | Word | Meaning |
 | --- | --- |
 | readme command | The indicator is a repository recorded with the delivery host its README named, or a host that lure repository READMEs named as the download place. |
-| lure page | The host was read from a web page that a lure repository links to. |
+| lure page | The host was read from a web page that a lure repository links to. On a lure repository row, the repository's linked web page was read and `linked_to` names the host it sends the reader to. |
 | script read | A script that I retrieved and read named paths on this host. |
 | sandbox run | The next-stage host was seen on the wire during a run in a sandbox. |
 | static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or a page or contract that the sample reads. |
