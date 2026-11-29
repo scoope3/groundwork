@@ -93,6 +93,27 @@
     "value": "https://github.com/benjaminbryant-89/shadps4-desktop",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/lucianolimascp-source/discord-quest-helper",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
    }
   ]
  }
