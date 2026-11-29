@@ -149,6 +149,13 @@
     "value": "https://github.com/wildcatnews4/acronis-standalone-setup",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
    }
   ]
  }
