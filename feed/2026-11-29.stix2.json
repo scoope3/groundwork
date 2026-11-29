@@ -435,6 +435,20 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d87ce5b4-58dd-59e6-a23d-14908af529ce",
+   "created": "2026-11-29T00:00:00Z",
+   "name": "url https://github.com/wildcatnews4/acronis-standalone-setup",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-29T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/wildcatnews4/acronis-standalone-setup']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }
