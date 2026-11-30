@@ -23,48 +23,27 @@ These repositories were found through the accounts that star the lures in [windo
 
 Each repository was looked at in an isolated virtual machine: a screenshot and the page text of the repository, then of each page it links to. Nothing from these repositories was installed or run. Nobody is attributed.
 
-## Evidence
-
-| Evidence type | Scope | False-positive rate | On |
-| --- | --- | --- | --- |
-| lure_page_host | operator | 0% | `activation-suite.xyz` |
-| lure_page_host | operator | 0% | `unlock-tool.cc` |
-| lure_page_host | operator | 0% | `activation-gateway.com` |
-| lure_page_host | operator | 0% | `activation-gateway.cc` |
-| lure_repo | operator | 0% | `https://github.com/talk2niko/balena-etcher-usb-flash-install-guide` |
-| lure_repo | operator | 0% | `https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime` |
-| lure_repo | operator | 0% | `https://github.com/FalihPrada/claude-code-gateway` |
-| lure_repo | operator | 0% | `https://github.com/trioalchey/ozone-mastering-suite` |
-| lure_repo | operator | 0% | `https://github.com/Isha800zaima/phantom-blade-zero-trainer` |
-| lure_repo | operator | 0% | `https://github.com/IrishXi14/mobile-unlock-toolkit` |
-| lure_repo | operator | 0% | `https://github.com/colinbrooks69/launchbox-desktop` |
-| lure_repo | operator | 0% | `https://github.com/benjaminbryant-89/shadps4-desktop` |
-| lure_repo | operator | 0% | `https://github.com/lucianolimascp-source/discord-quest-helper` |
-| lure_repo | operator | 0% | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` |
-| lure_repo | operator | 0% | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` |
-| lure_repo | operator | 0% | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` |
-| lure_repo | operator | 0% | `https://github.com/wildcatnews4/acronis-standalone-setup` |
-| lure_repo | operator | 0% | `https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer` |
-
 ## Indicators
 
-| Type | Indicator | Evidence |
+The scope and evidence type of each row are in [indicators.csv](indicators.csv).
+
+| Type | Indicator | What it is |
 | --- | --- | --- |
-| domain | `activation-suite.xyz` | lure_page_host |
-| domain | `unlock-tool.cc` | lure_page_host |
-| domain | `activation-gateway.com` | lure_page_host |
-| domain | `activation-gateway.cc` | lure_page_host |
-| url | `https://github.com/talk2niko/balena-etcher-usb-flash-install-guide` | lure_repo |
-| url | `https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime` | lure_repo |
-| url | `https://github.com/FalihPrada/claude-code-gateway` | lure_repo |
-| url | `https://github.com/trioalchey/ozone-mastering-suite` | lure_repo |
-| url | `https://github.com/Isha800zaima/phantom-blade-zero-trainer` | lure_repo |
-| url | `https://github.com/IrishXi14/mobile-unlock-toolkit` | lure_repo |
-| url | `https://github.com/colinbrooks69/launchbox-desktop` | lure_repo |
-| url | `https://github.com/benjaminbryant-89/shadps4-desktop` | lure_repo |
-| url | `https://github.com/lucianolimascp-source/discord-quest-helper` | lure_repo |
-| url | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` | lure_repo |
-| url | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` | lure_repo |
-| url | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` | lure_repo |
-| url | `https://github.com/wildcatnews4/acronis-standalone-setup` | lure_repo |
-| url | `https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer` | lure_repo |
+| domain | `activation-suite.xyz` | Host set as the download address in a web page that a lure repository links to |
+| domain | `unlock-tool.cc` | Host set as the download address in a web page that a lure repository links to |
+| domain | `activation-gateway.com` | Host set as the download address in a web page that a lure repository links to |
+| domain | `activation-gateway.cc` | Host set as the download address in a web page that a lure repository links to |
+| url | `https://github.com/talk2niko/balena-etcher-usb-flash-install-guide` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/FalihPrada/claude-code-gateway` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/trioalchey/ozone-mastering-suite` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/Isha800zaima/phantom-blade-zero-trainer` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/IrishXi14/mobile-unlock-toolkit` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/colinbrooks69/launchbox-desktop` | GitHub repository accepted as a lure of this case |
+| url | `https://github.com/benjaminbryant-89/shadps4-desktop` | GitHub repository accepted as a lure of this case |
+| url | `https://github.com/lucianolimascp-source/discord-quest-helper` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/wildcatnews4/acronis-standalone-setup` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| url | `https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer` | GitHub repository whose linked web page sends the reader to the download host in linked_to |

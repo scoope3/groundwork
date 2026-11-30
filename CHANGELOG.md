@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-11-30
+
+* **Case pages, layout change.** Each case page now has one indicator table; the evidence table and its false-positive rate column were removed, because no rate had been measured for these evidence types and every row read 0%. No indicator was withdrawn or re-graded, and the columns of `indicators.csv` and the feed files did not change. The same publish also adds eight lure repositories to `windows-defender-cc-lure-repos` that the standing rule had added and released.
+
 ## 2026-11-29
 
 * **New case `github-lure-page-hops`, twelve indicators moved from `windows-defender-cc-lure-repos`.** In these lures the README has no command to paste. It links to a web page, and the download is set one or two steps further on. The four lure page hosts (`activation-suite.xyz`, `unlock-tool.cc`, `activation-gateway.com`, `activation-gateway.cc`) and the eight lure repositories that were followed through such a page now have their own case. No indicator was added, withdrawn or re-graded, and the total stays 468. Because a STIX id is built from type, value and case, the twelve have new ids. They appear in `feed/2026-11-29.csv` and in `rolling-30d.csv` under the new case with that day's date, and their earlier rows are no longer listed under the old case. Nothing in this entry is attributed to a person or to a group.

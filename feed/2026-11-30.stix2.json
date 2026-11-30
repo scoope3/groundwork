@@ -1,0 +1,118 @@
+{
+ "type": "bundle",
+ "id": "bundle--76a917ce-70d2-5358-840e-b68790e83904",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f014a9b0-4837-572d-8073-07c70fc6ace8",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/pelthelmsmanscrew/revision-effects-effections-plus",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/pelthelmsmanscrew/revision-effects-effections-plus']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3b395026-8cd6-5b94-9b72-5e265b168cf6",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/bodycabinetmakerplug/revision-effects-twixtor-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/bodycabinetmakerplug/revision-effects-twixtor-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2f6748a2-97c6-5385-87e2-5fb6b54ab79d",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/JackdawMesmerize/pixotope-full-version",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/JackdawMesmerize/pixotope-full-version']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0d910287-d683-5752-b6db-5c2970c98212",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/minielderassess/telestream-vantage",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/minielderassess/telestream-vantage']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--93eb41a3-ae14-568e-ac95-c81b2f58811f",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/WinnerPantherTally/grabyo-studio-always-on",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/WinnerPantherTally/grabyo-studio-always-on']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ee997c49-eb5f-5b09-96d1-0fcac1fdb0d2",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/DoorCaptainAdapter/opusclip-business",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/DoorCaptainAdapter/opusclip-business']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f884c0b5-670b-566d-95ce-ca58698ecaf8",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/NailFormTreat/grass-valley-edius-workgroup-11",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/NailFormTreat/grass-valley-edius-workgroup-11']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d4b0a3f9-a4bb-50e7-ac00-db7eae1bec47",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/Logobreembroider/ateme-titan",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/Logobreembroider/ateme-titan']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}
