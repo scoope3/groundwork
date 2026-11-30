@@ -1,20 +1,20 @@
 # groundwork
 
-Published findings from my adversary-infrastructure research. Each case here documents a cluster of malicious infrastructure (packages, accounts, domains, hosting) with the evidence that links it, graded by how reliable that kind of evidence has proven to be, and with the role of each indicator and the day its evidence was recorded.
+Published findings from my adversary-infrastructure research. Each case here documents a cluster of malicious infrastructure (packages, accounts, domains, hosting) with the evidence that links it, the scope of each piece of evidence, and with the role of each indicator and the day its evidence was recorded.
 
 The tooling that produces these findings is not in this repository.
 
 ## What is here
 
 * `feed/` the IOC feed: one set of files per day holding what was first published that day (CSV, STIX 2.1, MISP JSON), plus a rolling 30-day CSV of what is published now. Every row names its case and the evidence types behind it.
-* `cases/` one directory per published case, with the write-up, the full evidence table, the indicator list and the timeline.
+* `cases/` one directory per published case, with the write-up, one indicator table, `indicators.csv` with the scope and evidence type of each row and the timeline.
 * `METHOD.md` how a case is built and graded, what the columns mean, and how to consume the feed.
 
 Long-form write-ups of the larger cases are on Substack and linked from each case page.
 
 ## Reading a case
 
-Operator-scope evidence can link infrastructure to the same operator, kit-scope evidence can only say two things run the same software, and context evidence supports a claim without linking anything.
+Every row of a case's `indicators.csv` names its evidence types and their scope, so you can weigh it yourself. The scope says what a row can prove. Operator-scope evidence can link infrastructure to the same operator, kit-scope evidence can only say two things run the same software, and context evidence supports a claim without linking anything.
 
 An operator-level link is never created automatically. It needs accepted operator-scope evidence behind it, and only I can assert one.
 

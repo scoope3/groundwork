@@ -16,6 +16,10 @@ The specific signals behind each row are named on the case page only to the exte
 
 An attribution to an operator is never made on kit or context evidence alone.
 
+## Case pages
+
+A case page lists each indicator once, with its type and the fixed sentence from its `description` cell. The scope and evidence type of each row are in `indicators.csv`.
+
 ## Indicator columns
 
 Each case directory holds `indicators.csv`, the full current list of what is published for that case. The first four columns name the indicator and the evidence behind it. The next six describe the indicator, and they come only from accepted evidence of that case, except the repository status that `details` can end with. A row with no accepted evidence of a type listed below has those six cells empty. The last column, `source_detail`, is described under "Source".
