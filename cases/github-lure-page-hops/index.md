@@ -8,6 +8,22 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/github-lure-page
 
 Someone looking for a free copy of paid software finds a GitHub repository that appears to offer it. The README has no command to paste. It links to a web page instead, and the download sits one or two steps further on. A scanner that reads only the README finds nothing to flag in these repositories.
 
+## What the reader sees
+
+The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two are repositories whose GitHub Pages site sends the reader on to a host in this case. The third is a GitHub Pages site that names one of them.
+
+![Screenshot of a GitHub repository page](images/ff5765d9646b.png)
+
+*Example page\-hop lure repository \(top of the page only\)\. Sandbox browser capture 2026\-11\-29\.*
+
+![Screenshot of a GitHub repository page](images/b1116574cb33.png)
+
+*A second page\-hop lure repository \(top of the page only\)\. Sandbox browser capture 2026\-11\-29\.*
+
+![Screenshot of a GitHub Pages site](images/2157975e9ce7.png)
+
+*GitHub Pages site of a lure repository that names a host in this case\. Sandbox browser capture 2026\-11\-29\.*
+
 ## The two routes seen so far
 
 - **A GitHub Pages site.** Nine of the repositories link to a `github.io` page on the same account. That page sets one of the hosts in this case as its download address: `activation-gateway[.]com` or `activation-gateway[.]cc`. The `linked_to` column names, for each of them, the host its page led to when it was looked at. Both domains were young when they were recorded, and the registration details are listed with each host.
