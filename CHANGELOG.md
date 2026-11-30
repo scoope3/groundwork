@@ -4,6 +4,7 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-11-30
 
+* **Case windows-defender-cc-lure-repos: hosts-table status column relabelled (dates are the last status change, not the last check) and five statements narrowed to what the evidence shows.**
 * **Case pages: evidence sections and screenshots added; no indicator was added, withdrawn or re-graded.**
 * **Case pages, layout change.** Each case page now has one indicator table; the evidence table and its false-positive rate column were removed, because no rate had been measured for these evidence types and every row read 0%. No indicator was withdrawn or re-graded, and the columns of `indicators.csv` and the feed files did not change. The same publish also adds eight lure repositories to `windows-defender-cc-lure-repos` that the standing rule had added and released.
 
