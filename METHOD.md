@@ -20,9 +20,9 @@ The specific signals behind each row are named on the case page only to the exte
 
 An attribution to an operator is never made on kit or context evidence alone.
 
-## False-positive rate
+## Case pages
 
-Each evidence type has a measured false-positive rate, the share of past proposals of that type that I rejected after looking. It is recomputed from my decisions and published with every row. Types with no history start at an assumed 50% and earn their number. The point is that a reader can weigh a row without trusting my judgement about it.
+A case page lists each indicator once, with its type and the fixed sentence from its `description` cell. The scope and evidence type of each row are in `indicators.csv`.
 
 ## Indicator columns
 
