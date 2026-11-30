@@ -113,6 +113,34 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--938ab787-bd38-50cb-b139-b238d60649c3",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/BasaltLevelCleaver/gta",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/BasaltLevelCleaver/gta']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6ed9ed51-ee53-5a53-b76a-3aab4c129a71",
+   "created": "2026-11-30T00:00:00Z",
+   "name": "url https://github.com/BlackbirdSignify/robrun-mod-menu",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/BlackbirdSignify/robrun-mod-menu']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }

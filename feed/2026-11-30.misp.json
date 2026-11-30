@@ -65,6 +65,20 @@
     "value": "https://github.com/Logobreembroider/ateme-titan",
     "to_ids": true,
     "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/BasaltLevelCleaver/gta",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/BlackbirdSignify/robrun-mod-menu",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
    }
   ]
  }
