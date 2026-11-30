@@ -56,23 +56,23 @@ The Groundwork sandbox browser loaded one example lure repository for each of ei
 
 ## The hosts
 
-Each command lure names a delivery host. Three also carry a macOS command for a second host. The table shows the hosts as the Groundwork store held them on 2026-11-30. More than 400 lure repositories are listed in this case's indicator file, and more are added as they are found. The earliest date comes from a repository's first commit where its history was pulled, and from GitHub's push time otherwise. The loader column says whether the store holds a retrieved copy of the loader script. Runs in public sandboxes are covered under the download chain.
+Each command lure names a delivery host. Three also carry a macOS command for a second host. The table shows the hosts as the Groundwork store held them on 2026-11-30. More than 400 lure repositories are listed in this case's indicator file, and more are added as they are found. The earliest date comes from a repository's first commit where its history was pulled, and from GitHub's push time otherwise. The up column gives how many of a host's repositories the hourly status check last found up, and the day that word last changed (a row is written only on a change). The loader column says whether the store holds a retrieved copy of the loader script. For monolit[.]sbs the earliest date is the first lure content in repositories that name it now; the five read commit by commit named powershell[.]lat until 2026-11-11. Runs in public sandboxes are covered under the download chain.
 
-| Host | Repos | Earliest (first commit, else push) | Up at last check | Loader script |
+| Host | Repos | Earliest (first commit, else push) | Up (store word) | Loader script |
 |---|---|---|---|---|
-| ps-ps[.]cc | 206 | 2026-10-01 | 203 of 206 checked, latest check 2026-11-29 | no |
-| monolit[.]sbs | 139 | 2026-10-30 | 76 of 136 checked, latest check 2026-11-30 | retrieved 2026-11-18 |
-| quickrun31[.]cc | 35 | 2026-11-12 | 0 of 35 checked, latest check 2026-11-30 | no |
-| power-shell[.]cc | 34 | 2026-10-18 | 34 of 34 checked, latest check 2026-11-25 | no |
-| windows-defender[.]cc | 23 | 2026-11-08 | 7 of 23 checked, latest check 2026-11-29 | no |
-| pkgload2[.]tools | 3 | - | never checked | retrieved 2026-11-26 |
-| fastpkg64[.]cc | 3 | - | never checked | no |
-| devtools8[.]lol | 1 | 2026-11-06 | 1 of 1 checked, latest check 2026-11-25 | retrieved 2026-11-18 |
-| powershell[.]lat | 1 | 2026-11-01 | 1 of 1 checked, latest check 2026-11-25 | no |
-| git-software[.]cc | 1 | 2026-11-04 | 1 of 1 checked, latest check 2026-11-25 | no |
-| pkgsetup[.]cc | 1 | 2026-11-21 | 0 of 1 checked, latest check 2026-11-29 | retrieved 2026-11-26 |
-| toolget2[.]lol | 1 | 2026-11-03 | 1 of 1 checked, latest check 2026-11-26 | no |
-| appget29[.]tools | 0 | - | never checked | no |
+| ps-ps[.]cc | 206 | 2026-10-01 | 203 of 206 up, last change 2026-11-29 | no |
+| monolit[.]sbs | 139 | 2026-10-30 | 76 of 136 up, last change 2026-11-30 | retrieved 2026-11-18 |
+| quickrun31[.]cc | 35 | 2026-11-12 | 0 of 35 up, last change 2026-11-30 | no |
+| power-shell[.]cc | 34 | 2026-10-18 | 34 of 34 up, last change 2026-11-25 | no |
+| windows-defender[.]cc | 23 | 2026-11-08 | 7 of 23 up, last change 2026-11-29 | no |
+| pkgload2[.]tools | 3 | - | no status recorded | retrieved 2026-11-26 |
+| fastpkg64[.]cc | 3 | - | no status recorded | no |
+| devtools8[.]lol | 1 | 2026-11-06 | 1 of 1 up, last change 2026-11-25 | retrieved 2026-11-18 |
+| powershell[.]lat | 1 | 2026-11-01 | 1 of 1 up, last change 2026-11-25 | no |
+| git-software[.]cc | 1 | 2026-11-04 | 1 of 1 up, last change 2026-11-25 | no |
+| pkgsetup[.]cc | 1 | 2026-11-21 | 0 of 1 up, last change 2026-11-29 | retrieved 2026-11-26 |
+| toolget2[.]lol | 1 | 2026-11-03 | 1 of 1 up, last change 2026-11-26 | no |
+| appget29[.]tools | 0 | - | no status recorded | no |
 
 appget29[.]tools appears only as the second, macOS command in three quickrun31[.]cc lures.
 
@@ -90,11 +90,11 @@ How the creation times cluster suggests that one party created the accounts in b
 
 Accounts of the same make, one of them from a creation batch shared with this case's owners, were also seen carrying a different lure kit on other hosts. Whose lure a repository holds is therefore shown by the host in the command, whatever the shape or batch of the account.
 
-Two sets of accounts were seen starring lures in bursts. On 2026-11-21 at least 296 accounts from one run of account numbers starred one monolit[.]sbs lure after another, and every one that still answered had been created that day. On 2026-11-22 a second set, most of it created nine days earlier, starred that day's new lures one at a time in blocks of about 13 minutes. No account is named here, because an account is suspected only by how it behaved, and who controls these accounts is not known.
+Two sets of accounts were seen starring lures in bursts. On 2026-11-21 at least 296 accounts from one run of account numbers starred one monolit[.]sbs lure after another, and every one that still answered had been created that day. On 2026-11-22 a second set, most of it created nine days earlier, starred the first eleven of that day's new lures one at a time, in blocks of about 13 minutes. No account is named here, because an account is suspected only by how it behaved, and who controls these accounts is not known.
 
 ## The download chain
 
-The pasted command fetches a PowerShell loader script. The devtools8[.]lol loader was sent to the public Triage sandbox, which ran it on Windows 10 and Windows 11. Both runs show the same steps in the same order. On Windows 10 the chain went like this.
+On the hosts tested here, the pasted command fetched a PowerShell loader script. The devtools8[.]lol loader was sent to the public Triage sandbox, which ran it on Windows 10 and Windows 11. Both runs show the same steps in the same order. On Windows 10 the chain went like this.
 
 1. PowerShell runs the loader.
 2. curl downloads two files from toolget2[.]lol: a password-protected archive and an unpacker.
@@ -112,7 +112,7 @@ For ps-ps[.]cc, power-shell[.]cc, git-software[.]cc and windows-defender[.]cc th
 
 Three lures from 2026-11-17 also carry a macOS command for appget29[.]tools. In a public macOS sandbox the file it downloads profiled the machine and showed a fake "System Settings" password prompt. Its family and what it takes afterwards are not known.
 
-By a static read of its code, the program at the end of the devtools8[.]lol chain is an information stealer. Its task-list strings suggest it can download and run further tasks. It was never observed stealing anything. Its code checks for virtual machines, analysis tools and ten interface languages. It is built to take browser data, wallets, password-manager data and developer secrets. It decrypts its server address from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. For this build that address is meta3[.]grovestack[.]one:443, and the server was never contacted.
+By a static read of its code, the program at the end of the devtools8[.]lol chain is taken to be an information stealer. Its task-list strings suggest it can download and run further tasks. It was never observed stealing anything. Its code checks for virtual machines, analysis tools and ten interface languages. It is built to take browser data, wallets, password-manager data and developer secrets. It decrypts its server address from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. For this build that address is meta3[.]grovestack[.]one:443, and the server was never contacted.
 
 The second build, delivered from quickrun31[.]cc on 2026-11-20, has its own key, page and contract and decrypts its server address to log[.]travelvault[.]today:443. Those values were reported by a separate static-analysis session, whose reading is also the basis for calling the two builds one family. The three decryptions were repeated here, and that server was never contacted either.
 
@@ -156,7 +156,7 @@ The unpacker the loader downloads is reported to be a genuine UnRAR build and is
 
 ## Family link
 
-The first build's contract was created by a wallet that has created many contracts of nearly identical size since 2026-10-08. That all of them are resolvers of this kind is an inference from their size and pattern. As of 2026-11-22 only three of the wallet's 194 contracts were tied to a malware build. A sibling build from the same download host was analysed first by Ethan Kawley (GitHub repository Ethan-Ka/toolget2-malware-analysis, 2026-11-03). Its contract comes from the same wallet, and its server is listed in the indicator table as his finding. Kawley calls the family of his build unconfirmed and treats REVSTEALER as a low-to-medium-confidence lead, noting that the contract in Elastic's report was created by a different wallet.
+The first build's contract was created by a wallet that has created many contracts of nearly identical size since 2026-10-08. That all of them are resolvers of this kind is an inference from their size and pattern. By 2026-11-20 three of the wallet's 188 contracts were tied to a malware build. By 2026-11-22 it had made 194, and the six newest could not be decrypted with any key held here. A sibling build from the same download host was analysed first by Ethan Kawley (GitHub repository Ethan-Ka/toolget2-malware-analysis, 2026-11-03). Its contract comes from the same wallet, and its server is listed in the indicator table as his finding. Kawley calls the family of his build unconfirmed and treats REVSTEALER as a low-to-medium-confidence lead, noting that the contract in Elastic's report was created by a different wallet.
 
 Much of the reported behaviour overlaps Elastic Security Labs' description of REVSTEALER, with differences. Elastic's public YARA rules do not match this sample, so the family is an inference. The comparison below sets Elastic Security Labs' analysis of REVSTEALER, published on 2026-09-02, against the static pass. The static pass means analysis sessions that read the sample's code without running it. In the quoted text, "my sample" is the first build, from the devtools8[.]lol chain.
 
@@ -187,8 +187,8 @@ The lures had been written up before. The researcher Zero-winter described fake 
 
 ## Reading the indicators
 
-- `lure_delivery_domain`, `next_stage_host`, `stealer_c2`: hosts. Six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) are known only from README text; their scripts were never retrieved or run here.
-- `lure_repo`: the GitHub repositories carrying the lure, live when checked. They are evidence and a takedown list, and say nothing about who owns the accounts.
+- `lure_delivery_domain`, `next_stage_host`, `stealer_c2`: hosts. Six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) are known only from README text, and their scripts were never retrieved here. The power-shell[.]cc command was sent to Triage on 2026-11-20 and the host returned nothing.
+- `lure_repo`: the GitHub repositories carrying the lure; the up column of the hosts table gives their latest status. They are evidence and a takedown list, and say nothing about who owns the accounts.
 - `dead_drop`, `resolver_contract`: a page on a public publishing service and a contract on a public blockchain. Block the specific page or watch for the specific call, and leave the services themselves open.
 - `deployer_wallet`: kit scope. Whether the wallet belongs to one operator or to a service used by many is not known.
 - `third_party_c2`: reported by another researcher and credited to him; not re-derived here.
