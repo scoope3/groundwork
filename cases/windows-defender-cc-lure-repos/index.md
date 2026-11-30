@@ -50,23 +50,23 @@ Below the command, a troubleshooting section tells the reader to pause real-time
 
 ## The hosts
 
-Each command lure names a delivery host. Three also carry a macOS command for a second host. The table shows the hosts on 2026-11-30. More than 400 lure repositories are listed in this case's indicator file. The earliest date comes from a repository's first commit where its history was pulled, and from GitHub's push time otherwise. Runs in public sandboxes are covered under the download chain.
+Each command lure names a delivery host. Three also carry a macOS command for a second host. The table shows the hosts on 2026-11-30. More than 400 lure repositories are listed in this case's indicator file. The earliest date comes from a repository's first commit where its history was pulled, and from GitHub's push time otherwise. For monolit[.]sbs the earliest date is the first lure content in repositories that name it now. Runs in public sandboxes are covered under the download chain.
 
 | Host | Repos | Earliest (first commit, else push) | Up | Loader script |
 |---|---|---|---|---|
-| ps-ps[.]cc | 206 | 2026-10-01 | 203 of 206 checked | no |
-| monolit[.]sbs | 139 | 2026-10-30 | 76 of 136 checked | retrieved 2026-11-18 |
-| quickrun31[.]cc | 35 | 2026-11-12 | 0 of 35 checked | no |
-| power-shell[.]cc | 34 | 2026-10-18 | 34 of 34 checked | no |
-| windows-defender[.]cc | 23 | 2026-11-08 | 7 of 23 checked | no |
-| pkgload2[.]tools | 3 | - | never checked | retrieved 2026-11-26 |
-| fastpkg64[.]cc | 3 | - | never checked | no |
-| devtools8[.]lol | 1 | 2026-11-06 | 1 of 1 checked | retrieved 2026-11-18 |
-| powershell[.]lat | 1 | 2026-11-01 | 1 of 1 checked | no |
-| git-software[.]cc | 1 | 2026-11-04 | 1 of 1 checked | no |
-| pkgsetup[.]cc | 1 | 2026-11-21 | 0 of 1 checked | retrieved 2026-11-26 |
-| toolget2[.]lol | 1 | 2026-11-03 | 1 of 1 checked | no |
-| appget29[.]tools | 0 | - | never checked | no |
+| ps-ps[.]cc | 206 | 2026-10-01 | 203 of 206 up | no |
+| monolit[.]sbs | 139 | 2026-10-30 | 76 of 136 up | retrieved 2026-11-18 |
+| quickrun31[.]cc | 35 | 2026-11-12 | 0 of 35 up | no |
+| power-shell[.]cc | 34 | 2026-10-18 | 34 of 34 up | no |
+| windows-defender[.]cc | 23 | 2026-11-08 | 7 of 23 up | no |
+| pkgload2[.]tools | 3 | - | no status recorded | retrieved 2026-11-26 |
+| fastpkg64[.]cc | 3 | - | no status recorded | no |
+| devtools8[.]lol | 1 | 2026-11-06 | 1 of 1 up | retrieved 2026-11-18 |
+| powershell[.]lat | 1 | 2026-11-01 | 1 of 1 up | no |
+| git-software[.]cc | 1 | 2026-11-04 | 1 of 1 up | no |
+| pkgsetup[.]cc | 1 | 2026-11-21 | 0 of 1 up | retrieved 2026-11-26 |
+| toolget2[.]lol | 1 | 2026-11-03 | 1 of 1 up | no |
+| appget29[.]tools | 0 | - | no status recorded | no |
 
 appget29[.]tools appears only as the second, macOS command in three quickrun31[.]cc lures.
 
@@ -84,7 +84,7 @@ Two sets of accounts were seen starring lures in bursts. No account is named her
 
 ## The download chain
 
-The pasted command fetches a PowerShell loader script. The devtools8[.]lol loader was sent to the public Triage sandbox, which ran it on Windows 10 and Windows 11. Both runs show the same steps in the same order. On Windows 10 the chain went like this.
+On the hosts tested here, the pasted command fetched a PowerShell loader script. The devtools8[.]lol loader was sent to the public Triage sandbox, which ran it on Windows 10 and Windows 11. Both runs show the same steps in the same order. On Windows 10 the chain went like this.
 
 1. PowerShell runs the loader.
 2. curl downloads two files from toolget2[.]lol: a password-protected archive and an unpacker.
@@ -102,7 +102,7 @@ For ps-ps[.]cc, power-shell[.]cc, git-software[.]cc and windows-defender[.]cc th
 
 Three lures from 2026-11-17 also carry a macOS command for appget29[.]tools. In a public macOS sandbox the file it downloads profiled the machine and showed a fake "System Settings" password prompt. Its family and what it takes afterwards are not known.
 
-By a static read of its code, the program at the end of the devtools8[.]lol chain is an information stealer. Its task-list strings suggest it can download and run further tasks. It was never observed stealing anything. Its code checks for virtual machines, analysis tools and ten interface languages. It is built to take browser data, wallets, password-manager data and developer secrets. It decrypts its server address from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. For this build that address is meta3[.]grovestack[.]one:443, and the server was never contacted.
+By a static read of its code, the program at the end of the devtools8[.]lol chain is taken to be an information stealer. Its task-list strings suggest it can download and run further tasks. It was never observed stealing anything. Its code checks for virtual machines, analysis tools and ten interface languages. It is built to take browser data, wallets, password-manager data and developer secrets. It decrypts its server address from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. For this build that address is meta3[.]grovestack[.]one:443, and the server was never contacted.
 
 The second build, delivered from quickrun31[.]cc on 2026-11-20, has its own key, page and contract and decrypts its server address to log[.]travelvault[.]today:443. The three decryptions were repeated here, and that server was never contacted either.
 
@@ -175,8 +175,8 @@ The lures had been written up before. The researcher Zero-winter described fake 
 
 ## Reading the indicators
 
-- `lure_delivery_domain`, `next_stage_host`, `stealer_c2`: hosts. Six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) are known only from README text; their scripts were never retrieved or run here.
-- `lure_repo`: the GitHub repositories carrying the lure, live when checked. They are evidence and a takedown list, and say nothing about who owns the accounts.
+- `lure_delivery_domain`, `next_stage_host`, `stealer_c2`: hosts. Six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) are known only from README text, and their scripts were never retrieved here. The power-shell[.]cc command was sent to Triage on 2026-11-20 and the host returned nothing.
+- `lure_repo`: the GitHub repositories carrying the lure; the up column of the hosts table gives their latest status. They are evidence and a takedown list, and say nothing about who owns the accounts.
 - `dead_drop`, `resolver_contract`: a page on a public publishing service and a contract on a public blockchain. Block the specific page or watch for the specific call, and leave the services themselves open.
 - `deployer_wallet`: kit scope. Whether the wallet belongs to one operator or to a service used by many is not known.
 - `third_party_c2`: reported by another researcher and credited to him; not re-derived here.
