@@ -1,0 +1,20 @@
+{
+ "type": "bundle",
+ "id": "bundle--7b4a09d9-6533-5b1f-9c89-434aed6f79a9",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2970d333-539a-5809-a432-74a0b0ca9260",
+   "created": "2026-12-01T00:00:00Z",
+   "name": "domain bloodcheats.biz",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-01T00:00:00Z",
+   "pattern": "[domain-name:value = 'bloodcheats.biz']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}
