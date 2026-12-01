@@ -1,0 +1,2 @@
+published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-01T21:53:39Z,domain,bloodcheats.biz,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_delivery_domain,2026-12-01T19:40:05Z,delivery host,,
