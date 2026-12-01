@@ -1,0 +1,22 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-01",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "bloodcheats.biz",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_delivery_domain"
+   }
+  ]
+ }
+}

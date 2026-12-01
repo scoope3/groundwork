@@ -675,6 +675,7 @@ The scope and evidence type of each row are in [indicators.csv](indicators.csv).
 | url | `https://github.com/Logobreembroider/ateme-titan` | GitHub repository recorded as a lure for the delivery host in linked_to |
 | url | `https://github.com/BasaltLevelCleaver/gta` | GitHub repository recorded as a lure for the delivery host in linked_to |
 | url | `https://github.com/BlackbirdSignify/robrun-mod-menu` | GitHub repository recorded as a lure for the delivery host in linked_to |
+| domain | `bloodcheats.biz` | Domain that lure repository READMEs named as the place to download from |
 
 ## Files
 

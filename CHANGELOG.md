@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-01
+
+* **Case windows-defender-cc-lure-repos: delivery host `bloodcheats.biz` added.** Registered 2026-11-17, linked (outside a command) from the READMEs of four repositories starred by known lure accounts; its pages offered no download when loaded and nothing was retrieved from it.
+
 ## 2026-11-30
 
 * **Case windows-defender-cc-lure-repos: hosts-table status column relabelled (dates are the last status change, not the last check) and five statements narrowed to what the evidence shows.**
