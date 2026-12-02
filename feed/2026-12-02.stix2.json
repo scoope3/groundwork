@@ -1,0 +1,20 @@
+{
+ "type": "bundle",
+ "id": "bundle--b0f568cf-bc6c-5959-a372-8535f6524fd0",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--454d20b6-b2b4-5b81-a85f-b39db1aabf60",
+   "created": "2026-12-02T00:00:00Z",
+   "name": "url https://github.com/Wraithtasteal/eset-smart-security-2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-02T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/Wraithtasteal/eset-smart-security-2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}
