@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-02
+
+* **Case pages: the indicator table is replaced by a count by role and a link to `indicators.csv`.** The table repeated every row of that file. No indicator was added, withdrawn or re-graded, and `indicators.csv` and the feed files did not change.
+
 ## 2026-12-01
 
 * **`site/` folder removed.** Its README described a tracker site that was never built. No indicator was added, removed or changed.
