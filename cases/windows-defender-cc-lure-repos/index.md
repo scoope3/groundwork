@@ -197,11 +197,11 @@ Nothing in this case is attributed to a person or group.
 
 ## Indicators
 
-475 indicators, listed in [indicators.csv](indicators.csv).
+476 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 453 |
+| lure repository | 454 |
 | delivery host | 13 |
 | dead-drop page | 2 |
 | dead-drop smart contract | 2 |
