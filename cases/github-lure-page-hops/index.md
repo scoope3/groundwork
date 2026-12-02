@@ -41,25 +41,9 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 
 ## Indicators
 
-The scope and evidence type of each row are in [indicators.csv](indicators.csv).
+18 indicators, listed in [indicators.csv](indicators.csv).
 
-| Type | Indicator | What it is |
-| --- | --- | --- |
-| domain | `activation-suite.xyz` | Host set as the download address in a web page that a lure repository links to |
-| domain | `unlock-tool.cc` | Host set as the download address in a web page that a lure repository links to |
-| domain | `activation-gateway.com` | Host set as the download address in a web page that a lure repository links to |
-| domain | `activation-gateway.cc` | Host set as the download address in a web page that a lure repository links to |
-| url | `https://github.com/talk2niko/balena-etcher-usb-flash-install-guide` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/vittocaseres2000-dotcom/adobe-air-desktop-runtime` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/FalihPrada/claude-code-gateway` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/trioalchey/ozone-mastering-suite` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/Isha800zaima/phantom-blade-zero-trainer` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/IrishXi14/mobile-unlock-toolkit` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/colinbrooks69/launchbox-desktop` | GitHub repository accepted as a lure of this case |
-| url | `https://github.com/benjaminbryant-89/shadps4-desktop` | GitHub repository accepted as a lure of this case |
-| url | `https://github.com/lucianolimascp-source/discord-quest-helper` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/HarishPrajapat6260/phantom-blade-zero-runtime-toolkit` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/jacopolaptop-cmyk/pia-vpn-security-suite` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/Dikoks/acrobat-pro-master-pdf-2026` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/wildcatnews4/acronis-standalone-setup` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
-| url | `https://github.com/gkumar12345678901234567-design/phantom-blade-zero-gameplay-enhancer` | GitHub repository whose linked web page sends the reader to the download host in linked_to |
+| Role | Count |
+| --- | --- |
+| lure repository | 14 |
+| lure page download host | 4 |
