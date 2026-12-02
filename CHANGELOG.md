@@ -4,6 +4,7 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-02
 
+* **Case windows-defender-cc-lure-repos: lure repository `Wraithtasteal/eset-smart-security-2026` added.** 26 accounts starred it within about a minute; its release notes link, through three redirects, to a 242 MB zip archive that was retrieved in a sandbox and not opened.
 * **Case pages: the indicator table is replaced by a count by role and a link to `indicators.csv`.** The table repeated every row of that file. No indicator was added, withdrawn or re-graded, and `indicators.csv` and the feed files did not change.
 
 ## 2026-12-01
