@@ -4,6 +4,7 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-01
 
+* **`site/` folder removed.** Its README described a tracker site that was never built. No indicator was added, removed or changed.
 * **Case windows-defender-cc-lure-repos: delivery host `bloodcheats.biz` added.** Registered 2026-11-17, linked (outside a command) from the READMEs of four repositories starred by known lure accounts; its pages offered no download when loaded and nothing was retrieved from it.
 
 ## 2026-11-30
