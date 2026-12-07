@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-07
+
+* **Case github-lure-page-hops: lure page download host `toolset17.tools` added.** Registered 2026-11-01; a web page that lure repositories reach through a share link leads to a second page, for macOS, whose encoded command downloads a script from this host. The script was retrieved in a sandbox and neither opened nor run.
+
 ## 2026-12-02
 
 * **Case windows-defender-cc-lure-repos: lure repository `Wraithtasteal/eset-smart-security-2026` added.** 26 accounts starred it within about a minute; its release notes link, through three redirects, to a 242 MB zip archive that was retrieved in a sandbox and not opened.

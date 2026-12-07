@@ -41,9 +41,9 @@ Each repository was looked at in an isolated virtual machine: a screenshot and t
 
 ## Indicators
 
-18 indicators, listed in [indicators.csv](indicators.csv).
+19 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | lure repository | 14 |
-| lure page download host | 4 |
+| lure page download host | 5 |

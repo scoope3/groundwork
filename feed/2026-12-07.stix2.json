@@ -1,0 +1,20 @@
+{
+ "type": "bundle",
+ "id": "bundle--bd76b6c9-105f-5544-adf0-b4e3675d3a72",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e7084a54-824b-51a8-a27e-bd9923cdd7a0",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "domain toolset17.tools",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[domain-name:value = 'toolset17.tools']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}
