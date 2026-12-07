@@ -15,6 +15,454 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--218b0985-5a90-5f2e-b1ad-d8e48126b2d1",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/ehayes-9967/guitar-pro-desktop",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/ehayes-9967/guitar-pro-desktop']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4a3d2640-998d-50ba-ad58-8f42174c1272",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/albert5828/keyshot-desktop",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/albert5828/keyshot-desktop']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e2241934-d652-5574-91e0-686e359799e8",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "domain uzbvidt.club",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[domain-name:value = 'uzbvidt.club']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--31f020dc-257b-5526-ab5b-719a203f2335",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "domain square-lab-8f4d.giedriusjanonis376.workers.dev",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[domain-name:value = 'square-lab-8f4d.giedriusjanonis376.workers.dev']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--39bfa9f2-bf1d-5bf4-beaa-25f6f788208b",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/SparkLocustMinaret/serif-affinity-designer-2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/SparkLocustMinaret/serif-affinity-designer-2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--590ff762-4a37-530c-bf83-c96f570e3a08",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/chaseboyd-17/gptlabs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/chaseboyd-17/gptlabs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--85fdac40-3bcf-56da-a192-d3ffd481da25",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/terry-holmes71/devlabs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/terry-holmes71/devlabs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c52f64ee-86d8-5127-aab7-5ad421b62616",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/violetsanchez88/nlslabs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/violetsanchez88/nlslabs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--844c5512-4b9d-52c6-980c-a7183139d94d",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/BlendEgretJudge/PClabs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/BlendEgretJudge/PClabs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e8f28766-9808-50f1-9bdf-6cae45b3906e",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/SwordsmanMinaret/paragon-hard-disk-manager2026build",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/SwordsmanMinaret/paragon-hard-disk-manager2026build']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ee547408-5c15-5033-8b40-fd7128808fa6",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/WinnerGeomancer26/revo-uninstaller-LatestPro2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/WinnerGeomancer26/revo-uninstaller-LatestPro2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bdf65883-d0c3-5e13-9370-8e72efc62c52",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://github.com/fueloutpostcraft/stellar-data-recovery2026build",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://github.com/fueloutpostcraft/stellar-data-recovery2026build']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f6221269-1784-59ab-9135-493185f19356",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "domain scheduler.aquacircle.work",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[domain-name:value = 'scheduler.aquacircle.work']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7e1d7470-4a19-516e-b4bb-71b34cdc2efb",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "domain audit0.maxpark82.wiki",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[domain-name:value = 'audit0.maxpark82.wiki']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5fe1b71e-63e2-57ae-beec-e81ab1ce0d17",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://telegra.ph/Record-garden-review-grove-11-29",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://telegra.ph/Record-garden-review-grove-11-29']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e5f0f344-4ed5-567c-ad88-7ae56e2b93dd",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://telegra.ph/Field-willow-coast-memo-12-04",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://telegra.ph/Field-willow-coast-memo-12-04']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3672a21c-f857-5303-a5ee-807b4c07b1fe",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "contract_address 0x137f88633b9498BDe2c9f59f8Ce4F8dC1275e391",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[x-groundwork:value = '0x137f88633b9498BDe2c9f59f8Ce4F8dC1275e391']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2247698d-584a-5610-9561-b6bafbf5512b",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "contract_address 0x89F8d2B0E64A2A74E811332E39C2D9A371c975A3",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[x-groundwork:value = '0x89F8d2B0E64A2A74E811332E39C2D9A371c975A3']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1ac6dfef-a4bf-5115-a281-5dc0d5c978cd",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "domain lookup9.garden-commons.today",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[domain-name:value = 'lookup9.garden-commons.today']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--580f99a9-24ce-5483-afd3-28f570ec6d24",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://telegra.ph/Ridge-brief-11-18",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://telegra.ph/Ridge-brief-11-18']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--00cff9c6-f137-5b41-9549-f61a31901b52",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "contract_address 0x40f45eAd6aD29074187916266acD2b2BD5Bf1d31",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[x-groundwork:value = '0x40f45eAd6aD29074187916266acD2b2BD5Bf1d31']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--27131e01-89ca-51be-b944-69124b477ee3",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "domain relay.lightsquare.website",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[domain-name:value = 'relay.lightsquare.website']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--db4277a7-b492-59d0-8d65-a1e14e608859",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "url https://telegra.ph/Trail-fresh-spring-ledger-12-06",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[url:value = 'https://telegra.ph/Trail-fresh-spring-ledger-12-06']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4b1f09b5-9ed2-5a5c-a323-b54c3e9a852f",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "contract_address 0xe01AcD31dc4191E21a28b31BC08392892F56F703",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[x-groundwork:value = '0xe01AcD31dc4191E21a28b31BC08392892F56F703']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f69476ed-7c39-5ad5-84d6-9a19deb7da1f",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = 'a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f3dbbc2e-7d7c-554c-a537-94d39d6dc12b",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = '3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--17cef872-911c-55fe-bbe9-cf13215e4462",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = '2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--509aabf2-68c4-52b0-8ba7-541bbccc2455",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 fe12fb5a80e9d678f999c2b207800b617ac6a1296fca8f8b145e4d7f455e561b",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = 'fe12fb5a80e9d678f999c2b207800b617ac6a1296fca8f8b145e4d7f455e561b']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f6c09fcf-cbe8-5662-a0ba-e0e17232f257",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = '150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--00e718a9-83a8-59d9-a35d-bb1cba6e5eee",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = '5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e4b79e06-6978-536d-9461-9dd8e87835d1",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = 'cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0e150104-17c1-50c2-ba34-c64886646acf",
+   "created": "2026-12-07T00:00:00Z",
+   "name": "sha256 f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-07T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = 'f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }
