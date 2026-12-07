@@ -6,9 +6,9 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-desktop-app
 
 ## Summary
 
-Someone looking for a desktop version of a paid program finds a GitHub repository named after it. The README has no command to paste. A link in the README, or in the notes of a release, leads on. The link passes through one or two ordinary services and ends in a large ZIP file with an installer inside. Going by the files that were read, the promised program is not in it. The installer starts a program built to look for saved passwords, browser sessions, wallets and developer keys.
+Someone looking for a desktop version of a paid program finds a GitHub repository that appears to offer it. Most of these repositories are named after a known program. The README has no command to paste. A link in the README, or in the notes of a release, leads on. The link passes through one or two ordinary services and ends in a large ZIP file with an installer inside. Going by the files that were read, the promised program is not in it. The installer starts a program built to look for saved passwords, browser sessions, wallets and developer keys.
 
-A scanner that looks for commands in the README finds nothing to flag. Almost every repository has its own link, so counting shared links does not find them either.
+A scanner that looks only for commands in the README would probably miss these repositories. Most of them have their own link, so counting shared links finds few of them.
 
 ## What the reader sees
 
@@ -58,7 +58,7 @@ Each build carries a main server address and two places to look up a replacement
 
 ## Relation to the README-command lures
 
-All four contracts were created by the wallet already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/). That ties the stealer in both cases to one supply. It does not show that the same people run the repositories: a stealer that is rented out would use one wallet for many customers. Nobody is attributed.
+All four contracts were created by the wallet already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/). That suggests the stealer in both cases comes from one source. It does not show that the same people run the repositories: a stealer that is rented out would use one wallet for many customers. Nobody is attributed.
 
 ## How this was found
 

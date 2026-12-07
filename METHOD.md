@@ -4,9 +4,9 @@ How a finding gets from a candidate to this repository, and what the published c
 
 ## From candidate to case
 
-Candidates come from scheduled hunting over public sources. A candidate becomes a case only when two independent sources agree on it, or when one source is confirmed by a sandbox run. I then label every piece of evidence by hand. Nothing is attributed automatically.
+Candidates come from scheduled hunting over public sources. A case can be opened automatically when two independent sources agree on a candidate, or when a sandbox run adds to what one source reported. It can also be opened by a single watch, by an import of my own research, or by me. I accept hosts and servers by hand. Standing rules can then add repositories that lead to an accepted host, and those rows can be published without my looking at each one. Nobody is attributed automatically.
 
-A case is published when I have decided it. Cases that were opened and turned out to be noise are closed and never appear here, but they still count against the reliability score of the evidence types that suggested them.
+A case is first published when I have decided it. Cases that turned out to be noise are closed and never appear here. Evidence that I reject by hand counts against the reliability score of its type. Evidence in a case that was closed automatically does not.
 
 ## Evidence scope
 
@@ -22,7 +22,7 @@ An attribution to an operator is never made on kit or context evidence alone.
 
 ## Case pages
 
-A case page lists each indicator once, with its type and the fixed sentence from its `description` cell. The scope and evidence type of each row are in `indicators.csv`.
+A case page gives a count of the indicators by role. Each indicator, with its scope, evidence type and `description` sentence, is a row in `indicators.csv`.
 
 ## Indicator columns
 
@@ -75,7 +75,7 @@ A row with two or more evidence types joins their roles with ` | ` and joins the
 | created | The day the dead-drop contract was created on its chain, as recorded with the evidence. |
 | selector | The four-byte function selector recorded for the dead-drop contract in the evidence, in lower-case hex. |
 
-Where several evidence rows of one type give the same key, the value of the row written latest is used. The one exception is `contacted_by_me`, and it is printed only when every evidence row of the host that records it, of any type, says the host was never contacted. A key whose stored value does not have its expected shape is left out of the row. Days are printed as `YYYY-MM-DD` exactly as they were stored. A stored day without a time carries no time zone, and a stored time gives its day only when that time is written in UTC. Nothing in these columns says whether an indicator is still online, because I have no pass yet that checks every published row again. Paths, file names, account numbers and the way an indicator was found are never published in these columns.
+Where several evidence rows of one type give the same key, the value of the row written latest is used. The one exception is `contacted_by_me`, and it is printed only when every evidence row of the host that records it, of any type, says the host was never contacted. A key whose stored value does not have its expected shape is left out of the row. Days are printed as `YYYY-MM-DD` exactly as they were stored. A stored day without a time carries no time zone, and a stored time gives its day only when that time is written in UTC. Only a lure repository row can carry a status. I have no regular check of whether the other indicators are still online, and nothing in these columns says so. Paths, file names, account numbers and the way an indicator was found are never published in these columns.
 
 ### Repository status
 
@@ -114,7 +114,7 @@ For a lure repository, `source_detail` can hold `readme_sha256` and `readme_read
 
 ## Verification
 
-When a case involves a package or a web page, it was run in an isolated environment that records what the sample does. The result is hashed; the hash and date are published with the case, the record is kept privately and can be shared on request so a third party can verify it.
+Some of the pages and files in a case were opened in an isolated environment that records what they do. Others were only read. The records are kept privately, and their hashes are not published at present.
 
 ## Corrections
 
@@ -149,4 +149,4 @@ A case directory can hold `files.csv`, with one row for each file whose hash is 
 | delivered_by | The host recorded as serving the file, filled only when that host is a delivery host or next-stage host row of the same case. |
 | source | How the file was obtained, one of sandbox run, retrieved script or static analysis (taken out of another file without running it), or empty when no fixed word is recorded. |
 
-File names are not published, because a file name is text chosen by whoever served the file.
+`files.csv` has no file names, because a file name is text chosen by whoever served the file. A case page can mention one where it helps the reader.
