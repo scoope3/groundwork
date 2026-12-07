@@ -1,0 +1,22 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-07",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "toolset17.tools",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   }
+  ]
+ }
+}
