@@ -12,7 +12,7 @@ A case is first published when I have decided it. Cases that turned out to be no
 
 | Scope | What it can establish |
 | --- | --- |
-| operator | the same person or group controls two things, from an identifier that is tied to a controller rather than to the software |
+| operator | two things are tied by something a person controls, such as a host or a key. It does not say who that person is, and it does not show that everything in a case belongs to one person or group |
 | kit | two things run the same software or kit, which does not by itself mean the same operator |
 | context | the claim is more plausible, but on its own links nothing |
 

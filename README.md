@@ -13,7 +13,7 @@ The tooling that produces these findings is not in this repository.
 
 ## Reading a case
 
-Every row of a case's `indicators.csv` names its evidence types and their scope, so you can weigh it yourself. The scope says what a row can prove. Operator-scope evidence can link infrastructure to the same operator, kit-scope evidence can only say two things run the same software, and context evidence supports a claim without linking anything.
+Every row of a case's `indicators.csv` names its evidence types and their scope, so you can weigh it yourself. The scope says what a row can prove. Operator-scope evidence ties two things through something a person controls, such as a host or a key, without saying who that person is. Kit-scope evidence can only say two things run the same software, and context evidence supports a claim without linking anything.
 
 I decide by hand when a case is first published. The cases here so far were opened by me or imported from my own research. After that, rows can be added in two ways. I add hosts, servers and most repositories by hand. A standing rule can also add a repository whose README or page leads to a host I have already accepted, and such a row can be published without my looking at it first.
 
