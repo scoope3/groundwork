@@ -189,6 +189,7 @@ The lures had been written up before. The researcher Zero-winter described fake 
 
 - `lure_delivery_domain`, `next_stage_host`, `stealer_c2`: hosts. Six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) are known only from README text, and their scripts were never retrieved here. The power-shell[.]cc command was sent to Triage on 2026-11-20 and the host returned nothing.
 - `lure_repo`: the GitHub repositories carrying the lure; the up column of the hosts table gives their latest status. They are evidence and a takedown list, and say nothing about who owns the accounts.
+- `lure_commit_author`: the author address on the earliest commit that added the lure command, listed only where GitHub links that commit to the repository's owner. The commits behind the addresses listed on 2026-12-07 were all made in the browser, so each carries the address of the account that was signed in. If that account was taken over, the address belongs to the victim. These rows can help find related accounts. They do not show who runs the lures, and they are not a list of malicious senders.
 - `dead_drop`, `resolver_contract`: a page on a public publishing service and a contract on a public blockchain. Block the specific page or watch for the specific call, and leave the services themselves open.
 - `deployer_wallet`: kit scope. Whether the wallet belongs to one operator or to a service used by many is not known.
 - `third_party_c2`: reported by another researcher and credited to him; not re-derived here.
@@ -197,11 +198,12 @@ Nothing in this case is attributed to a person or group.
 
 ## Indicators
 
-476 indicators, listed in [indicators.csv](indicators.csv).
+500 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | lure repository | 454 |
+| lure commit author address (may belong to a victim) | 24 |
 | delivery host | 13 |
 | dead-drop page | 2 |
 | dead-drop smart contract | 2 |

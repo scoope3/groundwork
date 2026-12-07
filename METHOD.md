@@ -51,28 +51,31 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | lure_repo | lure repository | "GitHub repository recorded as a lure for the delivery host in linked_to" when `linked_to` is filled with a delivery host, "GitHub repository with a link that leads directly or through a web page to the download host in linked_to" when it is filled with a lure page download host, and "GitHub repository accepted as a lure of this case" when it is empty | owner_account_created, status, status_since |
 | lure_delivery_domain | delivery host | "Domain that lure repository READMEs named as the place to download from" | registered, registrar |
 | lure_page_host | lure page download host | "Download host that a link in a lure repository leads to directly or through a web page" | registered, registrar |
+| lure_page_site | fake download page site | "Site with fake download pages that a link in a lure repository leads to directly or through other pages" | none |
 | next_stage_host | next-stage host | "Host the first-stage script fetched its next stage from" | none |
 | stealer_c2 | stealer command-and-control host | "Command-and-control host recovered by decrypting a value stored in the sample" | port, contacted_by_me |
+| stealer_config_c2 | stealer command-and-control host | "Command-and-control host read in the decoded configuration of the sample" | port, contacted_by_me |
+| lure_commit_author | lure commit author address (may belong to a victim) | "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim" | none |
 | third_party_c2 | command-and-control host (third-party report) | "Reported in a third-party publication; not verified here" | reported |
 | dead_drop | dead-drop page | "Public page holding an encrypted pointer to the command-and-control host in linked_to" when `linked_to` is filled, and "Public page holding an encrypted pointer to a command-and-control host" when it is empty | none |
 | resolver_contract | dead-drop smart contract | "Smart contract holding an encrypted pointer to a command-and-control host" | chain, created, selector |
 | deployer_wallet | contract deployer wallet | "Wallet recorded as the deployer of a dead-drop smart contract" | chain |
 
-A row with two or more evidence types joins their roles with ` | ` and joins their sentences with ` | `, both in alphabetical order of the evidence type names. When two of those evidence types give the same key, the key is printed once, from the first type in that order whose value has the expected shape.
+A row with two or more evidence types joins their roles with ` | ` and joins their sentences with ` | `, both in alphabetical order of the evidence type names. A role that two of them share is printed once. When two of those evidence types give the same key, the key is printed once, from the first type in that order whose value has the expected shape.
 
 | Key | Meaning |
 | --- | --- |
 | owner_account_created | The day the GitHub account that owns the lure repository was created, as recorded with the evidence. |
 | registered | The day the delivery host's domain was registered, as recorded with the evidence. |
 | registrar | The short name of the domain's registrar, as recorded with the evidence. |
-| port | The port number in the server address that was decrypted from the sample, from 1 to 65535. |
+| port | The port number in the server address that was read from the sample, from 1 to 65535. |
 | contacted_by_me | This key reads `no`, and it appears only when the evidence says I never contacted the host. |
 | reported | The day the third-party publication reported the host, as recorded with the evidence. |
 | chain | The name of the blockchain that holds the contract or the wallet, in lower case. |
 | created | The day the dead-drop contract was created on its chain, as recorded with the evidence. |
 | selector | The four-byte function selector recorded for the dead-drop contract in the evidence, in lower-case hex. |
 
-Where several evidence rows of one type give the same key, the value of the row written latest is used. The one exception is `contacted_by_me`, and it is printed only when every one of those rows says the host was never contacted. A key whose stored value does not have its expected shape is left out of the row. Days are printed as `YYYY-MM-DD` exactly as they were stored. A stored day without a time carries no time zone, and a stored time gives its day only when that time is written in UTC. Nothing in these columns says whether an indicator is still online, because I have no pass yet that checks every published row again. Paths, file names, account numbers and the way an indicator was found are never published in these columns.
+Where several evidence rows of one type give the same key, the value of the row written latest is used. The one exception is `contacted_by_me`, and it is printed only when every evidence row of the host that records it, of any type, says the host was never contacted. A key whose stored value does not have its expected shape is left out of the row. Days are printed as `YYYY-MM-DD` exactly as they were stored. A stored day without a time carries no time zone, and a stored time gives its day only when that time is written in UTC. Nothing in these columns says whether an indicator is still online, because I have no pass yet that checks every published row again. Paths, file names, account numbers and the way an indicator was found are never published in these columns.
 
 ### Repository status
 
@@ -102,8 +105,9 @@ A status describes the address and says nothing about what the repository holds 
 | lure page | The host was read from a web page that a lure repository links to, or from where the repository's link led when it was opened. On a lure repository row, `linked_to` names that host. |
 | script read | A script that I retrieved and read named paths on this host. |
 | sandbox run | The next-stage host was seen on the wire during a run in a sandbox. |
-| static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or a page or contract that the sample reads. |
+| static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. |
 | chain record | The value comes from public blockchain records, such as the deployer of a contract. |
+| commit record | The address was read from the author field of a commit in a lure repository. |
 | third-party report | The value was reported in another researcher's publication and was not verified here. |
 
 For a lure repository, `source_detail` can hold `readme_sha256` and `readme_read`. The first is the SHA-256 of the README found at the repository's address when a tool of mine read it, and the second is the UTC day of that read. The pair is printed only when that read found the row's current `linked_to` host in the README. It describes the README on the day of the read, and that day can be later than the day the repository was first recorded. A row has no pair when it has no `linked_to` host, when no such read has been made, when the read did not find the host in the README or found no README, or when the README could not be hashed whole.
@@ -130,7 +134,7 @@ The day CSV files and `rolling-30d.csv` share the seven columns below, and each 
 | evidence_types | The evidence types behind the row, separated by semicolons when there are several. |
 | first_seen | The earliest time my store holds for the entity, in UTC. For a lure repository that is the time I first recorded it. For some other sources it is the first-seen time the source itself reported. |
 
-A day CSV file adds `role`, `linked_to` and `source`, with the meanings given under "Indicator columns". A row first published on or after 2026-11-26 keeps the three cells of the last publication made on its own day, and later publications leave them as they are. `rolling-30d.csv` adds `role`, `description`, `linked_to`, `source` and `details`, and it is rebuilt at every publication, so its cells show each row as it is now. The feed files never carry `status` or `status_since`, and the current status of a repository is in the case's `indicators.csv`. File-hash rows in the feed files have the added cells empty, and the case's `files.csv` describes each file. The STIX and MISP day files are unchanged by these columns.
+A day CSV file adds `role`, `linked_to` and `source`, with the meanings given under "Indicator columns". A row first published on or after 2026-11-26 keeps the three cells of the last publication made on its own day, and later publications leave them as they are. `rolling-30d.csv` adds `role`, `description`, `linked_to`, `source` and `details`, and it is rebuilt at every publication, so its cells show each row as it is now. The feed files never carry `status` or `status_since`, and the current status of a repository is in the case's `indicators.csv`. File-hash rows in the feed files have the added cells empty, and the case's `files.csv` describes each file. The STIX and MISP day files are unchanged by these columns, except that an email address carries its `description` sentence there. In the STIX file an email address does not have the `malicious-activity` label, because it may belong to the victim of a taken-over account.
 
 Until the layout change of 2026-11-24 the feed files had three more columns about first finding, and every day file in that layout was rewritten once to drop them. On 2026-11-26 every day CSV file published before that day was rewritten once to add `role`, `linked_to` and `source`. Those cells hold the values each row had when the rewrite was made on 2026-11-26, and they are empty for file-hash rows and for rows that were no longer published then. No row was added to or removed from a day file by either rewrite.
 

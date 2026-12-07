@@ -10,17 +10,47 @@ Someone looking for a desktop version of a paid program finds a GitHub repositor
 
 A scanner that looks for commands in the README finds nothing to flag. Almost every repository has its own link, so counting shared links does not find them either.
 
+## What the reader sees
+
+The Groundwork sandbox browser loaded these pages on 2026-12-07. The first three are repositories of this case, one for each of the first three routes below. The other three are pages that such links lead to. No button was pressed.
+
+![Screenshot of a GitHub repository page](images/9a1a3a58a97b.png)
+
+*Lure repository on the telegra\.ph to GitLab route \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
+
+![Screenshot of a GitHub repository page](images/ca31428f9e16.png)
+
+*Lure repository on the Cloudflare Worker route \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
+
+![Screenshot of a GitHub repository page](images/15145726122f.png)
+
+*Lure repository on the route through uzbvidt\[\.\]club \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
+
+![Screenshot of a telegra\.ph page with a download offer](images/2496d91dbcfc.png)
+
+*A telegra\.ph page that a share link leads to \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
+
+![Screenshot of a telegra\.ph page with a download offer](images/99900616adf4.png)
+
+*A telegra\.ph page that links to the Cloudflare Worker address \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
+
+![Screenshot of a web page that offers a program for download](images/12b361476b50.png)
+
+*A fake download page on alpharhymemound\[\.\]github\[\.\]io\, reached through a share link\. Sandbox browser capture 2026\-12\-07\.*
+
 ## The routes seen
 
 - **Through `uzbvidt[.]club`.** Links from several repositories pass through this host to a ZIP file on GitLab. On 2026-12-07 the host was seen leading to one ZIP and, about eleven hours later, to a different one with a newer build.
 - **Through one Cloudflare Worker address.** Share links, and `telegra.ph` pages that other repositories link to, start a download from it. The same link gave two different ZIP files about six hours apart.
 - **Through `telegra.ph` to GitLab.** The two repositories listed here share one link with two repositories in [github-lure-page-hops](../github-lure-page-hops/). The Windows installer on this route checks for virtual machines, asks for administrator rights until it gets them, tries to exclude itself from Microsoft Defender, starts a hidden program and then shows a false error message.
+- **Through a GitHub Pages site.** Five share links led to `alpharhymemound[.]github[.]io` on 2026-12-07. One template there draws download pages for several well-known programs. Its settings file names the Cloudflare Worker address above, which is what ties it to this case. The download button was not pressed and no file was fetched from the site.
+- **Through `frost92[.]b-cdn[.]net`.** Share links also led to ZIP files named after game mods on this host. One ZIP retrieved on 2026-11-28 held 27 copies of a single Java file. That file has one class, which names functions for decryption and for starting programs, and one data file that cannot be read as it is. It was not decrypted or run, so what it installs is not known. Nothing found so far ties this host to the other routes, and it is listed as context.
 
 The files change often, so the hash of a ZIP is a poor indicator.
 
 ## What the routes deliver
 
-Four installers were read: two from the first route and one from each of the others. Each carries its own build of an information stealer. Two of the builds were compared with each other and look like one program with different keys and servers. The other two closely match its description, but their code was not compared with it. Three of the installers unpack Node.js and pass the stealer to it in memory. The one on the `telegra.ph` route is packaged differently and hides the stealer inside a packed program.
+Four installers were read: two from the first route and one from each of the next two. No file from the last two routes is among them. Each carries its own build of an information stealer. Two of the builds were compared with each other and look like one program with different keys and servers. The other two closely match its description, but their code was not compared with it. Three of the installers unpack Node.js and pass the stealer to it in memory. The one on the `telegra.ph` route is packaged differently and hides the stealer inside a packed program.
 
 What the stealer looks for is known mainly from the text and the calls inside it. It was not watched doing it.
 
@@ -36,15 +66,16 @@ The repositories were found through accounts that star known lures. Pages and do
 
 ## Indicators
 
-24 indicators, listed in [indicators.csv](indicators.csv).
+27 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 10 |
+| lure repository | 11 |
 | dead-drop page | 4 |
 | dead-drop smart contract | 4 |
 | stealer command-and-control host | 4 |
-| lure page download host | 2 |
+| lure page download host | 3 |
+| fake download page site | 1 |
 
 ## Files
 
