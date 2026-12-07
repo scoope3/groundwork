@@ -16,6 +16,230 @@
     "value": "toolset17.tools",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ehayes-9967/guitar-pro-desktop",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/albert5828/keyshot-desktop",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "uzbvidt.club",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "square-lab-8f4d.giedriusjanonis376.workers.dev",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_page_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/SparkLocustMinaret/serif-affinity-designer-2026",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/chaseboyd-17/gptlabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/terry-holmes71/devlabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/violetsanchez88/nlslabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/BlendEgretJudge/PClabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/SwordsmanMinaret/paragon-hard-disk-manager2026build",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/WinnerGeomancer26/revo-uninstaller-LatestPro2026",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/fueloutpostcraft/stellar-data-recovery2026build",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "scheduler.aquacircle.work",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; stealer_c2"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "audit0.maxpark82.wiki",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; stealer_c2"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://telegra.ph/Record-garden-review-grove-11-29",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; dead_drop"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://telegra.ph/Field-willow-coast-memo-12-04",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; dead_drop"
+   },
+   {
+    "type": "other",
+    "category": "Network activity",
+    "value": "0x137f88633b9498BDe2c9f59f8Ce4F8dC1275e391",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; resolver_contract"
+   },
+   {
+    "type": "other",
+    "category": "Network activity",
+    "value": "0x89F8d2B0E64A2A74E811332E39C2D9A371c975A3",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; resolver_contract"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "lookup9.garden-commons.today",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; stealer_c2"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://telegra.ph/Ridge-brief-11-18",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; dead_drop"
+   },
+   {
+    "type": "other",
+    "category": "Network activity",
+    "value": "0x40f45eAd6aD29074187916266acD2b2BD5Bf1d31",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; resolver_contract"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "relay.lightsquare.website",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; stealer_c2"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://telegra.ph/Trail-fresh-spring-ledger-12-06",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; dead_drop"
+   },
+   {
+    "type": "other",
+    "category": "Network activity",
+    "value": "0xe01AcD31dc4191E21a28b31BC08392892F56F703",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; resolver_contract"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "fe12fb5a80e9d678f999c2b207800b617ac6a1296fca8f8b145e4d7f455e561b",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; file_hash"
    }
   ]
  }

@@ -1,2 +1,34 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
 2026-12-07T02:52:22Z,domain,toolset17.tools,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-12-07T02:52:21Z,lure page download host,,lure page
+2026-12-07T14:57:48Z,url,https://github.com/ehayes-9967/guitar-pro-desktop,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T02:52:21Z,lure repository,,
+2026-12-07T14:57:48Z,url,https://github.com/albert5828/keyshot-desktop,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T02:52:21Z,lure repository,,
+2026-12-07T14:57:48Z,domain,uzbvidt.club,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-07T12:54:59Z,lure page download host,,lure page
+2026-12-07T14:57:48Z,domain,square-lab-8f4d.giedriusjanonis376.workers.dev,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-07T12:54:59Z,lure page download host,,lure page
+2026-12-07T14:57:48Z,url,https://github.com/SparkLocustMinaret/serif-affinity-designer-2026,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,square-lab-8f4d.giedriusjanonis376.workers.dev,lure page
+2026-12-07T14:57:48Z,url,https://github.com/chaseboyd-17/gptlabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,uzbvidt.club,lure page
+2026-12-07T14:57:48Z,url,https://github.com/terry-holmes71/devlabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,uzbvidt.club,lure page
+2026-12-07T14:57:48Z,url,https://github.com/violetsanchez88/nlslabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,uzbvidt.club,lure page
+2026-12-07T14:57:48Z,url,https://github.com/BlendEgretJudge/PClabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,uzbvidt.club,lure page
+2026-12-07T14:57:48Z,url,https://github.com/SwordsmanMinaret/paragon-hard-disk-manager2026build,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,square-lab-8f4d.giedriusjanonis376.workers.dev,lure page
+2026-12-07T14:57:48Z,url,https://github.com/WinnerGeomancer26/revo-uninstaller-LatestPro2026,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,square-lab-8f4d.giedriusjanonis376.workers.dev,lure page
+2026-12-07T14:57:48Z,url,https://github.com/fueloutpostcraft/stellar-data-recovery2026build,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-07T13:32:48Z,lure repository,square-lab-8f4d.giedriusjanonis376.workers.dev,lure page
+2026-12-07T14:57:48Z,domain,scheduler.aquacircle.work,infrastructure-setup-patterns,fake-desktop-app-share-links,stealer_c2,2026-12-07T13:32:48Z,stealer command-and-control host,,static analysis
+2026-12-07T14:57:48Z,domain,audit0.maxpark82.wiki,infrastructure-setup-patterns,fake-desktop-app-share-links,stealer_c2,2026-12-07T13:32:48Z,stealer command-and-control host,,static analysis
+2026-12-07T14:57:48Z,url,https://telegra.ph/Record-garden-review-grove-11-29,infrastructure-setup-patterns,fake-desktop-app-share-links,dead_drop,2026-12-07T13:32:48Z,dead-drop page,scheduler.aquacircle.work,static analysis
+2026-12-07T14:57:48Z,url,https://telegra.ph/Field-willow-coast-memo-12-04,infrastructure-setup-patterns,fake-desktop-app-share-links,dead_drop,2026-12-07T13:32:48Z,dead-drop page,audit0.maxpark82.wiki,static analysis
+2026-12-07T14:57:48Z,contract_address,0x137f88633b9498BDe2c9f59f8Ce4F8dC1275e391,infrastructure-setup-patterns,fake-desktop-app-share-links,resolver_contract,2026-12-07T13:32:48Z,dead-drop smart contract,,static analysis
+2026-12-07T14:57:48Z,contract_address,0x89F8d2B0E64A2A74E811332E39C2D9A371c975A3,infrastructure-setup-patterns,fake-desktop-app-share-links,resolver_contract,2026-12-07T13:32:48Z,dead-drop smart contract,,static analysis
+2026-12-07T14:57:48Z,domain,lookup9.garden-commons.today,infrastructure-setup-patterns,fake-desktop-app-share-links,stealer_c2,2026-12-07T14:53:08Z,stealer command-and-control host,,static analysis
+2026-12-07T14:57:48Z,url,https://telegra.ph/Ridge-brief-11-18,infrastructure-setup-patterns,fake-desktop-app-share-links,dead_drop,2026-12-07T14:53:08Z,dead-drop page,lookup9.garden-commons.today,static analysis
+2026-12-07T14:57:48Z,contract_address,0x40f45eAd6aD29074187916266acD2b2BD5Bf1d31,infrastructure-setup-patterns,fake-desktop-app-share-links,resolver_contract,2026-12-07T14:53:08Z,dead-drop smart contract,,static analysis
+2026-12-07T14:57:48Z,domain,relay.lightsquare.website,infrastructure-setup-patterns,fake-desktop-app-share-links,stealer_c2,2026-12-07T14:53:08Z,stealer command-and-control host,,static analysis
+2026-12-07T14:57:48Z,url,https://telegra.ph/Trail-fresh-spring-ledger-12-06,infrastructure-setup-patterns,fake-desktop-app-share-links,dead_drop,2026-12-07T14:53:08Z,dead-drop page,relay.lightsquare.website,static analysis
+2026-12-07T14:57:48Z,contract_address,0xe01AcD31dc4191E21a28b31BC08392892F56F703,infrastructure-setup-patterns,fake-desktop-app-share-links,resolver_contract,2026-12-07T14:53:08Z,dead-drop smart contract,,static analysis
+2026-12-07T14:57:48Z,sha256,a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,
+2026-12-07T14:57:48Z,sha256,3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,
+2026-12-07T14:57:48Z,sha256,2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,
+2026-12-07T14:57:48Z,sha256,fe12fb5a80e9d678f999c2b207800b617ac6a1296fca8f8b145e4d7f455e561b,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,
+2026-12-07T14:57:48Z,sha256,150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,
+2026-12-07T14:57:48Z,sha256,5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,
+2026-12-07T14:57:48Z,sha256,cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,
+2026-12-07T14:57:48Z,sha256,f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,

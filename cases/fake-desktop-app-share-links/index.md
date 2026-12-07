@@ -1,0 +1,60 @@
+# Fake desktop app repos that pass the reader through share links to an installer
+
+Category: infrastructure-setup-patterns  
+Published: 2026-12-07  
+Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-desktop-app-share-links
+
+## Summary
+
+Someone looking for a desktop version of a paid program finds a GitHub repository named after it. The README has no command to paste. A link in the README, or in the notes of a release, leads on. The link passes through one or two ordinary services and ends in a large ZIP file with an installer inside. Going by the files that were read, the promised program is not in it. The installer starts a program built to look for saved passwords, browser sessions, wallets and developer keys.
+
+A scanner that looks for commands in the README finds nothing to flag. Almost every repository has its own link, so counting shared links does not find them either.
+
+## The routes seen
+
+- **Through `uzbvidt[.]club`.** Links from several repositories pass through this host to a ZIP file on GitLab. On 2026-12-07 the host was seen leading to one ZIP and, about eleven hours later, to a different one with a newer build.
+- **Through one Cloudflare Worker address.** Share links, and `telegra.ph` pages that other repositories link to, start a download from it. The same link gave two different ZIP files about six hours apart.
+- **Through `telegra.ph` to GitLab.** The two repositories listed here share one link with two repositories in [github-lure-page-hops](../github-lure-page-hops/). The Windows installer on this route checks for virtual machines, asks for administrator rights until it gets them, tries to exclude itself from Microsoft Defender, starts a hidden program and then shows a false error message.
+
+The files change often, so the hash of a ZIP is a poor indicator.
+
+## What the routes deliver
+
+Four installers were read: two from the first route and one from each of the others. Each carries its own build of an information stealer. Two of the builds were compared with each other and look like one program with different keys and servers. The other two closely match its description, but their code was not compared with it. Three of the installers unpack Node.js and pass the stealer to it in memory. The one on the `telegra.ph` route is packaged differently and hides the stealer inside a packed program.
+
+What the stealer looks for is known mainly from the text and the calls inside it. It was not watched doing it.
+
+Each build carries a main server address and two places to look up a replacement: a `telegra.ph` page and a smart contract on Polygon. The stored values were decrypted with the key from each build, and both places give the same server as the build itself. No server was contacted.
+
+## Relation to the README-command lures
+
+All four contracts were created by the wallet already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/). That ties the stealer in both cases to one supply. It does not show that the same people run the repositories: a stealer that is rented out would use one wallet for many customers. Nobody is attributed.
+
+## How this was found
+
+The repositories were found through accounts that star known lures. Pages and downloads were opened in isolated virtual machines, and the files were read there with static tools. One installer and its hidden program were also started in a hosted sandbox set to run without a network. The hidden program stopped by itself after a few seconds, and its unpacked code was read from memory. The analysis was checked a second time against the recorded tool output, and the chain records were recomputed separately.
+
+## Indicators
+
+24 indicators, listed in [indicators.csv](indicators.csv).
+
+| Role | Count |
+| --- | --- |
+| lure repository | 10 |
+| dead-drop page | 4 |
+| dead-drop smart contract | 4 |
+| stealer command-and-control host | 4 |
+| lure page download host | 2 |
+
+## Files
+
+| SHA-256 |
+| --- |
+| `a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f` |
+| `3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d` |
+| `2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8` |
+| `fe12fb5a80e9d678f999c2b207800b617ac6a1296fca8f8b145e4d7f455e561b` |
+| `150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722` |
+| `5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399` |
+| `cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd` |
+| `f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa` |
