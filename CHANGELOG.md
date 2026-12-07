@@ -4,6 +4,7 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-07
 
+* **Correction, `toolset17.tools`:** the address returns one script to a browser and a different one to a command-line request. The command-line version downloads a program and starts it. Both scripts have been read and neither was run; the program was retrieved and has not been run.
 * **Case github-lure-page-hops: lure page download host `toolset17.tools` added.** Registered 2026-11-01; a web page that lure repositories reach through a share link leads to a second page, for macOS, whose encoded command downloads a script from this host. The script was retrieved in a sandbox and neither opened nor run.
 
 ## 2026-12-02
