@@ -19,13 +19,27 @@ Not every lure here could be followed through all four.
 
 ## Cases
 
-* **[Paste one line](cases/windows-defender-cc-lure-repos/index.md)**: most READMEs ask the reader to paste a command into PowerShell. Most of these repositories sit on the batch-made accounts.
-* **[One page further](cases/github-lure-page-hops/index.md)**: the README has no command. It links to a web page, and the download sits one or two steps further on.
-* **[Through a share link](cases/fake-desktop-app-share-links/index.md)**: most of these repositories pose as the desktop version of a known program. The link passes through one or two ordinary services. On the routes I could read to the end, it finishes in a large ZIP with an installer.
+### 1. [Fake free software that asks you to paste a command](cases/windows-defender-cc-lure-repos/index.md)
 
-**Next dig:** AI coding tools, the packages they install and the servers they connect to. I am looking for the same kind of groundwork there, and no case about it is published yet.
+You look for a free copy of a paid program. A GitHub repository appears to have it, and its README usually tells you to paste one line into PowerShell. The line downloads a script, and the script fetches and starts a program. The ones I could read are built to steal browser data, crypto wallets and developer secrets.
 
-The tooling that produces these findings is not in this repository.
+**Inside:** the GitHub accounts behind it, the download chain step by step, the hosts and the file hashes.
+
+### 2. [Fake free software that sends you to a download page](cases/github-lure-page-hops/index.md)
+
+The same bait, with no command in the README. It links to a web page, and the download is a step or two further on. One of these routes has a page for Mac users that leads to a data stealer.
+
+**Inside:** the routes, the download hosts and the servers of the Mac stealer.
+
+### 3. [Fake desktop apps behind a share link](cases/fake-desktop-app-share-links/index.md)
+
+You look for the desktop version of an app. The repository's link goes through ordinary services such as `share.google` or `telegra.ph` and ends in a large ZIP file. I read four of the installers, and each one carries a stealer.
+
+**Inside:** the routes, the stealer's servers and the file hashes.
+
+### Coming next: AI tools
+
+I am now looking for traps in the packages and add-ons that AI coding assistants install. No case on this is published yet.
 
 ## What is here
 
@@ -33,6 +47,8 @@ The tooling that produces these findings is not in this repository.
 * `cases/` one directory per published case, with the write-up, a count of its indicators by role, and `indicators.csv` with the scope and evidence type of each row.
 * `CHANGELOG.md` corrections, retractions and re-gradings, dated. If something here turns out to be wrong, that is where it is said.
 * `METHOD.md` how a case is built and graded, and what the columns and feed files mean.
+
+The tools I use to find this are private and not in this repository.
 
 ## Reading a case
 
