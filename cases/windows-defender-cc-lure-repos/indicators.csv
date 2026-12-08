@@ -499,3 +499,7 @@ email,nannikrysten@gmail.com,lure_commit_author,context,lure commit author addre
 email,moayadwudi7869@gmail.com,lure_commit_author,context,lure commit author address (may belong to a victim),"Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim",,2026-12-07,,commit record,
 email,mirandyzejo2181@gmail.com,lure_commit_author,context,lure commit author address (may belong to a victim),"Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim",,2026-12-07,,commit record,
 email,melainemummertjvjcc@gmail.com,lure_commit_author,context,lure commit author address (may belong to a victim),"Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim",,2026-12-07,,commit record,
+url,https://github.com/EmpressCottage/ROB-RUN-HACK-2026,lure_repo,operator,lure repository,GitHub repository accepted as a lure of this case,,2026-12-08,,,
+url,https://github.com/RoninCooperRear/rob-run-cheat,lure_repo,operator,lure repository,GitHub repository accepted as a lure of this case,,2026-12-08,,,
+url,https://github.com/DiameterHero/Robrun-cheat,lure_repo,operator,lure repository,GitHub repository accepted as a lure of this case,,2026-12-08,,,
+url,https://github.com/CandlemakerList/Robrun-cheat,lure_repo,operator,lure repository,GitHub repository accepted as a lure of this case,,2026-12-08,,,

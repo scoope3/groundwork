@@ -1,4 +1,18 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-08T14:42:07Z,url,https://github.com/EmpressCottage/ROB-RUN-HACK-2026,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-08T14:38:25Z,lure repository,,
+2026-12-08T14:42:07Z,url,https://github.com/RoninCooperRear/rob-run-cheat,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-08T14:38:25Z,lure repository,,
+2026-12-08T14:42:07Z,url,https://github.com/DiameterHero/Robrun-cheat,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-08T14:38:25Z,lure repository,,
+2026-12-08T14:42:07Z,url,https://github.com/CandlemakerList/Robrun-cheat,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-08T14:38:25Z,lure repository,,
+2026-12-08T14:42:07Z,url,https://github.com/caroldixon39/davinclabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T13:43:40Z,lure repository,uzbvidt.club,lure page
+2026-12-08T14:42:07Z,url,https://github.com/hazelbryant785/umbrellalabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T13:43:40Z,lure repository,uzbvidt.club,lure page
+2026-12-08T14:42:07Z,url,https://github.com/payton-ward43/premierlabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T13:43:40Z,lure repository,uzbvidt.club,lure page
+2026-12-08T14:42:07Z,url,https://github.com/feelingfirespeed/easeus-data-recovery-wizard-2026Build,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T13:43:40Z,lure repository,square-lab-8f4d.giedriusjanonis376.workers.dev,lure page
+2026-12-08T14:42:07Z,url,https://github.com/Layergloquay/neverlabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T13:43:40Z,lure repository,uzbvidt.club,lure page
+2026-12-08T14:42:07Z,url,https://github.com/DitchProviderSnap/adbelabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T13:43:40Z,lure repository,uzbvidt.club,lure page
+2026-12-08T14:42:07Z,url,https://github.com/torushorsepulse/Autodesk-Revit-2027-AI,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T14:38:25Z,lure repository,,
+2026-12-08T14:42:07Z,url,https://github.com/WatchmanTunnel/uTorrentLatestFastest,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T14:38:25Z,lure repository,,
+2026-12-08T14:42:07Z,url,https://github.com/devilcricketswitch84/davinci-resolve-studio21-ai,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T14:38:25Z,lure repository,,
+2026-12-08T14:42:07Z,url,https://github.com/UpperWolfRemain17/Ai-illustrator-2026,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-08T14:38:25Z,lure repository,,
 2026-12-08T01:37:07Z,package,pypi:mcp-aevo-server,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,malicious_package,2026-11-16T20:01:18.151096Z,malicious package,,static analysis
 2026-12-08T01:37:07Z,sha256,8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,
 2026-12-08T01:37:07Z,sha256,3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,

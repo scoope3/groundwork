@@ -11,6 +11,104 @@
   ],
   "Attribute": [
    {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/EmpressCottage/ROB-RUN-HACK-2026",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/RoninCooperRear/rob-run-cheat",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DiameterHero/Robrun-cheat",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/CandlemakerList/Robrun-cheat",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/caroldixon39/davinclabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hazelbryant785/umbrellalabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/payton-ward43/premierlabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/feelingfirespeed/easeus-data-recovery-wizard-2026Build",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Layergloquay/neverlabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DitchProviderSnap/adbelabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/torushorsepulse/Autodesk-Revit-2027-AI",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/WatchmanTunnel/uTorrentLatestFastest",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/devilcricketswitch84/davinci-resolve-studio21-ai",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/UpperWolfRemain17/Ai-illustrator-2026",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
     "type": "other",
     "category": "Payload delivery",
     "value": "pypi:mcp-aevo-server",
