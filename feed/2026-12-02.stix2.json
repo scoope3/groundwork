@@ -6,10 +6,11 @@
    "type": "indicator",
    "spec_version": "2.1",
    "id": "indicator--454d20b6-b2b4-5b81-a85f-b39db1aabf60",
-   "created": "2026-12-02T00:00:00Z",
+   "created": "2026-12-02T00:00:00.000Z",
+   "modified": "2026-12-02T00:00:00.000Z",
    "name": "url https://github.com/Wraithtasteal/eset-smart-security-2026",
    "pattern_type": "stix",
-   "valid_from": "2026-12-02T00:00:00Z",
+   "valid_from": "2026-12-02T00:00:00.000Z",
    "pattern": "[url:value = 'https://github.com/Wraithtasteal/eset-smart-security-2026']",
    "labels": [
     "malicious-activity",
