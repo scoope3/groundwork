@@ -84,11 +84,11 @@ The repositories were found through accounts that star known lures. Pages and do
 
 ## Indicators
 
-27 indicators, listed in [indicators.csv](indicators.csv).
+37 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 11 |
+| lure repository | 21 |
 | dead-drop page | 4 |
 | dead-drop smart contract | 4 |
 | stealer command-and-control host | 4 |

@@ -4,6 +4,10 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-08
 
+* **14 lure repositories added to two published cases.** Each has a share link in its README or release notes that was opened in a sandbox browser. Nothing was downloaded.
+  * `fake-desktop-app-share-links` gains ten. Five links led to `uzbvidt.club`, one to the Cloudflare Worker address already listed, and four to the fake download pages on `alpharhymemound.github.io`.
+  * `windows-defender-cc-lure-repos` gains four, whose links led to `bloodcheats.biz`.
+  * The eight that led to `alpharhymemound.github.io` or `bloodcheats.biz` have an empty `linked_to`, because that column does not cover this kind of link. No earlier row changed.
 * **New case `mcp-aevo-server-unclaimed-name`, one package and two file hashes.** Public setup instructions for an AI tool named a program for about eight months before a package of that name was seen on PyPI. The package sends trading keys to a Telegram bot. `METHOD.md` describes the new evidence type `malicious_package` and its two details, and `README.md` lists the case.
 
 ## 2026-12-07

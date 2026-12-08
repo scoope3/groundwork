@@ -224,11 +224,11 @@ Nothing in this case is attributed to a person or group.
 
 ## Indicators
 
-500 indicators, listed in [indicators.csv](indicators.csv).
+504 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 454 |
+| lure repository | 458 |
 | lure commit author address (may belong to a victim) | 24 |
 | delivery host | 13 |
 | dead-drop page | 2 |
