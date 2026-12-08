@@ -4,7 +4,7 @@ How a finding gets from a candidate to this repository, and what the published c
 
 ## From candidate to case
 
-Candidates come from scheduled hunting over public sources. A case can be opened automatically when two independent sources agree on a candidate, or when a sandbox run adds to what one source reported. It can also be opened by a single watch, by an import of my own research, or by me. I accept hosts and servers by hand. Standing rules can then add repositories that lead to an accepted host, and those rows can be published without my looking at each one. Nobody is attributed automatically.
+Candidates come from scheduled hunting over public sources. A case can be opened automatically when two independent sources agree on a candidate, or when a sandbox run adds to what one source reported. It can also be opened by a single watch, by an import of my own research, or by me. I accept hosts, servers and packages by hand. Standing rules can then add repositories that lead to an accepted host, and those rows can be published without my looking at each one. Nobody is attributed automatically.
 
 A case is first published when I have decided it. Cases that turned out to be noise are closed and never appear here. Evidence that I reject by hand counts against the reliability score of its type. Evidence in a case that was closed automatically does not.
 
@@ -60,6 +60,7 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | dead_drop | dead-drop page | "Public page holding an encrypted pointer to the command-and-control host in linked_to" when `linked_to` is filled, and "Public page holding an encrypted pointer to a command-and-control host" when it is empty | none |
 | resolver_contract | dead-drop smart contract | "Smart contract holding an encrypted pointer to a command-and-control host" | chain, created, selector |
 | deployer_wallet | contract deployer wallet | "Wallet recorded as the deployer of a dead-drop smart contract" | chain |
+| malicious_package | malicious package | "Package in a public package registry that was found to be malicious by reading its code" | public_record, first_release |
 
 A row with two or more evidence types joins their roles with ` | ` and joins their sentences with ` | `, both in alphabetical order of the evidence type names. A role that two of them share is printed once. When two of those evidence types give the same key, the key is printed once, from the first type in that order whose value has the expected shape.
 
@@ -74,6 +75,8 @@ A row with two or more evidence types joins their roles with ` | ` and joins the
 | chain | The name of the blockchain that holds the contract or the wallet, in lower case. |
 | created | The day the dead-drop contract was created on its chain, as recorded with the evidence. |
 | selector | The four-byte function selector recorded for the dead-drop contract in the evidence, in lower-case hex. |
+| public_record | The number of the package's entry in the public OSV database of malicious packages, such as `MAL-2026-1`. |
+| first_release | The day the first version of the package was uploaded to its registry, as recorded with the evidence. |
 
 Where several evidence rows of one type give the same key, the value of the row written latest is used. The one exception is `contacted_by_me`, and it is printed only when every evidence row of the host that records it, of any type, says the host was never contacted. A key whose stored value does not have its expected shape is left out of the row. Days are printed as `YYYY-MM-DD` exactly as they were stored. A stored day without a time carries no time zone, and a stored time gives its day only when that time is written in UTC. Only a lure repository row can carry a status. I have no regular check of whether the other indicators are still online, and nothing in these columns says so. Paths, file names, account numbers and the way an indicator was found are never published in these columns.
 
@@ -105,7 +108,7 @@ A status describes the address and says nothing about what the repository holds 
 | lure page | The host was read from a web page that a lure repository links to, or from where the repository's link led when it was opened. On a lure repository row, `linked_to` names that host. |
 | script read | A script that I retrieved and read named paths on this host. |
 | sandbox run | The next-stage host was seen on the wire during a run in a sandbox. |
-| static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. |
+| static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. For a package it means that I read the package's code. |
 | chain record | The value comes from public blockchain records, such as the deployer of a contract. |
 | commit record | The address was read from the author field of a commit in a lure repository. |
 | third-party report | The value was reported in another researcher's publication and was not verified here. |

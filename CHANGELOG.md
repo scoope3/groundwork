@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-08
+
+* **New case `mcp-aevo-server-unclaimed-name`, one package and two file hashes.** Public setup instructions for an AI tool named a program for about eight months before a package of that name was seen on PyPI. The package sends trading keys to a Telegram bot. `METHOD.md` describes the new evidence type `malicious_package` and its two details, and `README.md` lists the case.
+
 ## 2026-12-07
 
 * **The `operator` scope is defined more narrowly in `METHOD.md` and `README.md`.** The old wording said it establishes that the same person or group controls two things. Most rows with that scope are lure repositories that lead to a listed host, and they do not show who owns the account. No row changed.

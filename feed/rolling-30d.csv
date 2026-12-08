@@ -564,3 +564,6 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,desc
 2026-12-07T14:57:48Z,sha256,5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,,,
 2026-12-07T14:57:48Z,sha256,cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,,,
 2026-12-07T14:57:48Z,sha256,f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa,infrastructure-setup-patterns,fake-desktop-app-share-links,file_hash,,,,,,
+2026-12-08T01:37:07Z,package,pypi:mcp-aevo-server,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,malicious_package,2026-11-16T20:01:18.151096Z,malicious package,Package in a public package registry that was found to be malicious by reading its code,,static analysis,public_record=MAL-2026-20068; first_release=2026-11-16
+2026-12-08T01:37:07Z,sha256,8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,,,
+2026-12-08T01:37:07Z,sha256,3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,,,

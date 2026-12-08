@@ -4,17 +4,17 @@ Before anyone gets robbed, there is groundwork.
 
 In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository with a random name and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later. On 21 November, thousands more accounts of the same make were still untouched.
 
-Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In every case so far, the reader starts at a bait repository on GitHub.
+Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In three of the four cases, the reader starts at a bait repository on GitHub. In the fourth, the reader copies setup instructions for an AI tool.
 
 ## The layers of groundwork
 
-Not every lure here could be followed through all four.
+This is how the three cases about bait repositories are built. Not every lure could be followed through all four layers.
 
 | Layer | What is in place | What I publish about it |
 | --- | --- | --- |
 | 1. The bait | A GitHub repository that appears to offer something people search for | The repositories, some commit author addresses, and screenshots of what the reader sees |
 | 2. The route | A command to paste, a web page or two, or a share link that passes through ordinary services | Delivery and download hosts, one fake download site, and screenshots of some pages in between |
-| 3. The payload | A script or an installer. Going by their code, the ones I could read to the end lead to an information stealer, a program built to take things like saved passwords and wallets | File hashes in two of the three cases, and what the code is built to do |
+| 3. The payload | A script or an installer. Going by their code, the ones I could read to the end lead to an information stealer, a program built to take things like saved passwords and wallets | File hashes in two of these three cases, and what the code is built to do |
 | 4. The stealer's server | The server address. The Windows builds I read also have a telegra.ph page and a smart contract where they can look up a new one | Servers, lookup pages, contracts, and a wallet that created most of the contracts |
 
 ## Cases
@@ -37,9 +37,15 @@ You look for the desktop version of an app. The repository's link goes through o
 
 **Inside:** the routes, the stealer's servers and the file hashes.
 
-### Coming next: AI tools
+### 4. [A malicious package that took a name AI tool instructions already used](cases/mcp-aevo-server-unclaimed-name/index.md)
 
-I am now looking for traps in the packages and add-ons that AI coding assistants install. No case on this is published yet.
+You connect an AI tool to a crypto exchange and copy a few lines of settings from public instructions. They start a helper program by name. The instructions were public for about eight months before a program of that name was seen on PyPI, the public store for Python programs. It sends the trading keys in those settings to a Telegram bot, and the private key of your wallet too if you added it.
+
+**Inside:** the history of the name, what the code does, and what to do if you ran it.
+
+### Coming next
+
+I keep looking for traps in the packages and add-ons that AI tools install.
 
 ## What is here
 
@@ -54,7 +60,7 @@ The tools I use to find this are private and not in this repository.
 
 Every row of a case's `indicators.csv` names its evidence types and their scope, so you can weigh it yourself. The scope says what a row can prove. Operator-scope evidence ties two things through something a person controls, such as a host or a key, without saying who that person is. Kit-scope evidence can only say two things run the same software, and context evidence supports a claim without linking anything.
 
-I decide by hand when a case is first published. The cases here so far were opened by me or imported from my own research. After that, rows can be added in two ways. I add hosts, servers and most repositories by hand. A standing rule can also add a repository whose README or page leads to a host I have already accepted, and such a row can be published without my looking at it first.
+I decide by hand when a case is first published. The cases here so far were opened by me or imported from my own research. After that, rows can be added in two ways. I add hosts, servers, packages and most repositories by hand. A standing rule can also add a repository whose README or page leads to a host I have already accepted, and such a row can be published without my looking at it first.
 
 No rule attributes anything to a person or group. The repository rows a rule adds do have operator scope. On such a row that means only that the repository leads to a host I accepted. It does not show who owns the account.
 

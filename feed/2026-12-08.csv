@@ -1,0 +1,4 @@
+published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-08T01:37:07Z,package,pypi:mcp-aevo-server,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,malicious_package,2026-11-16T20:01:18.151096Z,malicious package,,static analysis
+2026-12-08T01:37:07Z,sha256,8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,
+2026-12-08T01:37:07Z,sha256,3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,
