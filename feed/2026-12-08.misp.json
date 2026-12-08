@@ -1,0 +1,36 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-08",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "other",
+    "category": "Payload delivery",
+    "value": "pypi:mcp-aevo-server",
+    "to_ids": false,
+    "comment": "case mcp-aevo-server-unclaimed-name; malicious_package"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc",
+    "to_ids": false,
+    "comment": "case mcp-aevo-server-unclaimed-name; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6",
+    "to_ids": false,
+    "comment": "case mcp-aevo-server-unclaimed-name; file_hash"
+   }
+  ]
+ }
+}
