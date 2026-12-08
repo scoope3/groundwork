@@ -52,9 +52,27 @@ The files change often, so the hash of a ZIP is a poor indicator.
 
 Four installers were read: two from the first route and one from each of the next two. No file from the last two routes is among them. Each carries its own build of an information stealer. Two of the builds were compared with each other and look like one program with different keys and servers. The other two closely match its description, but their code was not compared with it. Three of the installers unpack Node.js and pass the stealer to it in memory. The one on the `telegra.ph` route is packaged differently and hides the stealer inside a packed program.
 
+The figure shows the three installers that use Node.js. Node.js itself is a normal, harmless tool. The installer brings it along so that its scripts can start the stealer.
+
+![Four boxes joined by arrows\. A ZIP file leads to an MSI installer with Node\.js and then to scripts and the stealer\.](images/67b66285754e.png)
+
+*Figure\. How three of the four Windows installers start the stealer\. Drawn from a read of the files on 2026\-12\-07\.*
+
+The installer on the `telegra.ph` route works differently. The figure shows its steps in the order of its code. The last one is a false error message, so a reader who sees it may think that nothing was installed.
+
+![Six numbered steps from a check for virtual machines to a false error message](images/bce792a16834.png)
+
+*Figure\. Steps of the Windows installer on the telegra\.ph route\. Drawn from a read of its code on 2026\-12\-07\.*
+
 What the stealer looks for is known mainly from the text and the calls inside it. It was not watched doing it.
 
 Each build carries a main server address and two places to look up a replacement: a `telegra.ph` page and a smart contract on Polygon. The stored values were decrypted with the key from each build, and both places give the same server as the build itself. No server was contacted.
+
+The figure shows the four builds with their servers and pages. The contracts were made between 2026-11-18 and 2026-12-06.
+
+![Four cards in order of date\. Each names the day of the contract and the server and the telegra\.ph page of one build\.](images/159bfcdb124e.png)
+
+*Figure\. The four stealer builds read for this case\. All four contracts come from one wallet\. No stealer server was contacted\.*
 
 ## Relation to the README-command lures
 
