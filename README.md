@@ -74,6 +74,6 @@ Indicators are published only from cases I have decided to publish. Some pages a
 
 ## Using the feed
 
-The feed comes as CSV, as a MISP event and as a STIX-style bundle. The indicators in the bundle have no `modified` time, which STIX 2.1 requires, so a strict reader may refuse it. Smart contracts and wallets use a custom pattern. Everything is TLP:CLEAR unless a case page says otherwise. No case here attributes anything to a person or group.
+The feed comes as CSV, as a MISP event and as a STIX-style bundle. Every indicator in the bundle has the fields STIX 2.1 requires. Smart contracts and wallets use a custom pattern. Everything is TLP:CLEAR unless a case page says otherwise. No case here attributes anything to a person or group.
 
 No licence has been chosen yet for the write-ups; the indicator files may be used freely with a link back.

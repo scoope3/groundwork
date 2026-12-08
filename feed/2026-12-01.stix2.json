@@ -6,10 +6,11 @@
    "type": "indicator",
    "spec_version": "2.1",
    "id": "indicator--2970d333-539a-5809-a432-74a0b0ca9260",
-   "created": "2026-12-01T00:00:00Z",
+   "created": "2026-12-01T00:00:00.000Z",
+   "modified": "2026-12-01T00:00:00.000Z",
    "name": "domain bloodcheats.biz",
    "pattern_type": "stix",
-   "valid_from": "2026-12-01T00:00:00Z",
+   "valid_from": "2026-12-01T00:00:00.000Z",
    "pattern": "[domain-name:value = 'bloodcheats.biz']",
    "labels": [
     "malicious-activity",

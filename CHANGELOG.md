@@ -4,6 +4,7 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-08
 
+* **STIX files, missing field added.** STIX 2.1 requires a `modified` time on every indicator and at least milliseconds in `created` and `modified`. The 15 STIX day files published so far had neither. Each was rewritten once to add `modified`, equal to `created`, and to write the times with milliseconds. Ids, patterns and labels are unchanged, and no indicator was added or removed. The CSV and MISP files are unchanged.
 * **New case `weex-mcp-unclaimed-name`, one package and two file hashes.** The README of a public project told readers to install `weex-mcp` from PyPI, and on 2026-12-08 someone else published malware under that name. Version 0.1.0 was read and not run. Version 0.1.1 was not read. `README.md` lists the case. No earlier row changed.
 * **14 lure repositories added to two published cases.** Each has a share link in its README or release notes that was opened in a sandbox browser. Nothing was downloaded.
   * `fake-desktop-app-share-links` gains ten. Five links led to `uzbvidt.club`, one to the Cloudflare Worker address already listed, and four to the fake download pages on `alpharhymemound.github.io`.
