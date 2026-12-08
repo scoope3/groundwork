@@ -1,0 +1,2 @@
+type,value,evidence_types,scopes,role,description,linked_to,recorded,details,source,source_detail
+package,pypi:weex-mcp,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-08,public_record=MAL-2026-21600; first_release=2026-12-08,static analysis,

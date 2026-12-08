@@ -4,7 +4,7 @@ Before anyone gets robbed, there is groundwork.
 
 In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository with a random name and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later. On 21 November, thousands more accounts of the same make were still untouched.
 
-Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In three of the four cases, the reader starts at a bait repository on GitHub. In the fourth, the reader copies setup instructions for an AI tool.
+Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In three of the five cases, the reader starts at a bait repository on GitHub. In the other two, the reader follows public setup instructions for an AI tool.
 
 ## The layers of groundwork
 
@@ -42,6 +42,12 @@ You look for the desktop version of an app. The repository's link goes through o
 You connect an AI tool to a crypto exchange and copy a few lines of settings from public instructions. They start a helper program by name. The instructions were public for about eight months before a program of that name was seen on PyPI, the public store for Python programs. It sends the trading keys in those settings to a Telegram bot, and the private key of your wallet too if you added it.
 
 **Inside:** the history of the name, what the code does, and what to do if you ran it.
+
+### 5. [Malware took the package name that a trading project's instructions used](cases/weex-mcp-unclaimed-name/index.md)
+
+You want to connect an AI tool to the crypto platform WEEX and follow the README of a public project. It tells you to install a package from PyPI by name. The line had been there for almost four months when someone else published malware under that name. Once loaded, it sends API keys and other secrets from your computer to a stranger's server.
+
+**Inside:** the history of the name, what the code does, and what to do if you installed it.
 
 ### Coming next
 
