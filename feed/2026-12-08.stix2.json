@@ -239,6 +239,48 @@
     "malicious-activity",
     "ai-devtool-supply-chain"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ef9a318a-72d2-54bd-a2f4-4f9732e45e4f",
+   "created": "2026-12-08T00:00:00Z",
+   "name": "package pypi:weex-mcp",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T00:00:00Z",
+   "pattern": "[software:name = 'weex-mcp']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--adf8e1a1-bb22-522d-b978-5ab73aead3ba",
+   "created": "2026-12-08T00:00:00Z",
+   "name": "sha256 ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = 'ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1b7797a8-9fb3-59fc-ab74-15f9e94967da",
+   "created": "2026-12-08T00:00:00Z",
+   "name": "sha256 f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-08T00:00:00Z",
+   "pattern": "[file:hashes.'SHA-256' = 'f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
   }
  ]
 }

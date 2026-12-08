@@ -581,3 +581,6 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,desc
 2026-12-08T01:37:07Z,package,pypi:mcp-aevo-server,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,malicious_package,2026-11-16T20:01:18.151096Z,malicious package,Package in a public package registry that was found to be malicious by reading its code,,static analysis,public_record=MAL-2026-20068; first_release=2026-11-16
 2026-12-08T01:37:07Z,sha256,8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,,,
 2026-12-08T01:37:07Z,sha256,3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6,ai-devtool-supply-chain,mcp-aevo-server-unclaimed-name,file_hash,,,,,,
+2026-12-08T16:53:05Z,package,pypi:weex-mcp,ai-devtool-supply-chain,weex-mcp-unclaimed-name,malicious_package,2026-12-08T12:02:32.552105Z,malicious package,Package in a public package registry that was found to be malicious by reading its code,,static analysis,public_record=MAL-2026-21600; first_release=2026-12-08
+2026-12-08T16:53:05Z,sha256,ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9,ai-devtool-supply-chain,weex-mcp-unclaimed-name,file_hash,,,,,,
+2026-12-08T16:53:05Z,sha256,f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef,ai-devtool-supply-chain,weex-mcp-unclaimed-name,file_hash,,,,,,

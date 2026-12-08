@@ -128,6 +128,27 @@
     "value": "3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6",
     "to_ids": false,
     "comment": "case mcp-aevo-server-unclaimed-name; file_hash"
+   },
+   {
+    "type": "other",
+    "category": "Payload delivery",
+    "value": "pypi:weex-mcp",
+    "to_ids": false,
+    "comment": "case weex-mcp-unclaimed-name; malicious_package"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9",
+    "to_ids": false,
+    "comment": "case weex-mcp-unclaimed-name; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef",
+    "to_ids": false,
+    "comment": "case weex-mcp-unclaimed-name; file_hash"
    }
   ]
  }
