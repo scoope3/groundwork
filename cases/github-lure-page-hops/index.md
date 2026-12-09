@@ -6,11 +6,11 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/github-lure-page
 
 ## Summary
 
-Someone looking for a free copy of paid software finds a GitHub repository that appears to offer it. The README has no command to paste. It links to a web page instead, and the download sits one or two steps further on. A scanner that looks only for commands in the README would probably miss these repositories.
+Someone looking for a free copy of paid software or a game trainer finds a GitHub repository that appears to offer it. The README has no command to paste. It links to a web page instead, and the download sits one or two steps further on. A scanner that looks only for commands in the README would probably miss these repositories.
 
 ## What the reader sees
 
-The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two are repositories whose GitHub Pages site sends the reader on to a host in this case. The third is the GitHub Pages site of a lure repository.
+The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two are lure repositories for paid software. The third is the GitHub Pages site of a lure repository that offers a gameplay enhancer for a video game. Where each page led next is not visible in the pictures. It was read from the recorded page text, and the `linked_to` column of `indicators.csv` gives it for each repository where it was recorded.
 
 ![Screenshot of a GitHub repository page](images/ff5765d9646b.png)
 
