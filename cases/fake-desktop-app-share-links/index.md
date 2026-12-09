@@ -12,7 +12,7 @@ A scanner that looks only for commands in the README would probably miss these r
 
 ## What the reader sees
 
-The first three are repositories of this case, one for each of the first three routes below. The other three are pages that such links lead to. No button was pressed.
+The first three are repositories of this case, one for each of the first three routes below. The other three are pages that such links lead to. No button was pressed. The links themselves are not visible in the pictures.
 
 ![Screenshot of a GitHub repository page](images/0451d2a77020.png)
 

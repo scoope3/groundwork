@@ -78,7 +78,7 @@ How the creation times cluster suggests that one party created the accounts in b
 
 Accounts of the same make were also seen carrying a different lure kit on other hosts. Whose lure a repository holds is therefore shown by the host in the command, whatever the shape or batch of the account.
 
-Two sets of accounts were seen starring lures in bursts. No account is named here, because who controls these accounts is not known.
+Two sets of accounts were seen starring lures in bursts. None of these starring accounts is named here, because who controls them is not known.
 
 ## The download chain
 
