@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-09
+
+* **Case pages `weex-mcp-unclaimed-name` and `mcp-aevo-server-unclaimed-name`, new titles and pictures.** The drawn figures are replaced by screenshots of the analysis: file hashes, the lines of code that collect and send the keys, the public OSV records and, for `mcp-aevo-server`, the stored sandbox record of its run. No finding, indicator or hash changed.
+
 ## 2026-12-08
 
 * **STIX files, missing field added.** STIX 2.1 requires a `modified` time on every indicator and at least milliseconds in `created` and `modified`. The 15 STIX day files published so far had neither. Each was rewritten once to add `modified`, equal to `created`, and to write the times with milliseconds. Ids, patterns and labels are unchanged, and no indicator was added or removed. The CSV and MISP files are unchanged.

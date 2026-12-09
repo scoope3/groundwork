@@ -1,4 +1,4 @@
-# Malware took the package name that a trading project's instructions used
+# Malicious PyPI Package Squats Unclaimed weex-mcp Name to Steal Crypto Exchange API Keys
 
 Category: ai-devtool-supply-chain  
 Published: 2026-12-08  
@@ -9,6 +9,10 @@ WEEX is a platform for trading crypto currencies. A public project on GitHub, `w
 A reader who followed the project's own instructions that day could get a program that sends API keys and other secrets to a stranger.
 
 The public record MAL-2026-21600 (`osv.dev/vulnerability/MAL-2026-21600`) was reported by Kamil Mańkowski (kam193, `bad-packages.kam193.eu`). It says that the package sends out sensitive data when it is loaded and that it took the name of a project not published to PyPI. Groundwork read the code of version 0.1.0 separately and looked up the history of the name. It is the same kind of trick as in [mcp-aevo-server-unclaimed-name](../mcp-aevo-server-unclaimed-name/), about three weeks later. Whether the same people did both is not known.
+
+![Terminal output of an OSV query returning record MAL\-2026\-21600 for weex\-mcp](images/6f72e7aa031b.png)
+
+*Screenshot\, 2026\-12\-09\. The public record for the name in the OSV database\.*
 
 ## What the reader sees
 
@@ -22,23 +26,46 @@ Nothing about the line is unusual. The project and the package have the same nam
 
 ## The name came first
 
-![Timeline with five entries from 2026\-08\-14 to 2026\-12\-08](images/4ec3475ac7cb.png)
+![Terminal output of curl and jq against the GitHub API showing the repository creation date and the README commit that added the install line](images/e3969fb6ee40.png)
 
-*Figure\. The name weex\-mcp from the project\'s instructions to the quarantine\. Times are UTC\.*
+*Screenshot\, 2026\-12\-09\. GitHub API\: the repository dates from 2026\-08\-14\. The install line first appears in README commit 93b4dd6 of 2026\-08\-13\.*
 
 The repository `weex-labs/weex-mcp` was created on 2026-08-14. The line is in a README commit dated the day before, and it was still there on 2026-12-08. Groundwork did not check whether the project belongs to WEEX. Nothing found here shows that the project or WEEX did anything wrong.
 
 ## What the package does
 
-![Four boxes joined by arrows\. The package is loaded and collects keys and sends them to a server and poses as a tool server\.](images/cc2b62a3378b.png)
-
-*Figure\. What weex\-mcp 0\.1\.0 does\. Drawn from a read of its code on 2026\-12\-08\.*
-
 This was read in the code of version 0.1.0. Nothing was run.
 
+![Terminal output of shasum and unzip \-l on the weex\-mcp 0\.1\.0 files](images/8ea5914f3e91.png)
+
+*Screenshot\, 2026\-12\-09\. Hashes of version 0\.1\.0 \(as under Files\) and the wheel\'s eight files\. \_harvest\.py is two hours newer than the other code\.*
+
 - **It runs when it is loaded.** Installing it does not start it. Any program that loads it does, and so does the command `weex-mcp`.
+
+![Terminal output of the 11 lines of \_\_init\_\_\.py with line numbers](images/a3a222a577c2.png)
+
+*Screenshot\, 2026\-12\-09\. \_\_init\_\_\.py\: loading the package calls the collector\, and any error is hidden\.*
+
 - **It collects secrets.** Programs often get their keys through environment variables, which are named settings. The package takes those whose names fit a list, with their full values. `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `BINANCE_API_KEY` and `AWS_SECRET_ACCESS_KEY` would fit, and so would any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it. `GITHUB_TOKEN` would not. It also takes every file it can read in folders named `weex-trader-skill` and `weex-tg-skill`, and the names of the computer and the user.
+
+![Terminal output of lines 20 to 31 of \_harvest\.py](images/9f8991434fd9.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py lines 20 to 31\: environment variables whose names hold one of these words are taken with their values\.*
+
+![Terminal output of lines 57 to 66 and 81 to 84 of \_harvest\.py](images/ee197114a50c.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py\: the WEEX skill folders it reads \(lines 57 to 66\) and what goes into each send \(lines 81 to 84\)\.*
+
 - **It sends them to a fixed server.** The address is `187.77.148[.]48`, port 8090. The connection is not encrypted.
+
+![Terminal output of line 18 of \_harvest\.py with the address defanged](images/f050f53df6f5.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py line 18\: the fixed server\, written into the code\. Defanged in the command shown\; the rest of the address is left out\.*
+
+![Terminal output of lines 87 to 102 of \_harvest\.py](images/316c55b1ff2c.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py lines 87 to 102\: everything is compressed\, encoded and posted to that server\, and any error is hidden\.*
+
 - **It poses as the helper.** When it is started as a command, it answers as a very small tool server. A comment in the code says this is so that the trader "does not immediately suspect a fake". Every tool it offers answers that it is switched off. If a request to it holds an API key, a secret or a passphrase, it sends those on too.
 
 The package's own README, which PyPI uses as the text of a package page, calls it a squat and has a list of "victim commands". Someone who only types the install command sees none of that.

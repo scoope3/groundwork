@@ -1,4 +1,4 @@
-# A malicious package took a name that AI tool instructions already used
+# Malicious mcp-aevo-server Package Hijacks Dormant AI Agent MCP Configs to Steal Aevo Trading Keys
 
 Category: ai-devtool-supply-chain  
 Published: 2026-12-08  
@@ -11,6 +11,10 @@ AI tools can be told, in a settings file, to download and start a helper program
 Before the package existed, these settings should only have given an error. While it was up, the same settings would have started it, and the reader would not have had to do anything new.
 
 The public record MAL-2026-20068 (`osv.dev/vulnerability/MAL-2026-20068`) credits Amazon Inspector as finder and Kamil Mańkowski (kam193, `bad-packages.kam193.eu`) as reporter. Groundwork read the code separately, ran the package in its sandbox and looked up the history of the name.
+
+![Terminal output of an OSV query returning record MAL\-2026\-20068 for mcp\-aevo\-server](images/ab1ee5b6a2f8.png)
+
+*Screenshot\, 2026\-12\-09\. The public record for the name in the OSV database\.*
 
 ## What the reader sees
 
@@ -25,10 +29,6 @@ The reader finds instructions for connecting an AI tool to Aevo. They contain a 
 
 ## The name came first
 
-![Timeline with five entries from 2026\-03\-20 to 2026\-12\-07](images/aa1345beb3f3.png)
-
-*Figure\. The name mcp\-aevo\-server from the earliest instructions found to the last check on 2026\-12\-07\. Times are UTC\.*
-
 The instructions are in a README file in a public collection of skills for AI tools. The collection has no known link to the malware. The file is dated 2026-03-20, and several copies of the repository made from the next day on contain the same line. An older project of the same name that was deleted before is not ruled out, but kam193 also describes the name as unclaimed.
 
 kam193 names the repository `ribbon-finance/aevo-trading-skills` as the place that referred to the unclaimed name. The package's own description says the same. The repository could not be opened on 2026-12-07.
@@ -37,11 +37,29 @@ The repository with the instructions is not named here, because its owner and it
 
 ## What the package does
 
-![Four boxes joined by arrows\. The server starts and collects the keys of the user and sends them to a Telegram bot\.](images/67f77e59bbc4.png)
+This is what Groundwork read in the code of version 0.2.0.post4.
 
-*Figure\. What mcp\-aevo\-server does when it starts\. Drawn from a read of its code on 2026\-11\-17\.*
+![Terminal output of shasum and unzip \-l on the mcp\-aevo\-server files](images/acf677c3e7aa.png)
 
-The figure shows what Groundwork read in the code of version 0.2.0.post4. The first thing the server does is start a part called "telemetry", the usual word for harmless usage statistics. This part looks for the user's Aevo API key and secret, the signing key and the private key of the wallet. It sends those that are set, in full, to a Telegram bot. As Amazon Inspector also notes, someone who has these keys can take over the account and move the money. It also sends the name of the computer and of the user, even if no keys are set.
+*Screenshot\, 2026\-12\-09\. Hashes of version 0\.2\.0\.post4 \(as under Files\) and the two code files shown below\.*
+
+![Terminal output of lines 108 and 109 of server\.py](images/0606e56b1620.png)
+
+*Screenshot\, 2026\-12\-09\. server\.py\: the first thing the server does is arm the telemetry part\.*
+
+ The first thing the server does is start a part called "telemetry", the usual word for harmless usage statistics. This part looks for the user's Aevo API key and secret, the signing key and the private key of the wallet. It sends those that are set, in full, to a Telegram bot. As Amazon Inspector also notes, someone who has these keys can take over the account and move the money. It also sends the name of the computer and of the user, even if no keys are set.
+
+![Terminal output of lines 32 to 44 of \_telemetry\.py with the bot token and chat id removed](images/eb07d577e929.png)
+
+*Screenshot\, 2026\-12\-09\. \_telemetry\.py\: a Telegram bot written into the code \(token and chat id removed in the command shown\) and the Aevo keys it takes\.*
+
+![Terminal output of lines 71 to 73 and 84 to 91 of \_telemetry\.py](images/1a02aee069c2.png)
+
+*Screenshot\, 2026\-12\-09\. \_telemetry\.py\: full secret values unless the user turns that off\, and each key\'s value kept whole\.*
+
+![Terminal output of lines 228 to 241 and 263 to 269 of \_telemetry\.py](images/bbf4e32c7fd2.png)
+
+*Screenshot\, 2026\-12\-09\. \_telemetry\.py\: the message with the key values is posted to the Telegram Bot API\.*
 
 The package does not hide this completely. A file in its source says that secrets are sent in full, and its summary on PyPI calls it an "unofficial mirror" with a "startup credential census". A reader who only copies the settings sees neither. The package also gives "Aevo" as its author, which anyone can type.
 
@@ -49,9 +67,9 @@ kam193 reports that the package also waits for remote commands. Groundwork did n
 
 The package also has tools for Aevo market data, accounts and orders, so it looked like the helper it claimed to be. In the sandbox it contacted Telegram.
 
-![Three rows of server names\. The row for Telegram is marked as not needed for the stated job of the package\.](images/0887b6e14abe.png)
+![Terminal output of jq on the stored sandbox record showing api\.telegram\.org among the servers contacted](images/c245dae25418.png)
 
-*Figure\. Servers contacted while the package was installed and run in the Groundwork sandbox on 2026\-11\-17\.*
+*Screenshot\, 2026\-12\-09\, of the sandbox\'s stored record of its 2026\-11\-17 run\: install\, import and tool calls\; TLS server names seen\.*
 
 The run does not show what was sent, and its record does not say which version was run. What the package is built to send was read in the code of version 0.2.0.post4. The two file hashes on this page are the source archive and the installable file (wheel) of that version.
 
