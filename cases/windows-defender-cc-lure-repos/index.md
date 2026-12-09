@@ -1,4 +1,4 @@
-# GitHub lure repos on aged batch-made accounts, and the information stealer one of their download chains delivers
+# Cracked-Software Lures on Aged GitHub Accounts Lead to a Suspected Infostealer via PowerShell One-Liner
 
 Category: infrastructure-setup-patterns  
 Published: 2026-11-20  
