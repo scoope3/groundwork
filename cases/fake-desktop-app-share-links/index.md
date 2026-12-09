@@ -14,7 +14,7 @@ A scanner that looks only for commands in the README would probably miss these r
 
 The Groundwork sandbox browser loaded these pages on 2026-12-07. The first three are repositories of this case, one for each of the first three routes below. The other three are pages that such links lead to. No button was pressed.
 
-![Screenshot of a GitHub repository page](images/0f71893085c7.png)
+![Screenshot of a GitHub repository page](images/0451d2a77020.png)
 
 *Lure repository on the telegra\.ph to GitLab route \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
 
@@ -22,7 +22,7 @@ The Groundwork sandbox browser loaded these pages on 2026-12-07. The first three
 
 *Lure repository on the Cloudflare Worker route \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
 
-![Screenshot of a GitHub repository page](images/a24a3b702256.png)
+![Screenshot of a GitHub repository page](images/09a8de6f4724.png)
 
 *Lure repository on the route through uzbvidt\[\.\]club \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
 
