@@ -98,19 +98,15 @@ On the hosts tested here, the pasted command fetched a PowerShell loader script.
 4. The program from the archive starts at about 6.3 seconds and exits at about 10.1 seconds.
 5. Two further steps are known only from reading the code and were not seen.
 
-The figure shows the same run with times. The grey step is the line in the README. Green steps ran in the sandbox. Orange steps were read in the code and were not seen happening here. From the start of the loader to the end of the final program took about ten seconds.
-
-![Timeline of the devtools8\[\.\]lol chain\. The loader starts at 0\.1 seconds and the final program exits at 10\.1 seconds\. Two later steps are marked not seen\.](images/e0cece9ec71a.png)
-
-*Figure drawn from a sandbox run on Windows 10 and a read of the code\. Command lines are shortened\. Download sizes are data received\.*
+From the start of the loader to the end of the final program took about ten seconds in the sandbox run.
 
 Triage recorded no network traffic from the program and no child process, and none of its file-write or persistence signatures fired. Its memory dumps point strongly to one of its anti-VM checks firing and sending it to a routine that sleeps a few seconds and exits, though that stays an inference. The loader's comments are in Russian, which is not reliable evidence of who wrote it.
 
-This is the routine the program runs when one of its checks for analysis machines makes it quit, as machine code with notes added. It picks a pause of 2 to 10 seconds, waits, and ends with exit code 0, the code for a program that finished normally. The exit code gives no sign that a check made it quit.
+Below is the routine that, by the reading of the analysis, the program runs when one of its checks for analysis machines makes it quit. The disassembler radare2 printed it from a memory dump of the program that the public sandbox saved, after the dump's SHA-256 was found to match the one recorded in November. The picture shows the pause being worked out: a random number is cut down to 0 to 7,999 and 2,000 is added, which gives 2,000 to 9,999, read as milliseconds, so 2 to 10 seconds. The two calls that follow have no names in a memory dump. The November static analysis read the first as a sleep for that pause and the second as the exit, with its code set to 0 just before it (`xor ecx, ecx`), the code for a program that finished normally. If that reading is right, the exit code gives no sign that a check made it quit.
 
-![Machine code of a routine that waits 2 to 10 seconds and exits with code 0](images/c577250e54ee.png)
+![radare2 disassembly that works out a pause of 2\,000 to 9\,999 and then makes two unnamed calls](images/1307287f611c.png)
 
-*Figure\. Disassembly of one exit routine of the devtools8\[\.\]lol program with notes added\. One helper call is left out\.*
+*Saved output of a 2026\-12\-09 REMnux run\: radare2 disassembly at 0x1400274a8 in the memory dump from the public Triage run\. No names or notes added\.*
 
 The quickrun31[.]cc and pkgsetup[.]cc chains ran in Triage in the same order. Each fetched an archive and an unpacker from the host itself and then started a program from the archive, which started svchost.exe. The quickrun31[.]cc program was read statically and taken for a newer build of the same family. The pkgsetup[.]cc program has not been read, so its family is not known.
 
@@ -120,21 +116,17 @@ For ps-ps[.]cc, power-shell[.]cc, git-software[.]cc and windows-defender[.]cc th
 
 Three lures from 2026-11-17 also carry a macOS command for appget29[.]tools. In a public macOS sandbox the file it downloads profiled the machine and showed a fake "System Settings" password prompt. Its family and what it takes afterwards are not known.
 
-By a static read of its code, the program at the end of the devtools8[.]lol chain is taken to be an information stealer. Its task-list strings suggest it can download and run further tasks. It was never observed stealing anything. Its code checks for virtual machines, analysis tools and ten interface languages. It is built to take browser data, wallets, password-manager data and developer secrets. It decrypts its server address from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. For this build that address is meta3[.]grovestack[.]one:443, and the server was never contacted.
+By a static read of its code, the program at the end of the devtools8[.]lol chain is taken to be an information stealer. Its task-list strings suggest it can download and run further tasks. It was never observed stealing anything. Its code checks for virtual machines, analysis tools and ten interface languages. It decrypts its server address from a value built into the program, from a telegra[.]ph page and from a Polygon smart contract. For this build that address is meta3[.]grovestack[.]one:443, and the server was never contacted.
 
-The program keeps 1,476 pieces of its text encrypted. They were decrypted from memory dumps during the analysis. The figure shows examples of what the program is built to take, and the fields of a task list. `.ssh`, `.aws`, `.kube` and `.env` are folders and files where developers keep keys and passwords. The names in the middle are analysis tools, and user or computer names, that the program checks for. It stores those only as hashes, a kind of fingerprint, and they were recovered by trying likely names until one matched. All of this shows what the program was built for. It does not show it happening.
+The program keeps 1,476 pieces of its text encrypted. They were decrypted from memory dumps during the analysis. It is built to take browser logins and cookies, data of about 90 wallet products, password-manager data, and the folders and files `.ssh`, `.aws`, `.kube` and `.env`, where developers keep keys and passwords. Its task list has the fields `action`, `dl`, `dest`, `cmdline`, `hidden` and `elevate`. It checks for analysis tools such as `x64dbg.exe`, `ida64.exe`, `ghidra.exe`, `fakenet.exe` and `joeboxcontrol.exe`, and for user or computer names such as `sandbox`, `malware`, `johndoe` and `cuckoo`. It stores those names only as hashes, a kind of fingerprint, and they were recovered by trying likely names until one matched. All of this shows what the program was built for. It does not show it happening.
 
-![Three groups of examples\. What the program is built to take\, names it checks for and fields of a task list\.](images/62ca179530b2.png)
+The server address is hidden in three places, each encrypted. One key opens all three, and all three give the same address. The terminal run below repeats the two outside lookups for this build and for the second build described next. It also checks that the wallet made each contract. The page and the contract sit outside the program, so a changed value there could point it to a new server without a new program. Both were unchanged on 2026-11-20, and whether this contract can be changed was not established.
 
-*Figure\. Examples from the code of the devtools8\[\.\]lol program\. The names in the middle were recovered from hashes\. None of it was seen in use\.*
+![Terminal output for two builds\. Each shows the contract made by the wallet\, and a contract value and a telegra\.ph page that decrypt to the same server\.](images/d71d51c6dd2c.png)
 
-The server address is hidden in three places, each encrypted. One key opens all three, and all three give the same address. The page and the contract sit outside the program, so a changed value there could point it to a new server without a new program. Both were unchanged on 2026-11-20, and whether this contract can be changed was not established.
+*Terminal run on 2026\-12\-09\: each build\'s Polygon value and telegra\.ph page read live and decrypted with its key\. Values shortened\; no stealer server contacted\.*
 
-![Three encrypted sources decrypt with one key to the server meta3\[\.\]grovestack\[\.\]one](images/f672b601b2c6.png)
-
-*Figure\. How the devtools8\[\.\]lol program finds its server\. The encrypted values are shortened and the server was never contacted\.*
-
-The second build, delivered from quickrun31[.]cc on 2026-11-20, has its own key, page and contract and decrypts its server address to log[.]travelvault[.]today:443. Those values were reported by a separate static-analysis session, whose reading is also the basis for calling the two builds one family. The three decryptions were repeated here, and that server was never contacted either.
+The second build, listed as build 2026-11-19 in the terminal run above and delivered from quickrun31[.]cc on 2026-11-20, has its own key, page and contract and decrypts its server address to log[.]travelvault[.]today:443. Those values were reported by a separate static-analysis session, whose reading is also the basis for calling the two builds one family. The three decryptions were repeated here, and that server was never contacted either.
 
 ## Domain analysis
 
@@ -177,12 +169,6 @@ The unpacker the loader downloads is reported to be a genuine UnRAR build and is
 ## Family link
 
 The first build's contract was created by a wallet that has created many contracts of nearly identical size since 2026-10-08. That all of them are resolvers of this kind is an inference from their size and pattern. By 2026-11-20 three of the wallet's 188 contracts were tied to a malware build. By 2026-11-22 it had made 194, and the six newest could not be decrypted with any key held here. Four more builds whose contracts came from this wallet are described in [fake-desktop-app-share-links](../fake-desktop-app-share-links/). A sibling build from the same download host was analysed first by Ethan Kawley (GitHub repository Ethan-Ka/toolget2-malware-analysis, 2026-11-03). Its contract comes from the same wallet, and its server is listed in `indicators.csv` as a third-party report. Kawley calls the family of his build unconfirmed and treats REVSTEALER as a low-to-medium-confidence lead, noting that the contract in Elastic's report was created by a different wallet.
-
-Each square is one contract, in the order the wallet made them up to 2026-11-20. The three dark ones were known by that day to be used by a copy of the malware. The orange one was made on 2026-11-18 and was tied to a later build, described in [fake-desktop-app-share-links](../fake-desktop-app-share-links/).
-
-![Grid of 188 squares for the contracts of one wallet\. Three dark squares are joined to the server each build uses\. One square is orange\.](images/3e0fe167967f.png)
-
-*Figure\. Contracts of one wallet up to 2026\-11\-20\. Three more builds use contracts the wallet made after that day\.*
 
 Much of the reported behaviour overlaps Elastic Security Labs' description of REVSTEALER, with differences. Elastic's public YARA rules do not match this sample, so the family is an inference. The comparison below sets Elastic Security Labs' analysis of REVSTEALER, published on 2026-09-02, against the static pass. The static pass means analysis sessions that read the sample's code without running it. In the quoted text, "my sample" is the first build, from the devtools8[.]lol chain.
 
