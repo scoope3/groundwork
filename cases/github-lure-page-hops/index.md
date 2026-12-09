@@ -1,4 +1,4 @@
-# GitHub lure repos that send the reader through a web page to the download
+# GitHub Pages Redirect Chains Keep Software Piracy Lures Out of the README
 
 Category: infrastructure-setup-patterns  
 Published: 2026-11-29  

@@ -1,4 +1,4 @@
-# Fake desktop app repos that pass the reader through share links to an installer
+# Fake Desktop App Repos Chain Share Links to Deliver Credential-Stealing Installer
 
 Category: infrastructure-setup-patterns  
 Published: 2026-12-07  
