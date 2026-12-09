@@ -16,7 +16,7 @@ The first two are repositories whose GitHub Pages site sends the reader on to a 
 
 *Example page\-hop lure repository \(top of the page only\)\. 2026\-11\-29\.*
 
-![Screenshot of a GitHub repository page](images/1c39b854791d.png)
+![Screenshot of a GitHub repository page](images/64d36f0b0139.png)
 
 *A second page\-hop lure repository \(top of the page only\)\. 2026\-11\-29\.*
 
