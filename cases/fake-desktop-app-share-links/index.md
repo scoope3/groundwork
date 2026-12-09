@@ -14,7 +14,7 @@ A scanner that looks only for commands in the README would probably miss these r
 
 The Groundwork sandbox browser loaded these pages on 2026-12-07. The first three are repositories of this case, one for each of the first three routes below. The other three are pages that such links lead to. No button was pressed.
 
-![Screenshot of a GitHub repository page](images/9a1a3a58a97b.png)
+![Screenshot of a GitHub repository page](images/0f71893085c7.png)
 
 *Lure repository on the telegra\.ph to GitLab route \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
 
@@ -22,7 +22,7 @@ The Groundwork sandbox browser loaded these pages on 2026-12-07. The first three
 
 *Lure repository on the Cloudflare Worker route \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
 
-![Screenshot of a GitHub repository page](images/15145726122f.png)
+![Screenshot of a GitHub repository page](images/a24a3b702256.png)
 
 *Lure repository on the route through uzbvidt\[\.\]club \(top of the page only\)\. Sandbox browser capture 2026\-12\-07\.*
 
@@ -52,27 +52,19 @@ The files change often, so the hash of a ZIP is a poor indicator.
 
 Four installers were read: two from the first route and one from each of the next two. No file from the last two routes is among them. Each carries its own build of an information stealer. Two of the builds were compared with each other and look like one program with different keys and servers. The other two closely match its description, but their code was not compared with it. Three of the installers unpack Node.js and pass the stealer to it in memory. The one on the `telegra.ph` route is packaged differently and hides the stealer inside a packed program.
 
-The figure shows the three installers that use Node.js. Node.js itself is a normal, harmless tool. The installer brings it along so that its scripts can start the stealer.
+Three of the four installers use Node.js. Each comes as a ZIP file reached through a link in the fake repository. The MSI installer inside unpacks Node.js, and its scripts unlock a helper, which unpacks the stealer and a loader. The stealer is handed over in memory and is not saved as a program file. Node.js itself is a normal, harmless tool. The installer brings it along so that its scripts can start the stealer. These three installers were not run.
 
-![Four boxes joined by arrows\. A ZIP file leads to an MSI installer with Node\.js and then to scripts and the stealer\.](images/67b66285754e.png)
-
-*Figure\. How three of the four Windows installers start the stealer\. Drawn from a read of the files on 2026\-12\-07\.*
-
-The installer on the `telegra.ph` route works differently. The figure shows its steps in the order of its code. The last one is a false error message, so a reader who sees it may think that nothing was installed.
-
-![Six numbered steps from a check for virtual machines to a false error message](images/bce792a16834.png)
-
-*Figure\. Steps of the Windows installer on the telegra\.ph route\. Drawn from a read of its code on 2026\-12\-07\.*
+The installer on the `telegra.ph` route works differently. In the order of its code, it checks for a virtual machine and closes if it seems to be on one. It asks for administrator rights again and again, until the user says yes. It tries to avoid Microsoft Defender by adding its own files to the list of things not to scan. It unlocks a hidden program stored encrypted inside the installer, the stealer, and starts it without a window. Last, it shows a false error message, even if an earlier step failed, so a reader who sees it may think that nothing was installed.
 
 What the stealer looks for is known mainly from the text and the calls inside it. It was not watched doing it.
 
 Each build carries a main server address and two places to look up a replacement: a `telegra.ph` page and a smart contract on Polygon. The stored values were decrypted with the key from each build, and both places give the same server as the build itself. No server was contacted.
 
-The figure shows the four builds with their servers and pages. The contracts were made between 2026-11-18 and 2026-12-06.
+The terminal run below reads both places live for the four builds and decrypts them. It also checks that the wallet made each contract. The contracts were made between 2026-11-18 and 2026-12-06.
 
-![Four cards in order of date\. Each names the day of the contract and the server and the telegra\.ph page of one build\.](images/159bfcdb124e.png)
+![Terminal output for four builds\. Each shows the contract made by the wallet\, and a contract value and a telegra\.ph page that decrypt to the same server\.](images/a663b7cf6c4f.png)
 
-*Figure\. The four stealer builds read for this case\. All four contracts come from one wallet\. No stealer server was contacted\.*
+*Terminal run on 2026\-12\-09\: each build\'s Polygon value and telegra\.ph page read live and decrypted with its key\. Values shortened\; no stealer server contacted\.*
 
 ## Relation to the README-command lures
 

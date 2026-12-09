@@ -16,11 +16,11 @@ The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two a
 
 *Example page\-hop lure repository \(top of the page only\)\. Sandbox browser capture 2026\-11\-29\.*
 
-![Screenshot of a GitHub repository page](images/b1116574cb33.png)
+![Screenshot of a GitHub repository page](images/1c39b854791d.png)
 
 *A second page\-hop lure repository \(top of the page only\)\. Sandbox browser capture 2026\-11\-29\.*
 
-![Screenshot of a GitHub Pages site](images/2157975e9ce7.png)
+![Screenshot of a GitHub Pages site](images/06b9587a0d6b.png)
 
 *GitHub Pages site of a lure repository\. The host it leads to is not visible in the picture\. Sandbox browser capture 2026\-11\-29\.*
 
@@ -31,11 +31,7 @@ The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two a
 
 **The macOS page.** The `telegra.ph` page of the share-link route also leads to a page for macOS. Its command downloads a script from `toolset17[.]tools`, and a command-line request gets a script that downloads a program and starts it. The program was retrieved and read without being run. It is a data stealer for macOS, and its decoded configuration holds the four servers listed here. Its code uses that list to send data out and to fetch more programs. No server was contacted. Programs like this can be rented, so the servers are listed as kit evidence and do not show who runs the repositories.
 
-The figure lists what this program is built to do. The first group was read in its code. The second group is named in the program, but the code that would copy that data was not read. The program was not run, so none of this was seen happening.
-
-![Two lists\. Eight actions shown in the code of the program and two things only named in its text\.](images/f58badbeffcb.png)
-
-*Figure\. What the macOS program from toolset17\[\.\]tools is built to do\. Drawn from a read of its code on 2026\-12\-07\.*
+Read in its code, the program shows a false System Settings box that asks for the password, copies the keychain, where macOS keeps passwords, and collects browser data, Notes and Telegram data. It collects certain files from Desktop, Documents and Downloads and uploads what it collected. It can replace the Ledger wallet app, downloads a second program and adds a startup entry, probably to run it, and shows a false error message. Discord and a list of crypto wallets are named in the program, but the code that would copy that data was not read. The program was not run, so none of this was seen happening.
 
 `activation-suite[.]xyz` and `unlock-tool[.]cc` were found earlier, on 2026-11-26, as the download address of such pages. Two of those pages were looked at again on 2026-11-28 and 2026-11-29. By then one pointed at `activation-gateway[.]com` and the other at `activation-gateway[.]cc`.
 
