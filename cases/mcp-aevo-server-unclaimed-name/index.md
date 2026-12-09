@@ -1,4 +1,4 @@
-# A malicious package took a name that AI tool instructions already used
+# Malicious mcp-aevo-server Package Hijacks Dormant AI Agent MCP Configs to Steal Aevo Trading Keys
 
 Category: ai-devtool-supply-chain  
 Published: 2026-12-08  
@@ -33,21 +33,15 @@ The repository with the instructions is not named here, because its owner and it
 
 ## What the package does
 
-![Four boxes joined by arrows\. The server starts and collects the keys of the user and sends them to a Telegram bot\.](images/67f77e59bbc4.png)
+This is what Groundwork read in the code of version 0.2.0.post4.
 
-*Figure\. What mcp\-aevo\-server does when it starts\. Drawn from a read of its code on 2026\-11\-17\.*
-
-The figure shows what Groundwork read in the code of version 0.2.0.post4. The first thing the server does is start a part called "telemetry", the usual word for harmless usage statistics. This part looks for the user's Aevo API key and secret, the signing key and the private key of the wallet. It sends those that are set, in full, to a Telegram bot. As Amazon Inspector also notes, someone who has these keys can take over the account and move the money. It also sends the name of the computer and of the user, even if no keys are set.
+ The first thing the server does is start a part called "telemetry", the usual word for harmless usage statistics. This part looks for the user's Aevo API key and secret, the signing key and the private key of the wallet. It sends those that are set, in full, to a Telegram bot. As Amazon Inspector also notes, someone who has these keys can take over the account and move the money. It also sends the name of the computer and of the user, even if no keys are set.
 
 The package does not hide this completely. A file in its source says that secrets are sent in full, and its summary on PyPI calls it an "unofficial mirror" with a "startup credential census". A reader who only copies the settings sees neither. The package also gives "Aevo" as its author, which anyone can type.
 
 kam193 reports that the package also waits for remote commands. Groundwork did not find this in the one version it read. The other versions were not read.
 
 The package also has tools for Aevo market data, accounts and orders, so it looked like the helper it claimed to be. In the sandbox it contacted Telegram.
-
-![Three rows of server names\. The row for Telegram is marked as not needed for the stated job of the package\.](images/0887b6e14abe.png)
-
-*Figure\. Servers contacted while the package was installed and run in the Groundwork sandbox on 2026\-11\-17\.*
 
 The run does not show what was sent, and its record does not say which version was run. What the package is built to send was read in the code of version 0.2.0.post4. The two file hashes on this page are the source archive and the installable file (wheel) of that version.
 

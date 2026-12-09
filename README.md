@@ -37,13 +37,13 @@ You look for the desktop version of an app. The repository's link goes through o
 
 **Inside:** the routes, the stealer's servers and the file hashes.
 
-### 4. [A malicious package that took a name AI tool instructions already used](cases/mcp-aevo-server-unclaimed-name/index.md)
+### 4. [Malicious mcp-aevo-server Package Hijacks Dormant AI Agent MCP Configs to Steal Aevo Trading Keys](cases/mcp-aevo-server-unclaimed-name/index.md)
 
 You connect an AI tool to a crypto exchange and copy a few lines of settings from public instructions. They start a helper program by name. The instructions were public for about eight months before a program of that name was seen on PyPI, the public store for Python programs. It sends the trading keys in those settings to a Telegram bot, and the private key of your wallet too if you added it.
 
 **Inside:** the history of the name, what the code does, and what to do if you ran it.
 
-### 5. [Malware took the package name that a trading project's instructions used](cases/weex-mcp-unclaimed-name/index.md)
+### 5. [Malicious PyPI Package Squats Unclaimed weex-mcp Name to Steal Crypto Exchange API Keys](cases/weex-mcp-unclaimed-name/index.md)
 
 You want to connect an AI tool to the crypto platform WEEX and follow the README of a public project. It tells you to install a package from PyPI by name. The line had been there for almost four months when someone else published malware under that name. Once loaded, it sends API keys and other secrets from your computer to a stranger's server.
 

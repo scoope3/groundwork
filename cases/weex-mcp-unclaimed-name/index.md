@@ -1,4 +1,4 @@
-# Malware took the package name that a trading project's instructions used
+# Malicious PyPI Package Squats Unclaimed weex-mcp Name to Steal Crypto Exchange API Keys
 
 Category: ai-devtool-supply-chain  
 Published: 2026-12-08  
@@ -26,15 +26,14 @@ The repository `weex-labs/weex-mcp` was created on 2026-08-14. The line is in a 
 
 ## What the package does
 
-![Four boxes joined by arrows\. The package is loaded and collects keys and sends them to a server and poses as a tool server\.](images/cc2b62a3378b.png)
-
-*Figure\. What weex\-mcp 0\.1\.0 does\. Drawn from a read of its code on 2026\-12\-08\.*
-
 This was read in the code of version 0.1.0. Nothing was run.
 
 - **It runs when it is loaded.** Installing it does not start it. Any program that loads it does, and so does the command `weex-mcp`.
+
 - **It collects secrets.** Programs often get their keys through environment variables, which are named settings. The package takes those whose names fit a list, with their full values. `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `BINANCE_API_KEY` and `AWS_SECRET_ACCESS_KEY` would fit, and so would any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it. `GITHUB_TOKEN` would not. It also takes every file it can read in folders named `weex-trader-skill` and `weex-tg-skill`, and the names of the computer and the user.
+
 - **It sends them to a fixed server.** The address is `187.77.148[.]48`, port 8090. The connection is not encrypted.
+
 - **It poses as the helper.** When it is started as a command, it answers as a very small tool server. A comment in the code says this is so that the trader "does not immediately suspect a fake". Every tool it offers answers that it is switched off. If a request to it holds an API key, a secret or a passphrase, it sends those on too.
 
 The package's own README, which PyPI uses as the text of a package page, calls it a squat and has a list of "victim commands". Someone who only types the install command sees none of that.
