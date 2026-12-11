@@ -4,13 +4,11 @@ Category: infrastructure-setup-patterns
 Published: 2026-11-29  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/github-lure-page-hops
 
-## Summary
-
-Someone looking for a free copy of paid software or a game trainer finds a GitHub repository that appears to offer it. The README has no command to paste. It links to a web page instead, and the download sits one or two steps further on. A scanner that looks only for commands in the README would probably miss these repositories.
+Someone looking for a free copy of paid software or a game trainer finds a GitHub repository that appears to offer it. The README carries no command to paste, and its link leads to a web page, with the download sitting one or two steps further on. On one of these routes a page for Mac users offers a command whose script downloads and starts a data stealer. Read in its code, the program asks for the password and copies the keychain, browser data and certain files. A scanner that looks only for commands in the README would probably miss these repositories.
 
 ## What the reader sees
 
-The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two are lure repositories for paid software. The third is the GitHub Pages site of a lure repository that offers a gameplay enhancer for a video game. Where each page led next is not visible in the pictures. It was read from the recorded page text, and the `linked_to` column of `indicators.csv` gives it for each repository where it was recorded.
+The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two are lure repositories for paid software.
 
 ![Screenshot of a GitHub repository page](images/ff5765d9646b.png)
 
@@ -20,28 +18,94 @@ The Groundwork sandbox browser loaded these pages on 2026-11-29. The first two a
 
 *A second page\-hop lure repository \(top of the page only\)\. Sandbox browser capture 2026\-11\-29\.*
 
+The third is the GitHub Pages site of a lure repository that offers a gameplay enhancer for a video game. Where each page led next is not visible in the pictures, so we read it from the recorded page text.
+
 ![Screenshot of a GitHub Pages site](images/06b9587a0d6b.png)
 
 *GitHub Pages site of a lure repository\. The host it leads to is not visible in the picture\. Sandbox browser capture 2026\-11\-29\.*
 
-## The routes seen so far
+## How the attack works
 
-- **A GitHub Pages site.** Twelve of the repositories link to a `github.io` page on the same account. That page sets one of the hosts in this case as its download address: `activation-gateway[.]com` or `activation-gateway[.]cc`. The `linked_to` column names, for each of them, the host its page led to when it was looked at. Both domains were young when they were recorded, and the registration dates are listed with each host.
-- **A share link.** Two of the repositories link to a `share.google` short link. It leads to a `telegra.ph` page, which links to a ZIP file of about 100 MB hosted on GitLab. The file was downloaded in an isolated virtual machine. Its file list was read, and nothing was unpacked for this case. The list shows one Windows program, two text files and one other large file. A Windows installer from the same route was read later and is described in [fake-desktop-app-share-links](../fake-desktop-app-share-links/).
+We have seen two routes from the repository to the download so far.
 
-**The macOS page.** The `telegra.ph` page of the share-link route also leads to a page for macOS. Its command downloads a script from `toolset17[.]tools`, and a command-line request gets a script that downloads a program and starts it. The program was retrieved and read without being run. It is a data stealer for macOS, and its decoded configuration holds the four servers listed here. Its code uses that list to send data out and to fetch more programs. No server was contacted. Programs like this can be rented, so the servers are listed as kit evidence and do not show who runs the repositories.
+In the first route, twelve of the repositories link to a `github.io` page on the same account. That page sets one of the hosts in this case as its download address, either `activation-gateway[.]com` or `activation-gateway[.]cc`.
 
-Read in its code, the program shows a false System Settings box that asks for the password, copies the keychain, where macOS keeps passwords, and collects browser data, Notes and Telegram data. It collects certain files from Desktop, Documents and Downloads and uploads what it collected. It can replace the Ledger wallet app, downloads a second program and adds a startup entry, probably to run it, and shows a false error message. Discord and a list of crypto wallets are named in the program, but the code that would copy that data was not read. The program was not run, so none of this was seen happening.
+In the second route, two of the repositories link to a `share.google` short link. It leads to a `telegra.ph` page, and that page links to a ZIP file of about 100 MB hosted on GitLab. We downloaded the file in an isolated virtual machine and read its file list without unpacking anything for this case. The list shows one Windows program, two text files and one other large file. A Windows installer from the same route was read later and is described in [fake-desktop-app-share-links](../fake-desktop-app-share-links/).
 
-`activation-suite[.]xyz` and `unlock-tool[.]cc` were found earlier, on 2026-11-26, as the download address of such pages. Two of those pages were looked at again on 2026-11-28 and 2026-11-29. By then one pointed at `activation-gateway[.]com` and the other at `activation-gateway[.]cc`.
+The `telegra.ph` page of the share-link route also leads to a page for macOS. Its command downloads a script from `toolset17[.]tools`, and when we made a command-line request we got a script that downloads a program and starts it.
 
-## Relation to the README-command lures
+## What the code does
 
-These repositories were found through the accounts that star the lures in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/). This case does not claim one operator runs both. It is listed separately because the route to the download is different, and so is the way a defender finds it.
+We retrieved the program and read it without running it. It is a data stealer for macOS, and its decoded configuration holds four servers. Its code uses that list to send data out and to fetch more programs.
 
-## How these were found
+The program shows a false System Settings box that asks for the password. It copies the keychain, where macOS keeps passwords, and collects browser data along with Notes and Telegram data. It also collects certain files from Desktop, Documents and Downloads and uploads what it collected.
 
-Each repository was looked at in an isolated virtual machine: a screenshot and the page text of the repository, then of the page its download link leads to. Nothing was installed or run for this case. One installer from the share-link route was later started in a hosted sandbox set to run without a network, as [fake-desktop-app-share-links](../fake-desktop-app-share-links/) describes. Nobody is attributed.
+The program can replace the Ledger wallet app. It downloads a second program and adds a startup entry, probably to run it, and shows a false error message. Discord and a list of crypto wallets are named in the program, but we did not read the code that would copy that data.
+
+## Infrastructure
+
+Both `activation-gateway[.]com` and `activation-gateway[.]cc` were young domains when we recorded them, and the registration dates are listed with each host.
+
+We first found `activation-suite[.]xyz` and `unlock-tool[.]cc` on 2026-11-26 as the download address of such pages. When we looked at two of those pages again on 2026-11-28 and 2026-11-29, one pointed at `activation-gateway[.]com` and the other at `activation-gateway[.]cc`.
+
+The macOS route runs through a `telegra.ph` page and a script on `toolset17[.]tools`, and the four servers in the stealer's configuration are listed with the indicators. Programs like this can be rented, so those servers do not show who runs the repositories.
+
+On 2026-12-11 we repeated the DNS and RDAP lookups for these hosts and the four stealer servers. The four page hosts were all registered between 2026-10-30 and 2026-11-26, and by that day only `activation-gateway[.]com` among them still answered with an address.
+
+![terminal output of dns and registration lookups for the case hosts](images/9f83acc738f4.png)
+
+*Screenshot\, 2026\-12\-11\. Live DNS answers and RDAP registration records for the hosts in this case\. Hosts defanged\.*
+
+## Behavioural indicators
+
+The first four rows come from the repositories, pages and ZIP file list recorded in isolated machines, and the rest come from reading the macOS program's code, which was never run.
+
+| Behaviour | Where to look | What it looks like |
+|---|---|---|
+| A software or trainer README with no command that links to a page on the same account | The GitHub repository README | A link to the account's own `github.io` page, which sets `activation-gateway[.]com` or `activation-gateway[.]cc` as its download address |
+| A README that sends the reader through a short link | The GitHub repository README | A `share.google` short link that leads to a `telegra.ph` page and then to a ZIP file of about 100 MB on GitLab |
+| A ZIP file from the share-link route | The file list of the downloaded ZIP | One Windows program, two text files and one other large file |
+| A macOS command offered on the share-link route | The macOS page linked from the `telegra.ph` page | A command that downloads a script from `toolset17[.]tools`, which downloads a program and starts it |
+| A false password prompt | The Mac's screen | A box made to look like System Settings that asks for the password |
+| Saved passwords and personal data taken | The keychain, browser data, Notes, Telegram data and certain files in Desktop, Documents and Downloads | Copied and uploaded, as written in the program's code |
+| The wallet app swapped | The Ledger wallet app | Can be replaced by the program, as written in its code |
+| A second program set to start | macOS startup entries | A new startup entry, probably to run a second program it downloads. The program also shows a false error message |
+| Outbound connections to the stealer's servers | Network logs | Any of the four servers listed with the indicators |
+
+## What to do
+
+**If you ran the macOS command**
+
+- Take the Mac off the network, and assume that the passwords in its keychain, its browser data, Notes, Telegram data and certain files from Desktop, Documents and Downloads were copied.
+- From a different device that you trust, change the passwords that were saved on that Mac.
+- If you use a Ledger wallet, do not trust the Ledger app on that Mac, since the program can replace it.
+- Treat the Mac as compromised, because the program downloads a second program and adds a startup entry.
+
+**If you downloaded the ZIP file**
+
+- Delete it without opening it, and do not run the Windows program inside it.
+
+**For defenders**
+
+- Block the hosts in the indicator list and search for past connections to them, including the four servers from the stealer's configuration.
+- Treat a free software or trainer repository whose README links to a `github.io` page or a `share.google` short link as a lure candidate, because a check that looks only for commands in the README would probably miss it.
+- Treat a page that asks people to paste a command into a Mac terminal to get free software as a warning sign, and tell users the same.
+
+## How this was found
+
+We found these repositories through the accounts that star the lures in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/). This case is listed separately because the route to the download is different, and so is the way a defender finds it.
+
+We looked at each repository in an isolated virtual machine, taking a screenshot and the page text of the repository and then of the page its download link leads to. One installer from the share-link route was later started in a hosted sandbox set to run without a network, as [fake-desktop-app-share-links](../fake-desktop-app-share-links/) describes.
+
+## Limits
+
+Nothing was installed or run for this case, and we did not unpack the ZIP file. We read the macOS program without running it, so none of its behaviour was seen happening, and we did not read the code that would copy Discord or wallet data. No server was contacted. The pictures do not show where each page led. This case does not claim that one operator runs both these repositories and the README-command lures, and nobody is attributed.
+
+## Reading the indicators
+
+- The `linked_to` column of `indicators.csv` gives, for each repository where it was recorded, the host its page led to when it was looked at.
+- The registration dates of the `activation-gateway` domains are listed with each host.
+- The four servers from the macOS program are listed as kit evidence, and they do not show who runs the repositories.
 
 ## Indicators
 

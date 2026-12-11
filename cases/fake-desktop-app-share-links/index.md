@@ -4,15 +4,11 @@ Category: infrastructure-setup-patterns
 Published: 2026-12-07  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-desktop-app-share-links
 
-## Summary
-
-Someone looking for a desktop version of a paid program finds a GitHub repository that appears to offer it. Most of these repositories are named after a known program. The README has no command to paste. A link in the README, or in the notes of a release, leads on. The link passes through one or two ordinary services and ends in a large ZIP file with an installer inside. Going by the files that were read, the promised program is not in it. The installer starts a program built to look for saved passwords, browser sessions, wallets and developer keys.
-
-A scanner that looks only for commands in the README would probably miss these repositories. Most of them have their own link, so counting shared links finds few of them.
+Someone who wants a desktop version of a paid program finds a GitHub repository that seems to offer it, usually under the name of a known program. The README has no command to paste, and the way on is a link in the README or in the notes of a release. That link passes through one or two ordinary services and ends in a large ZIP file with an installer inside. Going by the files we read, the promised program is not in that file, and the installer starts a program built to look for saved passwords, browser sessions, wallets and developer keys.
 
 ## What the reader sees
 
-The Groundwork sandbox browser loaded these pages on 2026-12-07. The first three are repositories of this case, one for each of the first three routes below. The other three are pages that such links lead to. No button was pressed. The links themselves are not visible in the pictures. Which route each page belongs to was read from the links the sandbox followed.
+The Groundwork sandbox browser loaded these pages on 2026-12-07, and no button was pressed on any of them. The first three are repositories from this case, one for each of the first three routes described below, and the other three are pages that such links lead to. The links themselves are not visible in the pictures, so we read which route each page belongs to from the links the sandbox followed.
 
 ![Screenshot of a GitHub repository page](images/0451d2a77020.png)
 
@@ -38,41 +34,86 @@ The Groundwork sandbox browser loaded these pages on 2026-12-07. The first three
 
 *A fake download page on alpharhymemound\[\.\]github\[\.\]io\, reached through a share link\. Sandbox browser capture 2026\-12\-07\.*
 
-## The routes seen
+## How the attack works
 
-- **Through `uzbvidt[.]club`.** Links from several repositories pass through this host to a ZIP file on GitLab. On 2026-12-07 the host was seen leading to one ZIP and, about eleven hours later, to a different one with a newer build.
-- **Through one Cloudflare Worker address.** Share links, and `telegra.ph` pages that other repositories link to, start a download from it. The same link gave two different ZIP files about six hours apart.
-- **Through `telegra.ph` to GitLab.** The two repositories listed here share one link with two repositories in [github-lure-page-hops](../github-lure-page-hops/). The Windows installer on this route checks for virtual machines, asks for administrator rights until it gets them, tries to exclude itself from Microsoft Defender, starts a hidden program and then shows a false error message.
-- **Through a GitHub Pages site.** Five share links led to `alpharhymemound[.]github[.]io` on 2026-12-07. One template there draws download pages for several well-known programs. Its settings file names the Cloudflare Worker address above, which is what ties it to this case. The download button was not pressed and no file was fetched from the site.
-- **Through `frost92[.]b-cdn[.]net`.** Share links also led to ZIP files named after game mods on this host. One ZIP retrieved on 2026-11-28 held 27 copies of a single Java file. That file has one class, which names functions for decryption and for starting programs, and one data file that cannot be read as it is. It was not decrypted or run, so what it installs is not known. Nothing found so far ties this host to the other routes, and it is listed as context.
+We saw the links take five routes.
 
-The files change often, so the hash of a ZIP is a poor indicator.
+- **Through `uzbvidt[.]club`.** Links from several repositories pass through this host to a ZIP file on GitLab. On 2026-12-07 we saw the host lead to one ZIP and, about eleven hours later, to a different one holding a newer build.
+- **Through one Cloudflare Worker address.** Share links start a download from this address, and so do `telegra.ph` pages that other repositories link to. The same link gave two different ZIP files about six hours apart.
+- **Through `telegra.ph` to GitLab.** The two repositories listed here share one link with two repositories in [github-lure-page-hops](../github-lure-page-hops/). The Windows installer at the end of this route is packaged differently from the others, and we describe it in the next section.
+- **Through a GitHub Pages site.** On 2026-12-07 five share links led to `alpharhymemound[.]github[.]io`, where one template draws download pages for several well-known programs. The template's settings file names the Cloudflare Worker address above, and that is what ties the site to this case.
+- **Through `frost92[.]b-cdn[.]net`.** Share links also led to ZIP files on this host named after game mods. One ZIP we retrieved on 2026-11-28 held 27 copies of a single Java file, with one class that names functions for decryption and for starting programs and one data file that cannot be read as it is. Nothing found so far ties this host to the other routes, and we list it as context.
 
-## What the routes deliver
+The files behind these links change often, so the hash of any one ZIP is a poor indicator.
 
-Four installers were read: two from the first route and one from each of the next two. No file from the last two routes is among them. Each carries its own build of an information stealer. Two of the builds were compared with each other and look like one program with different keys and servers. The other two closely match its description, but their code was not compared with it. Three of the installers unpack Node.js and pass the stealer to it in memory. The one on the `telegra.ph` route is packaged differently and hides the stealer inside a packed program.
+## What gets installed
 
-Three of the four installers use Node.js. Each comes as a ZIP file reached through a link in the fake repository. The MSI installer inside unpacks Node.js, and its scripts unlock a helper, which unpacks the stealer and a loader. The stealer is handed over in memory and is not saved as a program file. Node.js itself is a normal, harmless tool. The installer brings it along so that its scripts can start the stealer. These three installers were not run.
+We read four installers, two from the first route and one from each of the next two, and each carries its own build of an information stealer. When we compared two of the builds with each other, they looked like one program with different keys and servers. Three of the installers unpack Node.js and pass the stealer to it in memory, while the one on the `telegra.ph` route hides the stealer inside a packed program.
 
-The installer on the `telegra.ph` route works differently. In the order of its code, it checks for a virtual machine and closes if it seems to be on one. It asks for administrator rights again and again, until the user says yes. It tries to avoid Microsoft Defender by adding its own files to the list of things not to scan. It unlocks a hidden program stored encrypted inside the installer, the stealer, and starts it without a window. Last, it shows a false error message, even if an earlier step failed, so a reader who sees it may think that nothing was installed.
+In the three Node.js installers, the ZIP file reached through the fake repository holds an MSI installer that unpacks Node.js. Its scripts unlock a helper, and that helper unpacks the stealer and a loader. The stealer is handed over in memory and is not saved as a program file. Node.js itself is a normal, harmless tool that the installer brings along so that its scripts can start the stealer.
 
-What the stealer looks for is known mainly from the text and the calls inside it. It was not watched doing it.
+The installer on the `telegra.ph` route follows its own sequence, given here in the order of its code. It first checks for a virtual machine and closes if it seems to be on one. It then asks for administrator rights again and again until the user says yes, and it tries to avoid Microsoft Defender by adding its own files to the list of things not to scan. Next it unlocks the stealer, a hidden program stored encrypted inside the installer, and starts it without a window. Last, it shows a false error message even if an earlier step failed, so a reader who sees that message may think that nothing was installed.
 
-Each build carries a main server address and two places to look up a replacement: a `telegra.ph` page and a smart contract on Polygon. The stored values were decrypted with the key from each build, and both places give the same server as the build itself. No server was contacted.
+## Infrastructure
 
-The terminal run below reads both places live for the four builds and decrypts them. It also checks that the wallet made each contract. The contracts were made between 2026-11-18 and 2026-12-06.
+Each build carries a main server address and two places where it can look up a replacement, a `telegra.ph` page and a smart contract on Polygon. We decrypted the stored values with the key from each build, and both places give the same server as the build itself.
 
-![Terminal output for four builds\. Each shows the contract made by the wallet\, and a contract value and a telegra\.ph page that decrypt to the same server\.](images/a663b7cf6c4f.png)
+All four contracts were created by the wallet already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), and they were made between 2026-11-18 and 2026-12-06. That suggests the stealer in that case and in this one comes from one source.
+
+The terminal run below reads both places live for the four builds and decrypts them, and it also checks that the wallet made each contract.
+
+![Terminal output for four builds\. Each shows the contract made by the wallet\, and a contract value and a telegra\.ph page that decrypt to the same server\.](images/2f5bb2349980.png)
 
 *Terminal run on 2026\-12\-09\: each build\'s Polygon value and telegra\.ph page read live and decrypted with its key\. Values shortened\; no stealer server contacted\.*
 
-## Relation to the README-command lures
+On 2026-12-11 we looked up the page host and the four server names in DNS and RDAP. Three of the server domains were registered through Dynadot between 2026-11-29 and 2026-12-06, and RDAP returned no record for the fourth, while all five names still answered with an address.
 
-All four contracts were created by the wallet already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/). That suggests the stealer in both cases comes from one source. It does not show that the same people run the repositories: a stealer that is rented out would use one wallet for many customers. Nobody is attributed.
+![terminal output of dns and registration lookups for the case hosts](images/db81f6f77bc2.png)
+
+*Screenshot\, 2026\-12\-11\. Live DNS answers and RDAP registration records for the hosts in this case\. Hosts defanged\.*
+
+## Behavioural indicators
+
+These rows come from the pages we loaded and the files we read, and we started only one installer, in a sandbox without a network.
+
+| Behaviour | Where to look | What it looks like |
+|---|---|---|
+| A repository for a paid desktop program that sends readers elsewhere | GitHub README and release notes | No command to paste, only a link in the README or in the notes of a release that leads off GitHub |
+| A download that hops through ordinary services | Proxy and DNS logs | Visits to `uzbvidt[.]club`, a `telegra.ph` page or a Cloudflare Worker address that end in a large ZIP file, on GitLab for two of the routes, or visits to `alpharhymemound[.]github[.]io` download pages |
+| Node.js brought along by an installer | Files written by the MSI installer, process start records | An MSI from a downloaded ZIP that unpacks Node.js and runs scripts that start the stealer in memory, with no stealer program file saved |
+| An installer that gives up on a virtual machine | Sandbox and analysis runs | The `telegra.ph` route installer closes when it seems to be on a virtual machine |
+| Repeated requests for administrator rights | What the user sees | Prompts from the `telegra.ph` route installer that keep coming back until the user says yes |
+| An attempted Microsoft Defender exclusion | Microsoft Defender exclusion list | The `telegra.ph` route installer tries to add its own files to the list of things not to scan |
+| A hidden program started from inside the installer | Process start records | A program unlocked from encrypted data in the installer and started without a window |
+| A false error at the end of the install | What the user sees | An error message shown even if an earlier step failed |
+| A lookup of the stealer's server | Network and DNS logs | Reads of a `telegra.ph` page or of a smart contract on Polygon that hold the server address in encrypted form |
+
+## What to do
+
+**If you ran an installer from one of these repositories**
+
+- Assume that the saved passwords, browser sessions, wallets and developer keys on that computer may have been taken, even if the installer ended with an error message.
+- From a different device that you trust, change the saved passwords, sign out of every browser session and replace any developer keys that were on the computer.
+- Move funds from any wallet that was on that computer to a new wallet set up on a clean device.
+- If the installer came through a `telegra.ph` page, check the Microsoft Defender exclusion list for entries you did not add.
+
+**For defenders**
+
+- Treat a GitHub repository that offers a paid desktop program and sends readers to an outside download as a warning sign, even when its README holds no command.
+- Block or watch the hosts in the indicator list, and do not rely on ZIP hashes, because the files behind the links change often.
+- Look for Defender exclusions that cover files from a downloaded installer, and for Node.js unpacked by an MSI installer on computers where nobody installed it.
 
 ## How this was found
 
-The repositories were found through accounts that star known lures. Pages and downloads were opened in isolated virtual machines, and the files were read there with static tools. One installer and its hidden program were also started in a hosted sandbox set to run without a network. The hidden program stopped by itself after a few seconds, and its unpacked code was read from memory. The analysis was checked a second time against the recorded tool output, and the chain records were recomputed separately.
+We found the repositories through accounts that star known lures. We opened the pages and the downloads in isolated virtual machines and read the files there with static tools. We also started one installer and its hidden program in a hosted sandbox set to run without a network, where the hidden program stopped by itself after a few seconds and we read its unpacked code from memory. The analysis was checked a second time against the recorded tool output, and the chain records were recomputed separately.
+
+A scanner that looks only for commands in the README would probably miss these repositories. Most of them have their own link, so counting shared links finds few of them.
+
+## Limits
+
+We contacted no stealer server, and on the GitHub Pages site we did not press the download button or fetch any file. None of the four installers we read came from the last two routes, and the Java file from `frost92[.]b-cdn[.]net` was not decrypted or run, so we do not know what it installs. We did not run the three Node.js installers. What the stealer looks for is known mainly from the text and the calls inside it, and we never watched it doing so. Only two of the builds were compared with each other; the other two closely match their description, but we did not compare their code with it.
+
+The shared wallet does not show that the same people run the repositories in both cases, because a stealer that is rented out would use one wallet for many customers. Nobody is attributed.
 
 ## Indicators
 

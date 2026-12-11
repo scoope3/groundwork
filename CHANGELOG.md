@@ -4,6 +4,7 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-11
 
+* **All six case pages rewritten and reorganised.** Each page now has the same sections: what the reader sees, how the attack works, what gets installed or what the code does, infrastructure, a table of behaviours to look for, what to do, how it was found and its limits. The facts are unchanged apart from DNS and registration lookups made on 2026-12-11, shown in a new screenshot in four cases. Every picture file is new, so the old image files are removed.
 * **New case `github-game-lure-hidden-screenconnect`, three hosts, one lure repository and four file hashes.** A GitHub page offering a game installs a hidden ScreenConnect client. The scripts and the installer were read; the remote-control service was not contacted. `METHOD.md` describes two new evidence types, `installer_host` and `remote_access_relay`, and `README.md` lists the case.
 
 ## 2026-12-09
