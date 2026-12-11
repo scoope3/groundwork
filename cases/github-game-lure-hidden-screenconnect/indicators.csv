@@ -1,0 +1,5 @@
+type,value,evidence_types,scopes,role,description,linked_to,recorded,details,source,source_detail
+domain,cmcfd.stream,lure_delivery_domain,operator,delivery host,Domain that lure repository READMEs named as the place to download from,,2026-12-11,registered=2026-12-01,readme command,
+domain,sc.cmcfd.us,installer_host,operator,installer download host,Host that a script of this case names as the place to download an installer from,,2026-12-11,,script read,
+domain,relay.cmcfd.us,remote_access_relay,operator,remote-access server,Server that the remote-access client in an installer of this case is preset to call,,2026-12-11,port=8041; contacted_by_me=no,static analysis,
+url,https://github.com/Cyberpunk-2077s/.github,lure_repo,operator,lure repository,GitHub repository recorded as a lure for the delivery host in linked_to,cmcfd.stream,2026-12-11,owner_account_created=2026-12-05,readme command,

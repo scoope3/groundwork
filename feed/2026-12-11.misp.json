@@ -1,0 +1,71 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-11",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "cmcfd.stream",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; lure_delivery_domain"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "sc.cmcfd.us",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; installer_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "relay.cmcfd.us",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; remote_access_relay"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Cyberpunk-2077s/.github",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; lure_repo"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c",
+    "to_ids": false,
+    "comment": "case github-game-lure-hidden-screenconnect; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "b0bfdd4e4152c5a8ff46263e4fe3ef81bf4b1365471693fb53050e2d80e231c7",
+    "to_ids": false,
+    "comment": "case github-game-lure-hidden-screenconnect; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "a2a8d42b3f18418c394af1e777bc346d324841b0b6daa5580085877a49ce5ab2",
+    "to_ids": false,
+    "comment": "case github-game-lure-hidden-screenconnect; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "fe316d6dc918504afa5062c08a32dfd91a0518b3ef4b5d90d3f028810858addd",
+    "to_ids": false,
+    "comment": "case github-game-lure-hidden-screenconnect; file_hash"
+   }
+  ]
+ }
+}

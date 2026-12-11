@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-11
+
+* **New case `github-game-lure-hidden-screenconnect`, three hosts, one lure repository and four file hashes.** A GitHub page offering a game installs a hidden ScreenConnect client. The scripts and the installer were read; the remote-control service was not contacted. `METHOD.md` describes two new evidence types, `installer_host` and `remote_access_relay`, and `README.md` lists the case.
+
 ## 2026-12-09
 
 * **Case pages `weex-mcp-unclaimed-name` and `mcp-aevo-server-unclaimed-name`, new titles and pictures.** The drawn figures are replaced by screenshots of the analysis: file hashes, the lines of code that collect and send the keys, the public OSV records and, for `mcp-aevo-server`, the stored sandbox record of its run. No finding, indicator or hash changed.

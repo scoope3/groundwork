@@ -53,6 +53,8 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | lure_page_host | lure page download host | "Download host that a link in a lure repository leads to directly or through a web page" | registered, registrar |
 | lure_page_site | fake download page site | "Site with fake download pages that a link in a lure repository leads to directly or through other pages" | none |
 | next_stage_host | next-stage host | "Host the first-stage script fetched its next stage from" | none |
+| installer_host | installer download host | "Host that a script of this case names as the place to download an installer from" | none |
+| remote_access_relay | remote-access server | "Server that the remote-access client in an installer of this case is preset to call" | port, contacted_by_me |
 | stealer_c2 | stealer command-and-control host | "Command-and-control host recovered by decrypting a value stored in the sample" | port, contacted_by_me |
 | stealer_config_c2 | stealer command-and-control host | "Command-and-control host read in the decoded configuration of the sample" | port, contacted_by_me |
 | lure_commit_author | lure commit author address (may belong to a victim) | "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim" | none |

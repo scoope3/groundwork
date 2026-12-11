@@ -1,0 +1,9 @@
+published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-11T18:24:42Z,domain,cmcfd.stream,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_delivery_domain,2026-12-11T18:17:14Z,delivery host,,readme command
+2026-12-11T18:24:42Z,domain,sc.cmcfd.us,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,installer_host,2026-12-11T18:17:14Z,installer download host,,script read
+2026-12-11T18:24:42Z,domain,relay.cmcfd.us,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,remote_access_relay,2026-12-11T18:17:14Z,remote-access server,,static analysis
+2026-12-11T18:24:42Z,url,https://github.com/Cyberpunk-2077s/.github,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_repo,2026-12-11T18:24:32Z,lure repository,cmcfd.stream,readme command
+2026-12-11T18:24:42Z,sha256,80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,file_hash,,,,
+2026-12-11T18:24:42Z,sha256,b0bfdd4e4152c5a8ff46263e4fe3ef81bf4b1365471693fb53050e2d80e231c7,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,file_hash,,,,
+2026-12-11T18:24:42Z,sha256,a2a8d42b3f18418c394af1e777bc346d324841b0b6daa5580085877a49ce5ab2,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,file_hash,,,,
+2026-12-11T18:24:42Z,sha256,fe316d6dc918504afa5062c08a32dfd91a0518b3ef4b5d90d3f028810858addd,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,file_hash,,,,

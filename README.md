@@ -4,11 +4,11 @@ Before anyone gets robbed, there is groundwork.
 
 In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository with a random name and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later. On 21 November, thousands more accounts of the same make were still untouched.
 
-Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In three of the five cases, the reader starts at a bait repository on GitHub. In the other two, the reader follows public setup instructions for an AI tool.
+Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In four of the six cases, the reader starts at a bait repository on GitHub. In the other two, the reader follows public setup instructions for an AI tool.
 
 ## The layers of groundwork
 
-This is how the three cases about bait repositories are built. Not every lure could be followed through all four layers.
+This is how the first three cases are built. Not every lure could be followed through all four layers.
 
 | Layer | What is in place | What I publish about it |
 | --- | --- | --- |
@@ -48,6 +48,12 @@ You connect an AI tool to a crypto exchange and copy a few lines of settings fro
 You want to connect an AI tool to the crypto platform WEEX and follow the README of a public project. It tells you to install a package from PyPI by name. The line had been there for almost four months when someone else published malware under that name. Once loaded, it sends API keys and other secrets from your computer to a stranger's server.
 
 **Inside:** the history of the name, what the code does, and what to do if you installed it.
+
+### 6. [Fake Cyberpunk 2077 Installer on GitHub Deploys Hidden ScreenConnect Client for Unattended Remote Access](cases/github-game-lure-hidden-screenconnect/index.md)
+
+You want a game for your PC, and a GitHub page gives you one line to paste into PowerShell. No game arrives. The line installs a genuine remote-control program, hides it from the list of installed programs and points it at a stranger's server.
+
+**Inside:** the scripts, the settings that keep the program out of sight, and what to do if you ran the line.
 
 ### Coming next
 
