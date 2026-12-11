@@ -1,0 +1,126 @@
+{
+ "type": "bundle",
+ "id": "bundle--ca0c5a62-b4f5-581b-836d-611c540123d1",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--87b595d8-af8e-5f99-9817-de856d331f53",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "domain cmcfd.stream",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'cmcfd.stream']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cd6e430c-bef2-53c2-bea4-103c762ab019",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "domain sc.cmcfd.us",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'sc.cmcfd.us']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--68988dd6-98e4-54ee-bf95-46877b4cbf77",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "domain relay.cmcfd.us",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'relay.cmcfd.us']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4c2911cc-8127-5e49-b112-df8795a77455",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "url https://github.com/Cyberpunk-2077s/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Cyberpunk-2077s/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--80597ba7-1be3-5cdb-84f4-5f99291465fc",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "sha256 80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d9b94de8-9ac9-55fd-bd22-2bbd103d8b1d",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "sha256 b0bfdd4e4152c5a8ff46263e4fe3ef81bf4b1365471693fb53050e2d80e231c7",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'b0bfdd4e4152c5a8ff46263e4fe3ef81bf4b1365471693fb53050e2d80e231c7']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f86886cd-c115-5b84-8571-cc8369873019",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "sha256 a2a8d42b3f18418c394af1e777bc346d324841b0b6daa5580085877a49ce5ab2",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'a2a8d42b3f18418c394af1e777bc346d324841b0b6daa5580085877a49ce5ab2']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5b9c08ad-fee1-5cbf-989f-0933685e3e89",
+   "created": "2026-12-11T00:00:00.000Z",
+   "modified": "2026-12-11T00:00:00.000Z",
+   "name": "sha256 fe316d6dc918504afa5062c08a32dfd91a0518b3ef4b5d90d3f028810858addd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'fe316d6dc918504afa5062c08a32dfd91a0518b3ef4b5d90d3f028810858addd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}
