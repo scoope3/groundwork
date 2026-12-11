@@ -3,3 +3,5 @@ domain,cmcfd.stream,lure_delivery_domain,operator,delivery host,Domain that lure
 domain,sc.cmcfd.us,installer_host,operator,installer download host,Host that a script of this case names as the place to download an installer from,,2026-12-11,,script read,
 domain,relay.cmcfd.us,remote_access_relay,operator,remote-access server,Server that the remote-access client in an installer of this case is preset to call,,2026-12-11,port=8041; contacted_by_me=no,static analysis,
 url,https://github.com/Cyberpunk-2077s/.github,lure_repo,operator,lure repository,GitHub repository recorded as a lure for the delivery host in linked_to,cmcfd.stream,2026-12-11,owner_account_created=2026-12-05,readme command,
+domain,cmcfd.cfd,next_stage_host,operator,next-stage host,Host the first-stage script fetched its next stage from,,2026-12-11,,sandbox run | script read,
+domain,moooooooooooops.cv,backdoor_c2,operator,command-and-control host,Command-and-control host read in the decoded strings of a program that a script of this case downloads and starts,,2026-12-11,port=408; contacted_by_me=no,static analysis,
