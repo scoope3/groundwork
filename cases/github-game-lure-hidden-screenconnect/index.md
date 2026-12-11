@@ -129,13 +129,15 @@ We downloaded the scripts and the installer from the first two hosts and did not
 
 ## Indicators
 
-4 indicators, listed in [indicators.csv](indicators.csv).
+6 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
+| command-and-control host | 1 |
 | delivery host | 1 |
 | installer download host | 1 |
 | lure repository | 1 |
+| next-stage host | 1 |
 | remote-access server | 1 |
 
 ## Files

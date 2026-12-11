@@ -39,6 +39,20 @@
     "comment": "case github-game-lure-hidden-screenconnect; lure_repo"
    },
    {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "cmcfd.cfd",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; next_stage_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "moooooooooooops.cv",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; backdoor_c2"
+   },
+   {
     "type": "sha256",
     "category": "Payload delivery",
     "value": "80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c",
