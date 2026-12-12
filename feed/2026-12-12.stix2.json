@@ -5,6 +5,126 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--9f7613b8-e170-542b-b85e-97e8e7cb54cd",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/PulverizeWhaleSense/capcut-ai-pc-full-version",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/PulverizeWhaleSense/capcut-ai-pc-full-version']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9a8d00a0-5f39-58f8-bf8e-cf00166899f1",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/BrookLegislator/adobe-illustrator-full-version",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/BrookLegislator/adobe-illustrator-full-version']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cca063f9-82e1-535c-b05c-25e2e37ab984",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/kylerobertson165/caplabs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/kylerobertson165/caplabs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e52bf3b5-5512-5d31-b14e-949815c01493",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/Trianglechahearth/auslogics-boostspeed2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Trianglechahearth/auslogics-boostspeed2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c3c6472c-1133-52b8-a6c0-e2d939870231",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/PearlMizukage/topaz-video-enhancement-2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/PearlMizukage/topaz-video-enhancement-2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d6dba23e-6e81-5f3a-9989-c4dc225b104c",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/BreakArcherRuin/jenny-mod-java-edition",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/BreakArcherRuin/jenny-mod-java-edition']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3ea92073-121d-5054-91bb-97792bfe9656",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/VarnishSailmaker/jenny-mod-minecraft",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/VarnishSailmaker/jenny-mod-minecraft']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b659ad39-4eee-5d6c-b2da-0c409312a256",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "url https://github.com/FuchsiaLarva/jenny-mod-legacy-archive",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/FuchsiaLarva/jenny-mod-legacy-archive']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--b25a0c63-9de2-5897-8cd9-f311da71b301",
    "created": "2026-12-12T00:00:00.000Z",
    "modified": "2026-12-12T00:00:00.000Z",

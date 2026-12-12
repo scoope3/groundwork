@@ -117,11 +117,11 @@ The shared wallet does not show that the same people run the repositories in bot
 
 ## Indicators
 
-37 indicators, listed in [indicators.csv](indicators.csv).
+45 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 21 |
+| lure repository | 29 |
 | dead-drop page | 4 |
 | dead-drop smart contract | 4 |
 | stealer command-and-control host | 4 |
