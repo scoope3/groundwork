@@ -1,0 +1,96 @@
+{
+ "type": "bundle",
+ "id": "bundle--b09c96e8-7718-5153-82c0-9c95fb9d8c64",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b25a0c63-9de2-5897-8cd9-f311da71b301",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "domain gitrm.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'gitrm.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6951009f-88ba-5cf9-ae96-1e2507aeb153",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "domain gitview.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'gitview.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--eeda6aee-170d-5c0d-9fcc-bb3818c3dd80",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "domain viewgit.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'viewgit.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5a1e8880-60cf-5246-9412-2f6e29a2628d",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "domain gitsl.xyz",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'gitsl.xyz']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6613efcd-aae5-539f-bb71-3c40b49eeae2",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "domain kernelscv.cfd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'kernelscv.cfd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--267b9734-004f-5a0c-9b4d-182248eaea10",
+   "created": "2026-12-12T00:00:00.000Z",
+   "modified": "2026-12-12T00:00:00.000Z",
+   "name": "domain nkrnl.cfd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'nkrnl.cfd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}

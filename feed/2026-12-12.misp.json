@@ -1,0 +1,57 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-12",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "gitrm.sbs",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "gitview.sbs",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "viewgit.sbs",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "gitsl.xyz",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "kernelscv.cfd",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "nkrnl.cfd",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; archive_path_host"
+   }
+  ]
+ }
+}
