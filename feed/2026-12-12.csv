@@ -1,0 +1,7 @@
+published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-12T14:49:32Z,domain,gitrm.sbs,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,archive_path_host,2026-12-12T04:48:39Z,next-stage archive host,,scan record
+2026-12-12T14:49:32Z,domain,gitview.sbs,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,archive_path_host,2026-12-12T04:48:39Z,next-stage archive host,,scan record
+2026-12-12T14:49:32Z,domain,viewgit.sbs,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,archive_path_host,2026-12-12T04:48:39Z,next-stage archive host,,scan record
+2026-12-12T14:49:32Z,domain,gitsl.xyz,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,archive_path_host,2026-12-12T04:48:39Z,next-stage archive host,,scan record
+2026-12-12T14:49:32Z,domain,kernelscv.cfd,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,archive_path_host,2026-12-12T04:48:39Z,next-stage archive host,,scan record
+2026-12-12T14:49:32Z,domain,nkrnl.cfd,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,archive_path_host,2026-12-12T04:48:39Z,next-stage archive host,,scan record

@@ -53,6 +53,7 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | lure_page_host | lure page download host | "Download host that a link in a lure repository leads to directly or through a web page" | registered, registrar |
 | lure_page_site | fake download page site | "Site with fake download pages that a link in a lure repository leads to directly or through other pages" | none |
 | next_stage_host | next-stage host | "Host the first-stage script fetched its next stage from" | none |
+| archive_path_host | next-stage archive host | "Host that public scan records show serving this case's next-stage archive path" | none |
 | installer_host | installer download host | "Host that a script of this case names as the place to download an installer from" | none |
 | remote_access_relay | remote-access server | "Server that the remote-access client in an installer of this case is preset to call" | port, contacted_by_me |
 | backdoor_c2 | command-and-control host | "Command-and-control host read in the decoded strings of a program that a script of this case downloads and starts" | port, contacted_by_me |
@@ -111,6 +112,7 @@ A status describes the address and says nothing about what the repository holds 
 | lure page | The host was read from a web page that a lure repository links to, or from where the repository's link led when it was opened. On a lure repository row, `linked_to` names that host. |
 | script read | A script that I retrieved and read named paths on this host. |
 | sandbox run | The next-stage host was seen on the wire during a run in a sandbox. |
+| scan record | The host was seen in public scan records (urlscan.io) serving the path its row describes; the file was not retrieved from it here. |
 | static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. For a package it means that I read the package's code. |
 | chain record | The value comes from public blockchain records, such as the deployer of a contract. |
 | commit record | The address was read from the author field of a commit in a lure repository. |

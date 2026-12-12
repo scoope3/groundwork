@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-12
+
+* **Case `github-game-lure-hidden-screenconnect`, six hosts added.** `gitrm.sbs`, `gitview.sbs`, `viewgit.sbs`, `gitsl.xyz`, `kernelscv.cfd` and `nkrnl.cfd` appear in public urlscan.io scans from 2026-10-18 to 2026-11-30 serving the same archive path as `cmcfd.cfd`'s next stage, from the same address. Their archives were not analysed, and a request of ours on 2026-12-12 got no file. `METHOD.md` describes the new evidence type `archive_path_host` and the source word `scan record`.
+
 ## 2026-12-11
 
 * **Case `github-game-lure-hidden-screenconnect`, two hosts added.** `cmcfd.cfd` serves a second PowerShell dropper that was run in a sandbox: it downloads a password-protected archive and starts the program inside, a loader that takes orders from a server. That program was read and not run. Its server, `moooooooooooops.cv`, was not contacted. `METHOD.md` describes the new evidence type `backdoor_c2`.
