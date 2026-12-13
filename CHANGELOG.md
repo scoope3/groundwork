@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-13
+
+* **Case `windows-defender-cc-lure-repos`, three commit author addresses added.** Each is the author address on the earliest commit that added the lure command to a repository of this case. They are listed as context, because an address can be forged or belong to the victim of a taken-over account.
+
 ## 2026-12-12
 
 * **Case `fake-desktop-app-share-links`, eight lure repositories added.** The share link of six repositories was followed in a sandbox on 2026-12-12 and led to a host already listed in this case: two through a Telegraph page that links to it, three to an archive download (one archive is the file analysed on 2026-12-07, the two others were fetched and not read), and one to a page on the host that was not read. Two more repositories were added on resemblance alone: they came from the same watch, with names of the same family and the same first redirects as one of the six, but their links ended at a bot check and the destination was not seen. All eight repositories were gone from GitHub when they were added.
