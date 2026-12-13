@@ -72,6 +72,48 @@
     "value": "barbarataylora225@gmail.com",
     "to_ids": false,
     "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "carolscottu576@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "buffyhaddow764@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "branchroseanne@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "casperbzoxs869@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "bettywilsonn090@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "bricepgnza719@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
    }
   ]
  }
