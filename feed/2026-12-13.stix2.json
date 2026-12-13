@@ -46,6 +46,51 @@
     "infrastructure-setup-patterns"
    ],
    "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3e3972cf-439e-5f7d-afd2-98fc22ac3f41",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-13T00:00:00.000Z",
+   "name": "email bettyhernandezk484@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'bettyhernandezk484@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8fa3afea-97cf-50a5-86a2-8b8a3d10e28f",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-13T00:00:00.000Z",
+   "name": "email bettywalkerl648@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'bettywalkerl648@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f3f66b5c-920f-594b-a3d4-6ed689a92ac1",
+   "created": "2026-12-13T00:00:00.000Z",
+   "modified": "2026-12-13T00:00:00.000Z",
+   "name": "email bettywalkerr342@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-13T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'bettywalkerr342@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
   }
  ]
 }
