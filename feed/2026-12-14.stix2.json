@@ -271,6 +271,51 @@
     "infrastructure-setup-patterns"
    ],
    "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0e560174-d422-51a3-92d6-74077c287804",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-14T00:00:00.000Z",
+   "name": "email meghanmarsh83@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'meghanmarsh83@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--00522a07-9142-5fb7-8105-712b0cb1c57e",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-14T00:00:00.000Z",
+   "name": "email sharonwhiten306@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sharonwhiten306@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--888277b6-ed2e-5b7d-a1ef-f22d5b3c3511",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-14T00:00:00.000Z",
+   "name": "email patriciamartinb793@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'patriciamartinb793@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
   }
  ]
 }
