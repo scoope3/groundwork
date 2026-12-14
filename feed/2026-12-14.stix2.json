@@ -316,6 +316,51 @@
     "infrastructure-setup-patterns"
    ],
    "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5c60171f-6d54-518b-b60d-d977f91c0cff",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-14T00:00:00.000Z",
+   "name": "email mariaparkeri778@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'mariaparkeri778@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--247159af-f15a-5349-a3b5-600c9e92a6cb",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-14T00:00:00.000Z",
+   "name": "email sharongreenb701@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sharongreenb701@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f7798e1d-24b6-54b7-aec8-68b7d28436e8",
+   "created": "2026-12-14T00:00:00.000Z",
+   "modified": "2026-12-14T00:00:00.000Z",
+   "name": "email petevlo33663@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'petevlo33663@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
   }
  ]
 }
