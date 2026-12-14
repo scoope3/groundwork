@@ -4,6 +4,7 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-14
 
+* **Case `windows-defender-cc-lure-repos`, three additional commit author addresses added.** Each is the author address on the earliest commit that added the lure command to a repository of this case. They are listed as context, because an address can be forged or belong to the victim of a taken-over account.
 * **Case `windows-defender-cc-lure-repos`, a further three commit author addresses added.** Each is the author address on the earliest commit that added the lure command to a repository of this case. They are listed as context, because an address can be forged or belong to the victim of a taken-over account.
 * **Case `windows-defender-cc-lure-repos`, another nine commit author addresses added.** Each is the author address on the earliest commit that added the lure command to a repository of this case. They are listed as context, because an address can be forged or belong to the victim of a taken-over account.
 * **Case `windows-defender-cc-lure-repos`, nine further commit author addresses added.** Each is the author address on the earliest commit that added the lure command to a repository of this case. They are listed as context, because an address can be forged or belong to the victim of a taken-over account.
