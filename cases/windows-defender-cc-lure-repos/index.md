@@ -272,12 +272,12 @@ The loader's comments are in Russian, and that is not reliable evidence of who w
 
 ## Indicators
 
-645 indicators, listed in [indicators.csv](indicators.csv).
+652 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | lure repository | 458 |
-| lure commit author address (may belong to a victim) | 165 |
+| lure commit author address (may belong to a victim) | 172 |
 | delivery host | 13 |
 | dead-drop page | 2 |
 | dead-drop smart contract | 2 |
