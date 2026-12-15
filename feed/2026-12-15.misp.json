@@ -387,6 +387,104 @@
     "value": "w0995566@gmail.com",
     "to_ids": false,
     "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "partheniamazzinimeojq@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "marwa540muha@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "novareaperskullwolfdark694@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "onealliam2228@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "clydeblackburn4175@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "afsaryilmazer43814@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_commit_author; Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "appkit69.lol",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "192.162.199.246",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "192.162.199.249",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "kweokdqlwpldpqldpqldq.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "196.251.107.171",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "owqkoqoqoqoqoqqoqoo.info",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "wdqoqwdkoqdw.info",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "2.26.150.12",
+    "to_ids": false,
+    "comment": "case github-game-lure-hidden-screenconnect; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
    }
   ]
  }

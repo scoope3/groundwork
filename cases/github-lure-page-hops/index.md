@@ -109,10 +109,11 @@ Nothing was installed or run for this case, and we did not unpack the ZIP file. 
 
 ## Indicators
 
-23 indicators, listed in [indicators.csv](indicators.csv).
+27 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | lure repository | 14 |
 | lure page download host | 5 |
+| host with the same page | 4 |
 | stealer command-and-control host | 4 |
