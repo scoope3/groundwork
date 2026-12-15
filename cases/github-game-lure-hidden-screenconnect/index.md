@@ -125,13 +125,14 @@ We downloaded the scripts and the installer from the first two hosts and did not
 
 ## Indicators
 
-12 indicators, listed in [indicators.csv](indicators.csv).
+13 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | next-stage archive host | 6 |
 | command-and-control host | 1 |
 | delivery host | 1 |
+| host with the same page | 1 |
 | installer download host | 1 |
 | lure repository | 1 |
 | next-stage host | 1 |

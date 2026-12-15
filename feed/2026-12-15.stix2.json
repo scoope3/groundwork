@@ -811,6 +811,216 @@
     "infrastructure-setup-patterns"
    ],
    "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d623a28f-6d29-5537-8fc7-0765465f7679",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "email partheniamazzinimeojq@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'partheniamazzinimeojq@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c96450d7-57a8-5f3a-95e6-cbc5520e0414",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "email marwa540muha@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'marwa540muha@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--880db570-c948-575f-8a5e-185fcaa3d1db",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "email novareaperskullwolfdark694@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'novareaperskullwolfdark694@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--07f987f5-25c4-508e-a334-2f6c4cf8f9d2",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "email onealliam2228@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'onealliam2228@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ee7a3cc0-708d-505e-b195-ccde93742d45",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "email clydeblackburn4175@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'clydeblackburn4175@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6ceab9b4-2c6f-5115-a9cc-525fe09fbfe7",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "email afsaryilmazer43814@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'afsaryilmazer43814@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--42f78ac5-78af-5b0b-bff4-79e4ec467f06",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "domain appkit69.lol",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'appkit69.lol']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--31e6bf37-2b90-5c46-9068-800b6271a4a8",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "ip 192.162.199.246",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[ipv4-addr:value = '192.162.199.246']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b64d03fe-be6f-57ed-9799-9d99a5d691ae",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "ip 192.162.199.249",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[ipv4-addr:value = '192.162.199.249']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--82a71062-fda6-5363-88c8-47843b32ef7a",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "domain kweokdqlwpldpqldpqldq.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'kweokdqlwpldpqldpqldq.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2a7b6657-abfb-5839-8d67-e8860f909955",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "ip 196.251.107.171",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[ipv4-addr:value = '196.251.107.171']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9caa07d2-5af4-5d24-b769-c13112c7f7e3",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "domain owqkoqoqoqoqoqqoqoo.info",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'owqkoqoqoqoqoqqoqoo.info']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--088f4c72-766f-592a-a652-b7225c4cd806",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "domain wdqoqwdkoqdw.info",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'wdqoqwdkoqdw.info']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--660d9caf-67f7-5422-9b0c-513e46e2606a",
+   "created": "2026-12-15T00:00:00.000Z",
+   "modified": "2026-12-15T00:00:00.000Z",
+   "name": "ip 2.26.150.12",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-15T00:00:00.000Z",
+   "pattern": "[ipv4-addr:value = '2.26.150.12']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
   }
  ]
 }
