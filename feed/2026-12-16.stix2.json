@@ -1,0 +1,96 @@
+{
+ "type": "bundle",
+ "id": "bundle--2f46efc0-c599-59d9-a0d8-627319740a24",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6c89982d-5495-5fcd-b107-33d24597205f",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "email mostynjacinta@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'mostynjacinta@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--461d7769-1276-5672-a881-a47984f11243",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "email monestimexoda6989@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'monestimexoda6989@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9acd7ee1-cc55-5809-ab0c-394e22618fec",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "email nakishapolikoff@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'nakishapolikoff@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7fe6c9bb-0e76-50f5-b7af-074f1c84ed4b",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "email tomblinsontarah@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'tomblinsontarah@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3717889e-4b8a-583c-a65b-8ef221469cff",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "email yavianjeqo7149@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'yavianjeqo7149@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cb08bb47-8a49-557c-8232-106404bc48ca",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "email olihr3v82erkow9a6l6ski@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'olihr3v82erkow9a6l6ski@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Author address on the earliest commit that added the lure command; the address can be forged or the account taken over, so it may belong to a victim"
+  }
+ ]
+}
