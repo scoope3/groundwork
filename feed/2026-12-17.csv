@@ -1,3 +1,12 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
 2026-12-17T00:53:20Z,url,https://github.com/Lacquereutreasure/PClabs,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-16T13:31:03Z,lure repository,uzbvidt.club,lure page
 2026-12-17T00:53:20Z,url,https://github.com/GpuPremierOrder/russlabr,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-16T18:58:21Z,lure repository,,
+2026-12-17T21:33:27Z,domain,my-pluginshare.net,infrastructure-setup-patterns,fake-ai-plugin-clickfix,clickfix_page_host,2026-12-12T02:05:14Z,fake plugin page host,,
+2026-12-17T21:33:27Z,domain,plugin-share.net,infrastructure-setup-patterns,fake-ai-plugin-clickfix,clickfix_page_host,2026-12-12T02:04:59Z,fake plugin page host,,
+2026-12-17T21:33:27Z,domain,share-plugins.com,infrastructure-setup-patterns,fake-ai-plugin-clickfix,clickfix_page_host,2026-12-12T02:05:46Z,fake plugin page host,,
+2026-12-17T21:33:27Z,domain,dev-gitools.pro,infrastructure-setup-patterns,fake-ai-plugin-clickfix,loader_script_host,2026-12-12T13:20:12Z,loader script host,,
+2026-12-17T21:33:27Z,domain,supportpromo.shop,infrastructure-setup-patterns,fake-ai-plugin-clickfix,loader_script_host,2026-12-12T13:20:12Z,loader script host,,
+2026-12-17T21:33:27Z,domain,plugin-tool.pro,infrastructure-setup-patterns,fake-ai-plugin-clickfix,loader_script_host,2026-12-12T13:20:12Z,loader script host,,
+2026-12-17T21:33:27Z,domain,appload19.tools,infrastructure-setup-patterns,fake-ai-plugin-clickfix,loader_script_host,2026-12-12T02:06:00Z,loader script host,,
+2026-12-17T21:33:27Z,domain,getpkg0.tools,infrastructure-setup-patterns,fake-ai-plugin-clickfix,loader_script_host,2026-12-12T13:20:12Z,loader script host,,
+2026-12-17T21:33:27Z,domain,tech-nano-plugins.net,infrastructure-setup-patterns,fake-ai-plugin-clickfix,decoded_server,2026-12-12T13:20:12Z,decoded server name,,static analysis

@@ -4,6 +4,8 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-17
 
+* **New case `fake-ai-plugin-clickfix`, nine hosts.** A video promising free ChatGPT Plus leads to a fake "AI Plugin" page whose Copy button puts a hidden command on the clipboard. The Windows loader script was run in a sandbox with program starts blocked, and the program it fetches was read and not run. The server name decoded from that program was not contacted. `METHOD.md` describes three new evidence types.
+
 * **Case `windows-defender-cc-lure-repos`, correction.** The page and the entry that added `bloodcheats.biz` said its pages offered no download. They showed Download buttons. No archive or program file was requested while they loaded, and none was retrieved. One urlscan.io screenshot added.
 
 * **Cases `github-game-lure-hidden-screenconnect` and `github-lure-page-hops`, one urlscan.io screenshot added to each.** No indicator was added or removed.

@@ -23,6 +23,69 @@
     "value": "https://github.com/GpuPremierOrder/russlabr",
     "to_ids": true,
     "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "my-pluginshare.net",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; clickfix_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "plugin-share.net",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; clickfix_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "share-plugins.com",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; clickfix_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "dev-gitools.pro",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "supportpromo.shop",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "plugin-tool.pro",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "appload19.tools",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "getpkg0.tools",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "tech-nano-plugins.net",
+    "to_ids": false,
+    "comment": "case fake-ai-plugin-clickfix; decoded_server; Server name decoded from the strings of a program that a loader of this case downloads; its role is inferred"
    }
   ]
  }
