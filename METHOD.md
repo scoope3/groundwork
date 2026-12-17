@@ -54,6 +54,7 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | lure_page_site | fake download page site | "Site with fake download pages that a link in a lure repository leads to directly or through other pages" | none |
 | next_stage_host | next-stage host | "Host the first-stage script fetched its next stage from" | none |
 | archive_path_host | next-stage archive host | "Host that public scan records show serving this case's next-stage archive path" | none |
+| same_page_host | host with the same page | "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything" | none |
 | installer_host | installer download host | "Host that a script of this case names as the place to download an installer from" | none |
 | remote_access_relay | remote-access server | "Server that the remote-access client in an installer of this case is preset to call" | port, contacted_by_me |
 | backdoor_c2 | command-and-control host | "Command-and-control host read in the decoded strings of a program that a script of this case downloads and starts" | port, contacted_by_me |
