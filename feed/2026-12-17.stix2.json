@@ -31,6 +31,141 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ab762cad-4cb7-5def-be7f-f3da34d76bce",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain my-pluginshare.net",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'my-pluginshare.net']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0722b156-1446-5c5d-a489-59c5bf8f3c03",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain plugin-share.net",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'plugin-share.net']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ea0fa9b3-a193-5f73-9f1e-f9abc3f89595",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain share-plugins.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'share-plugins.com']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5b5c248c-a3d5-51e7-9caa-36f110b9deb0",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain dev-gitools.pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'dev-gitools.pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c39fbeb4-2825-542b-ad78-6622b1f3ad6a",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain supportpromo.shop",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'supportpromo.shop']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7ade7509-b341-5df6-b50d-8d6528bfbcae",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain plugin-tool.pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'plugin-tool.pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cb0f8786-1848-559f-be2c-3ddeee59ca17",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain appload19.tools",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'appload19.tools']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--122cb755-551f-5acd-9cd4-4127894f79a1",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain getpkg0.tools",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'getpkg0.tools']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--26f7df81-cf16-5124-afdb-8fb0842882e6",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "domain tech-nano-plugins.net",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tech-nano-plugins.net']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Server name decoded from the strings of a program that a loader of this case downloads; its role is inferred"
   }
  ]
 }

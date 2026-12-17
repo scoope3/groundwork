@@ -4,7 +4,7 @@ Before anyone gets robbed, there is groundwork.
 
 In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later.
 
-Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In four of the six cases, the reader starts at a bait repository on GitHub. In the other two, the reader follows public setup instructions for an AI tool.
+Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In four of the seven cases, the reader starts at a bait repository on GitHub. In two others, the reader follows public setup instructions for an AI tool, and in one a video promising a free AI subscription leads to the trap.
 
 ## The layers of groundwork
 
@@ -54,6 +54,12 @@ You want to connect an AI tool to the crypto platform WEEX and follow the README
 You want a game for your PC, and a GitHub page gives you one line to paste into PowerShell. No game arrives. The line installs a genuine remote-control program, hides it from the list of installed programs and points it at a stranger's server.
 
 **Inside:** the scripts, the settings that keep the program out of sight, and what to do if you ran the line.
+
+### 7. [Fake "AI Plugin" Pages Copy a Hidden ClickFix Command That Installs an Info-Stealer on Windows](cases/fake-ai-plugin-clickfix/index.md)
+
+A video promises free ChatGPT Plus, and the setup page it leads to shows you one short line to paste. The Copy button puts a different line on your clipboard, and on Windows that line fetches a program that our read judges to be a loader for an info-stealer.
+
+**Inside:** the page and its hidden command, what the program's strings show, and what to do if you ran the line.
 
 ## What is here
 
