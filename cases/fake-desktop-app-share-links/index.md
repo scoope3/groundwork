@@ -60,7 +60,15 @@ Each build carries a main server address and two places where it can look up a r
 
 All four contracts were created by the wallet already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), and they were made between 2026-11-18 and 2026-12-06. That suggests the stealer in that case and in this one comes from one source.
 
-On 2026-12-11 we looked up the page host and the four server names. Three of the server domains were registered through Dynadot between 2026-11-29 and 2026-12-06, and RDAP returned no record for the fourth, while all five names still answered with an address.
+On 2026-12-11 we looked up `uzbvidt[.]club` and the four stealer server names. Three of the server domains were registered through Dynadot between 2026-11-29 and 2026-12-06, and RDAP returned no record for the fourth, while all five names still answered with an address.
+
+The four stealer servers are `scheduler[.]aquacircle[.]work`, `audit0[.]maxpark82[.]wiki`, `lookup9[.]garden-commons[.]today` and `relay[.]lightsquare[.]website`. The Cloudflare Worker address from the second route is the host in the indicator list that ends in `workers[.]dev`.
+
+One of the repositories added on resemblance, `GpuPremierOrder/russlabr`, holds no link in its README. Groups of accounts starred it in short bursts, and its release archive holds a Windows installer beside the same kinds of data files as an archive already examined in this case. That installer was not read or run by us at any point.
+
+### Reach
+
+We do not know how many people downloaded or ran one of these installers. The closest figure we have is the public view counter of the `telegra.ph` page on the third route described above. We read it on 2026-12-07 and verified 3,520 views since September 2026. It counts loads of one page on one of the five routes, a page that two repositories in [github-lure-page-hops](../github-lure-page-hops/) also lead to, and one person or a researcher can account for several of them. On 2026-12-17 the 18 listed repositories that had not been marked as not found had between 1 and 68 stars each. The highest count belongs to `GpuPremierOrder/russlabr`, which groups of accounts starred in bursts, so stars do not show how many people were reached. GitHub shows page views only to people with write access to a repository.
 
 ## Behavioural indicators
 

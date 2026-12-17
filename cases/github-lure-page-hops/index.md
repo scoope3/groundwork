@@ -50,7 +50,15 @@ We first found `activation-suite[.]xyz` and `unlock-tool[.]cc` on 2026-11-26 as 
 
 The macOS route runs through a `telegra.ph` page and a script on `toolset17[.]tools`, and the four servers in the stealer's configuration are listed with the indicators. Programs like this can be rented, so those servers do not show who runs the repositories.
 
-On 2026-12-11 we repeated the lookups for these hosts and the four stealer servers. The four page hosts were all registered between 2026-10-30 and 2026-11-26, and by that day only `activation-gateway[.]com` among them still answered with an address.
+On 2026-12-11 we repeated the lookups for the five download hosts named above and the four stealer servers. The hosts `activation-suite[.]xyz`, `unlock-tool[.]cc`, `activation-gateway[.]com` and `activation-gateway[.]cc` were all registered between 2026-10-30 and 2026-11-26, and by that day only `activation-gateway[.]com` among them still answered with an address.
+
+The four servers in the stealer's configuration are `lewokodwqko[.]icu`, `shopguoerve[.]pro`, `dfsjfisafosdikfos[.]info` and `isosissisisossfiof[.]com`.
+
+The indicator list also has three domains and one address with the role "host with the same page", namely `kweokdqlwpldpqldpqldq[.]com`, `owqkoqoqoqoqoqqoqoo[.]info`, `wdqoqwdkoqdw[.]info` and `196.251.107[.]171`. Public urlscan.io scans recorded the same main document on them, byte for byte, as on the four stealer servers. That match alone does not show that they delivered anything.
+
+### Reach
+
+We found no figure for how many people downloaded the ZIP file or ran the macOS command. The closest one is the public view counter of the `telegra.ph` page for macOS, which we read on 2026-12-07 and verified at 7,211 views since May 2026. Most of those views came before November 2026, and the host in the command we saw was registered on 2026-11-01, so they probably predate that command. The counter shows page loads, and one person or a researcher can account for several of them. This case shares the `share.google` link of the second route with [fake-desktop-app-share-links](../fake-desktop-app-share-links/), where we give the public view count of the `telegra.ph` page behind it. We checked the repositories on 2026-12-17 and verified that 13 of the 14 answered, with between 1 and 11 stars each, but a star does not show that anyone followed the link. GitHub shows page views only to people with write access to a repository.
 
 ## Behavioural indicators
 
@@ -83,7 +91,7 @@ The first four rows come from the repositories, pages and ZIP file list recorded
 
 **For defenders**
 
-- Block the hosts in the indicator list and search for past connections to them, including the four servers from the stealer's configuration.
+- Block the hosts in the indicator list and search for past connections to them, including the four servers from the stealer's configuration. A connection to a host with the role "host with the same page" does not by itself show that a computer was infected.
 - Treat a free software or trainer repository whose README links to a `github.io` page or a `share.google` short link as a lure candidate, because a check that looks only for commands in the README would probably miss it.
 - Treat a page that asks people to paste a command into a Mac terminal to get free software as a warning sign, and tell users the same.
 
@@ -95,13 +103,14 @@ We looked at each repository in an isolated virtual machine. One installer from 
 
 ## Limits
 
-Nothing was installed or run for this case, and we did not unpack the ZIP file. We read the macOS program without running it, so none of its behaviour was seen happening, and we did not read the code that would copy Discord or wallet data. No server was contacted. The pictures do not show where each page led. This case does not claim that one operator runs both these repositories and the README-command lures, and nobody is attributed.
+Nothing was installed or run for this case, and we did not unpack the ZIP file. We read the macOS program without running it, so none of its behaviour was seen happening, and we did not read the code that would copy Discord or wallet data. We contacted none of the four stealer servers, and the pictures do not show where each page led. This case does not claim that one operator runs both these repositories and the README-command lures, and nobody is attributed.
 
 ## Reading the indicators
 
 - The `linked_to` column of `indicators.csv` gives, for each repository where it was recorded, the host its page led to when it was looked at.
 - The registration dates of the `activation-gateway` domains are listed with each host.
 - The four servers from the macOS program are listed as kit evidence, and they do not show who runs the repositories.
+- The rows with the role "host with the same page" are also kit evidence, and they rest only on the page match described under Infrastructure.
 
 ## Indicators
 

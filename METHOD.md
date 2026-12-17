@@ -109,7 +109,7 @@ A status describes the address and says nothing about what the repository holds 
 | lure page | The host was read from a web page that a lure repository links to, or from where the repository's link led when it was opened. On a lure repository row, `linked_to` names that host. |
 | script read | A script that I retrieved and read named paths on this host. |
 | sandbox run | The next-stage host was seen on the wire during a run in a sandbox. |
-| scan record | The host was seen in public scan records (urlscan.io) serving the path its row describes; the file was not retrieved from it here. |
+| scan record | The host was seen in public scan records (urlscan.io), either serving the path its row describes or holding the same main document as hosts of the case; no file was retrieved from it here for that row. |
 | static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. For a package it means that I read the package's code. |
 | chain record | The value comes from public blockchain records, such as the deployer of a contract. |
 | commit record | The address was read from the author field of a commit in a lure repository. |
