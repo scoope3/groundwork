@@ -4,6 +4,12 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-17
 
+* **Cases `github-lure-page-hops`, `fake-desktop-app-share-links` and `windows-defender-cc-lure-repos`, research tables added.** The pages now show web fingerprints, the urlscan.io searches run and related names for their hosts, and say what is known about reach. No indicator was added or removed.
+
+* **Case `github-lure-page-hops`, correction.** The page said that no server was contacted, although it also described a request to `toolset17.tools`. It now says that none of the four stealer servers was contacted.
+
+* **Late entry for 2026-12-15: eight hosts with the role `same_page_host` were added to three cases**, four to `github-lure-page-hops`, three to `windows-defender-cc-lure-repos` and one to `github-game-lure-hidden-screenconnect`. Public scans recorded the same main document on them as on hosts of those cases.
+
 * **Case `github-game-lure-hidden-screenconnect`, research tables added.** The page now shows web fingerprints, the urlscan.io searches run and related names for its hosts, explains the second group of hosts, and says what is known about reach. No indicator was added or removed.
 
 * **Case `fake-desktop-app-share-links`, two lure repositories added.** The share link in the README of `Lacquereutreasure/PClabs` was followed in a sandbox on 2026-12-16 and led to `uzbvidt.club`, a download host already listed in this case; nothing was downloaded from it. `GpuPremierOrder/russlabr` was added on resemblance: groups of accounts starred it in short bursts, and its release archive holds a Windows installer beside the same kinds of data files as an archive already examined in this case. That installer was not read or run, and the README of the repository holds no link.

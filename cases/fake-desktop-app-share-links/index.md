@@ -66,11 +66,110 @@ The terminal run below reads both places live for the four builds and decrypts t
 
 *Terminal run on 2026\-12\-09\: each build\'s Polygon value and telegra\.ph page read live and decrypted with its key\. Values shortened\; no stealer server contacted\.*
 
-On 2026-12-11 we looked up the page host and the four server names in DNS and RDAP. Three of the server domains were registered through Dynadot between 2026-11-29 and 2026-12-06, and RDAP returned no record for the fourth, while all five names still answered with an address.
+On 2026-12-11 we looked up `uzbvidt[.]club` and the four stealer server names in DNS and RDAP. Three of the server domains were registered through Dynadot between 2026-11-29 and 2026-12-06, and RDAP returned no record for the fourth, while all five names still answered with an address.
 
 ![terminal output of dns and registration lookups for the case hosts](images/db81f6f77bc2.png)
 
-*Screenshot\, 2026\-12\-11\. Live DNS answers and RDAP registration records for the hosts in this case\. Hosts defanged\.*
+*Screenshot\, 2026\-12\-11\. Live DNS answers and RDAP registration records for the hosts of this case looked up that day\. Hosts defanged\.*
+
+The four stealer servers are `scheduler[.]aquacircle[.]work`, `audit0[.]maxpark82[.]wiki`, `lookup9[.]garden-commons[.]today` and `relay[.]lightsquare[.]website`. The Cloudflare Worker address from the second route is the host in the indicator list that ends in `workers[.]dev`.
+
+One of the repositories added on resemblance, `GpuPremierOrder/russlabr`, holds no link in its README. Groups of accounts starred it in short bursts, and its release archive holds a Windows installer beside the same kinds of data files as an archive already examined in this case. That installer was not read or run by us at any point.
+
+### Fingerprints
+
+| host | fingerprint | value | source |
+| --- | --- | --- | --- |
+| alpharhymemound[.]github[.]io | public scan | no public scan | urlscan |
+| alpharhymemound[.]github[.]io | registration | platform: no registration of its own | - |
+| alpharhymemound[.]github[.]io | JARM | not collected (needs a connection to the host) | - |
+| audit0[.]maxpark82[.]wiki | public scan | no public scan | urlscan |
+| audit0[.]maxpark82[.]wiki | registration | registration: not shown | - |
+| audit0[.]maxpark82[.]wiki | JARM | not collected (needs a connection to the host) | - |
+| frost92[.]b-cdn[.]net | public scan | no public scan | urlscan |
+| frost92[.]b-cdn[.]net | registration | registration: not shown | - |
+| frost92[.]b-cdn[.]net | JARM | not collected (needs a connection to the host) | - |
+| lookup9[.]garden-commons[.]today | address and country | 188[.]114[.]96[.]3 not available | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | AS number and name | AS13335 CLOUDFLARENET - Cloudflare, Inc., US | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | server header | cloudflare | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | page title | 403 Forbidden | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | HTTP status | 403 | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | PTR | not available | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | TLS issuer and valid from | YE2 2026-11-18 | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | certificate hash | not available from this source | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | SHA-256 of the main document | 75a19926926ca05320a0e01f38c5ac4e6931f6891b7fcaaa32973b73161b2020 | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | favicon SHA-256 and Shodan form | favicon hash: not verified | urlscan 2026-12-15 |
+| lookup9[.]garden-commons[.]today | registration | registration: not shown | - |
+| lookup9[.]garden-commons[.]today | JARM | not collected (needs a connection to the host) | - |
+| relay[.]lightsquare[.]website | public scan | no public scan | urlscan |
+| relay[.]lightsquare[.]website | registration | registration: not shown | - |
+| relay[.]lightsquare[.]website | JARM | not collected (needs a connection to the host) | - |
+| scheduler[.]aquacircle[.]work | public scan | no public scan | urlscan |
+| scheduler[.]aquacircle[.]work | registration | registration: not shown | - |
+| scheduler[.]aquacircle[.]work | JARM | not collected (needs a connection to the host) | - |
+| square-lab-8f4d[.]giedriusjanonis376[.]workers[.]dev | public scan | no public scan | urlscan |
+| square-lab-8f4d[.]giedriusjanonis376[.]workers[.]dev | registration | platform: no registration of its own | - |
+| square-lab-8f4d[.]giedriusjanonis376[.]workers[.]dev | JARM | not collected (needs a connection to the host) | - |
+| uzbvidt[.]club | public scan | no public scan | urlscan |
+| uzbvidt[.]club | registration day and registrar | 2026-08-27 PDR Ltd. d/b/a PublicDomainRegistry[.]com | rdap 2026-12-17 |
+| uzbvidt[.]club | status words | client transfer prohibited | rdap 2026-12-17 |
+| uzbvidt[.]club | name servers | betty[.]ns[.]cloudflare[.]com, viddy[.]ns[.]cloudflare[.]com | rdap 2026-12-17 |
+| uzbvidt[.]club | JARM | not collected (needs a connection to the host) | - |
+
+Ready strings for other services (not run here):
+
+| host | fingerprint | service | query |
+| --- | --- | --- | --- |
+| lookup9[.]garden-commons[.]today | address and country | Shodan | no documented query |
+| lookup9[.]garden-commons[.]today | address and country | Censys | no documented query |
+| lookup9[.]garden-commons[.]today | AS number and name | Shodan | no documented query |
+| lookup9[.]garden-commons[.]today | AS number and name | Censys | no documented query |
+| lookup9[.]garden-commons[.]today | server header | Shodan | no documented query |
+| lookup9[.]garden-commons[.]today | server header | Censys | no documented query |
+| lookup9[.]garden-commons[.]today | page title | Shodan | http.title:&#34;403 Forbidden&#34; |
+| lookup9[.]garden-commons[.]today | page title | Censys | host.services.endpoints.http.html_title:&#34;403 Forbidden&#34; |
+| lookup9[.]garden-commons[.]today | HTTP status | Shodan | http.status:403 |
+| lookup9[.]garden-commons[.]today | HTTP status | Censys | no documented query |
+| lookup9[.]garden-commons[.]today | PTR | Shodan | no documented query |
+| lookup9[.]garden-commons[.]today | PTR | Censys | no documented query |
+| lookup9[.]garden-commons[.]today | TLS issuer and valid from | Shodan | ssl.cert.issuer.cn:&#34;YE2&#34; |
+| lookup9[.]garden-commons[.]today | TLS issuer and valid from | Censys | no documented query |
+| lookup9[.]garden-commons[.]today | certificate hash | Shodan | not available from this source |
+| lookup9[.]garden-commons[.]today | certificate hash | Censys | not available from this source |
+| lookup9[.]garden-commons[.]today | SHA-256 of the main document | Shodan | not available from this source |
+| lookup9[.]garden-commons[.]today | SHA-256 of the main document | Censys | not usable (error page) |
+| lookup9[.]garden-commons[.]today | favicon SHA-256 and Shodan form | Shodan | not available |
+| lookup9[.]garden-commons[.]today | favicon SHA-256 and Shodan form | Censys | not available |
+| lookup9[.]garden-commons[.]today | registration and name servers | Shodan | no documented query |
+| lookup9[.]garden-commons[.]today | registration and name servers | Censys | no documented query |
+| lookup9[.]garden-commons[.]today | JARM | Shodan | not collected (needs a connection to the host) |
+| lookup9[.]garden-commons[.]today | JARM | Censys | not collected (needs a connection to the host) |
+
+### Pivots
+
+| query | kind | run day | public hosts in the results | scans of them | first scan | last scan |
+| --- | --- | --- | --- | --- | --- | --- |
+| page.apexDomain: (for alpharhymemound[.]github[.]io) | sibling name (weak) | 2026-12-17 | not run: shared platform | - | - | - |
+| page.apexDomain: (for audit0[.]maxpark82[.]wiki) | sibling name (weak) | 2026-12-17 | not run: registration not shown | - | - | - |
+| page.apexDomain: (for frost92[.]b-cdn[.]net) | sibling name (weak) | 2026-12-17 | not run: registration not shown | - | - | - |
+| hash: (for lookup9[.]garden-commons[.]today) | document hash | 2026-12-17 | not run: error page | - | - | - |
+| page.ip: (for lookup9[.]garden-commons[.]today) | shared address (weak) | 2026-12-17 | not run: shared network | - | - | - |
+| page.apexDomain: (for lookup9[.]garden-commons[.]today) | sibling name (weak) | 2026-12-17 | not run: registration not shown | - | - | - |
+| page.apexDomain: (for relay[.]lightsquare[.]website) | sibling name (weak) | 2026-12-17 | not run: registration not shown | - | - | - |
+| page.apexDomain: (for scheduler[.]aquacircle[.]work) | sibling name (weak) | 2026-12-17 | not run: registration not shown | - | - | - |
+| page.apexDomain: (for square-lab-8f4d[.]giedriusjanonis376[.]workers[.]dev) | sibling name (weak) | 2026-12-17 | not run: shared platform | - | - | - |
+| page.apexDomain:uzbvidt[.]club | sibling name (weak) | 2026-12-17 | none | 0 | - | - |
+
+### Related names
+
+| name | where | found by |
+| --- | --- | --- |
+
+Limits: urlscan shows only what somebody scanned, and scans are submitted by third parties; counts are scans, not victims; a hash that matches nothing proves little (scripts served only to non-browser requests are never scanned); shared hosting makes an address pivot weak; the Shodan and Censys strings were not run.
+
+### Reach
+
+We do not know how many people downloaded or ran one of these installers. The closest figure we have is the public view counter of the `telegra.ph` page on the third route described above. We read it on 2026-12-07 and verified 3,520 views since September 2026. It counts loads of one page on one of the five routes, a page that two repositories in [github-lure-page-hops](../github-lure-page-hops/) also lead to, and one person or a researcher can account for several of them. On 2026-12-17 we also asked GitHub's API about the 18 listed repositories that had not been marked as not found, and verified that they had between 1 and 68 stars each. The highest count belongs to `GpuPremierOrder/russlabr`, which groups of accounts starred in bursts, so stars do not show how many people were reached. GitHub shows page views only to people with write access to a repository.
 
 ## Behavioural indicators
 
