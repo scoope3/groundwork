@@ -88,6 +88,10 @@ The indicator list also holds a second group of hosts, which belongs to a differ
 
 Six more hosts appear in public urlscan.io scans between 2026-10-18 and 2026-11-30, serving the same archive path from `2.26.150[.]12`, the address that `cmcfd[.]cfd` also used. We did not analyse their archives, and our own requests on 2026-12-12 got no file. Nothing we found shows that the two groups are run by the same people.
 
+![urlscan\.io result page for gitsl\[\.\]xyz with a zip file listed under downloads](images/d7d519151dcf.png)
+
+*Screenshot\, 2026\-12\-17 \(UTC\)\. Public urlscan\.io scan of 2026\-10\-18\: gitsl\[\.\]xyz serves assets\/2\.zip from 2\.26\.150\[\.\]12\. Page cropped\.*
+
 ### Fingerprints
 
 | host | fingerprint | value | source |

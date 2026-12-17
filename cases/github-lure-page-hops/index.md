@@ -48,6 +48,10 @@ Both `activation-gateway[.]com` and `activation-gateway[.]cc` were young domains
 
 We first found `activation-suite[.]xyz` and `unlock-tool[.]cc` on 2026-11-26 as the download address of such pages. When we looked at two of those pages again on 2026-11-28 and 2026-11-29, one pointed at `activation-gateway[.]com` and the other at `activation-gateway[.]cc`.
 
+![urlscan\.io result page for activation\-gateway\[\.\]cc marked potentially malicious](images/2d8ff7049665.png)
+
+*Screenshot\, 2026\-12\-17 \(UTC\)\. Public urlscan\.io scan of activation\-gateway\[\.\]cc\, 2026\-11\-27\, when Cloudflare already showed a malware warning\. Page cropped\.*
+
 The macOS route runs through a `telegra.ph` page and a script on `toolset17[.]tools`, and the four servers in the stealer's configuration are listed with the indicators. Programs like this can be rented, so those servers do not show who runs the repositories.
 
 On 2026-12-11 we repeated the DNS and RDAP lookups for the five download hosts named above and the four stealer servers. The hosts `activation-suite[.]xyz`, `unlock-tool[.]cc`, `activation-gateway[.]com` and `activation-gateway[.]cc` were all registered between 2026-10-30 and 2026-11-26, and by that day only `activation-gateway[.]com` among them still answered with an address.

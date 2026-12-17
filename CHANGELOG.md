@@ -4,6 +4,8 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-17
 
+* **Cases `github-game-lure-hidden-screenconnect` and `github-lure-page-hops`, one urlscan.io screenshot added to each.** No indicator was added or removed.
+
 * **Cases `github-lure-page-hops`, `fake-desktop-app-share-links` and `windows-defender-cc-lure-repos`, research tables added.** The pages now show web fingerprints, the urlscan.io searches run and related names for their hosts, and say what is known about reach. No indicator was added or removed.
 
 * **Case `github-lure-page-hops`, correction.** The page said that no server was contacted, although it also described a request to `toolset17.tools`. It now says that none of the four stealer servers was contacted.
