@@ -1,0 +1,36 @@
+{
+ "type": "bundle",
+ "id": "bundle--cbde9b36-821f-5634-9199-4654834971ce",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--55703ac1-1592-5f84-9f2c-bae37443b507",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "url https://github.com/Lacquereutreasure/PClabs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Lacquereutreasure/PClabs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--029414ec-6b6a-594a-8197-8a2d3475d3ea",
+   "created": "2026-12-17T00:00:00.000Z",
+   "modified": "2026-12-17T00:00:00.000Z",
+   "name": "url https://github.com/GpuPremierOrder/russlabr",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GpuPremierOrder/russlabr']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}

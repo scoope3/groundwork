@@ -1,0 +1,29 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-17",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Lacquereutreasure/PClabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GpuPremierOrder/russlabr",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   }
+  ]
+ }
+}
