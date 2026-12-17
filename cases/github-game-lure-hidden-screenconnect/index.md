@@ -78,11 +78,19 @@ The installer also includes the standard parts that let ScreenConnect work at th
 
 ## Infrastructure
 
-On 2026-12-11 all three host names resolved to the same address, `185.161.209[.]195`. Both domains, `cmcfd[.]stream` and `cmcfd[.]us`, were registered through Cloudflare's registrar on 2026-12-01 and use the same two Cloudflare name servers. That suggests they were bought in one order, although the records do not show by whom.
+On 2026-12-11 the three host names used in this attack, `cmcfd[.]stream`, `sc[.]cmcfd[.]us` and `relay[.]cmcfd[.]us`, resolved to the same address, `185.161.209[.]195`. Both domains, `cmcfd[.]stream` and `cmcfd[.]us`, were registered through Cloudflare's registrar on 2026-12-01 and use the same two Cloudflare name servers. That suggests they were bought in one order, although the records do not show by whom.
+
+The indicator list also holds a second group of hosts, which belongs to a different PowerShell script and not to the ScreenConnect installer. On 2026-12-11 `cmcfd[.]cfd`, which has nearly the same name as the delivery host, served that script to us. We ran it in part in our sandbox and read the rest. It is written to download a password-protected archive and start the program inside. From the parts of that program we read, without running it, we judge it to be a loader that takes orders from a server. We did not contact the main server named in it, `moooooooooooops[.]cv`.
+
+Six more hosts appear in public urlscan.io scans between 2026-10-18 and 2026-11-30, serving the same archive path from `2.26.150[.]12`, the address that `cmcfd[.]cfd` also used. We did not analyse their archives, and our own requests on 2026-12-12 got no file. Nothing we found shows that the two groups are run by the same people.
+
+### Reach
+
+We found no figure for how many people opened the page or ran the command. We checked the repository's public counters on GitHub on 2026-12-17 and verified that it had no stars, forks or watchers. GitHub shows page views only to people with write access to a repository, so the counters say nothing about how many people saw it.
 
 ## Behavioural indicators
 
-These come from reading the scripts and the installer. None of them was observed on a running Windows computer.
+These come from reading the ScreenConnect scripts and the installer, and the second group of hosts is not covered. None of them was observed on a running Windows computer.
 
 | Behaviour | Where to look | What it looks like |
 |---|---|---|
@@ -104,7 +112,8 @@ These come from reading the scripts and the installer. None of them was observed
 
 **For defenders**
 
-- Search for the service `ScreenConnect Client (85bd2f1a18c85ac2)` and for connections to the hosts and address in the indicator list, and do not rely on the list of installed programs, where the client is hidden. Finding nothing does not prove that a computer is clean.
+- Search for the service `ScreenConnect Client (85bd2f1a18c85ac2)` and for connections to `cmcfd[.]stream`, `sc[.]cmcfd[.]us`, `relay[.]cmcfd[.]us` and `185.161.209[.]195`, and do not rely on the list of installed programs, where the client is hidden. Finding nothing does not prove that a computer is clean.
+- A connection to one of the other hosts in the indicator list points to the second script described under Infrastructure and not to ScreenConnect.
 - Keep the `cw_silent_` and `cw_msi_` log files in `C:\Windows\Temp` before a computer is rebuilt, since they show that the script ran and which steps it reached.
 - Where ScreenConnect is used for your own support, compare the client code in the service name with your own, and check that your own client is still installed after an incident like this.
 - Treat a page that asks people to paste a command into PowerShell to get a game as a warning sign, and tell users the same.
@@ -115,12 +124,14 @@ We found it on 2026-12-11. Both the account's page and the repository date from 
 
 ## Limits
 
-We downloaded the scripts and the installer from the first two hosts and did not contact the remote-control service on `relay[.]cmcfd[.]us`, port 8041. We cannot say who runs these hosts, what they did on any computer that ran the command or how many people ran it.
+We downloaded the ScreenConnect scripts and the installer from `cmcfd[.]stream` and `sc[.]cmcfd[.]us` and did not contact the remote-control service on `relay[.]cmcfd[.]us`, port 8041. For the second group we read the scripts and part of the program they start, and we did not analyse the archives of the six other hosts. We cannot say who runs these hosts, what they did on any computer that ran the command or how many people ran it.
 
 ## Reading the indicators
 
-- The three hosts are listed by their role, so the first is the one named in the README command, the second is named in the second script and the third is named in the installer's settings.
-- The files are the first script, the second script both as downloaded and as written to disk in the sandbox, and the installer. On a real Windows computer the hash of the script on disk may differ.
+- Each host is listed by its role. In the ScreenConnect attack, the delivery host is named in the README command, the installer download host in the second script and the remote-access server in the installer's settings.
+- The other hosts belong to the second group described under Infrastructure. Where their rows say first-stage script or next stage, they mean the script from `cmcfd[.]cfd` and its archive.
+- The address `2.26.150[.]12` has a row of its own because a public scan of it holds the same page as hosts in that group.
+- The files all come from the ScreenConnect attack. They are the first script, the second script both as downloaded and as written to disk in the sandbox, and the installer. On a real Windows computer the hash of the script on disk may differ.
 - The installer had the same hash in both of our downloads, but the server may build a new one for each download, so a different hash does not rule it out.
 
 ## Indicators
