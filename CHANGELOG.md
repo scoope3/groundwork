@@ -4,6 +4,8 @@ Dated record of every retraction, re-grading or correction to a published case o
 
 ## 2026-12-17
 
+* **Case `windows-defender-cc-lure-repos`, correction.** The page and the entry that added `bloodcheats.biz` said its pages offered no download. They showed Download buttons. No archive or program file was requested while they loaded, and none was retrieved. One urlscan.io screenshot added.
+
 * **Cases `github-game-lure-hidden-screenconnect` and `github-lure-page-hops`, one urlscan.io screenshot added to each.** No indicator was added or removed.
 
 * **Cases `github-lure-page-hops`, `fake-desktop-app-share-links` and `windows-defender-cc-lure-repos`, research tables added.** The pages now show web fingerprints, the urlscan.io searches run and related names for their hosts, and say what is known about reach. No indicator was added or removed.

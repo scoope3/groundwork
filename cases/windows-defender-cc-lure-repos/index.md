@@ -159,7 +159,11 @@ appget29[.]tools appears only as the second, macOS command in three quickrun31[.
 
 We retrieved the script at pkgload2[.]tools once, and it is written to download an archive from the same host. We did not retrieve that archive, so we do not know what it installs. A lure README created on 2026-11-26 names fastpkg64[.]cc in its paste command, and nothing was retrieved from that host.
 
-One delivery host in the indicator list, bloodcheats[.]biz, is not in the table. When we added it on 2026-12-01, the READMEs of four repositories starred by known lure accounts linked to it outside a command, and its pages offered no download when they were loaded.
+One delivery host in the indicator list, bloodcheats[.]biz, is not in the table. When we added it on 2026-12-01, the READMEs of four repositories starred by known lure accounts linked to it outside a command. Its front page showed Download buttons when we loaded it that day. No archive or program file was requested while it loaded, and we retrieved none.
+
+![urlscan\.io screenshot of a storefront for game cheats on bloodcheats\[\.\]biz](images/cbb2bfa9abc9.png)
+
+*Screenshot\, 2026\-12\-17 \(UTC\)\. The page of bloodcheats\[\.\]biz as a public urlscan\.io scan of 2026\-11\-27 recorded it\. Cropped\.*
 
 We read five monolit[.]sbs repositories commit by commit, and each README first named powershell[.]lat and was switched to monolit[.]sbs on 2026-11-11. On 2026-11-20, 52 of the 58 live monolit[.]sbs lures then known had their last commit on 2026-11-11, so the switch probably happened in those too.
 
@@ -857,7 +861,7 @@ The loader's comments are in Russian, and that is not reliable evidence of who w
 
 ## Reading the indicators
 
-- The `lure_delivery_domain`, `next_stage_host` and `stealer_c2` rows are hosts, and six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) were found in README text, and their scripts were never retrieved here. The power-shell[.]cc command was sent to Triage on 2026-11-20 and the host returned nothing. `bloodcheats[.]biz` was linked outside a command, its pages offered no download when they were loaded, and nothing was retrieved from it.
+- The `lure_delivery_domain`, `next_stage_host` and `stealer_c2` rows are hosts, and six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) were found in README text, and their scripts were never retrieved here. The power-shell[.]cc command was sent to Triage on 2026-11-20 and the host returned nothing. `bloodcheats[.]biz` was linked outside a command. Its front page showed Download buttons, no archive or program file was requested while it loaded, and nothing was retrieved from it.
 - The `lure_repo` rows are the GitHub repositories carrying the lure. The up column of the table under Delivery hosts gives their status on 2026-11-30, and `indicators.csv` has the current one. They are evidence and a takedown list, and they say nothing about who owns the accounts.
 - The `lure_commit_author` rows give the author address on the earliest commit that added the lure command, listed only where GitHub links that commit to the repository's owner. The commits behind the addresses listed on 2026-12-07 were all made in the browser, so each carries the address of the account that was signed in, and if that account was taken over, the address belongs to the victim. These rows can help find related accounts, but they do not show who runs the lures and they are not a list of malicious senders.
 - The `dead_drop` and `resolver_contract` rows are a page on a public publishing service and a contract on a public blockchain. Block the specific page or watch for the specific call, and leave the services themselves open.
