@@ -2,6 +2,10 @@
 
 Dated record of every retraction, re-grading or correction to a published case or feed entry. Newest first.
 
+## 2026-12-17
+
+* **Case `fake-desktop-app-share-links`, two lure repositories added.** The share link in the README of `Lacquereutreasure/PClabs` was followed in a sandbox on 2026-12-16 and led to `uzbvidt.club`, a download host already listed in this case; nothing was downloaded from it. `GpuPremierOrder/russlabr` was added on resemblance: groups of accounts starred it in short bursts, and its release archive holds a Windows installer beside the same kinds of data files as an archive already examined in this case. That installer was not read or run, and the README of the repository holds no link.
+
 ## 2026-12-16
 
 * **Case `windows-defender-cc-lure-repos`, six more commit author addresses added.** Each is the author address on the earliest commit that added the lure command to a repository of this case. They are listed as context, because an address can be forged or belong to the victim of a taken-over account.
