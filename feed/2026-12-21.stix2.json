@@ -46,6 +46,126 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2610fefd-ba3c-5a2c-9e56-14a6f4c6a909",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain free-software.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'free-software.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--09c44964-ae90-5754-b533-12dc8ade38c8",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain pisichka.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'pisichka.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9c9e19ce-ed10-5f42-afec-2dea08f9b7ed",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain rabbids.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'rabbids.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--86cda898-504a-5d6a-9848-a1b89eb06e64",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain fucksociety.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'fucksociety.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8c179043-6179-52e6-a651-a0f4668926ba",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain rabbitfuns.su",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'rabbitfuns.su']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3694c04d-1b0b-54bc-8c8a-f25f19255a16",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain github-software.su",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'github-software.su']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1f92140f-1857-5ed6-99b5-d56214f3718d",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain verificator.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'verificator.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2867dfff-c3a0-58c5-b06b-5ec08eaa24ee",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain true-soft.su",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'true-soft.su']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }

@@ -1,0 +1,10 @@
+type,value,evidence_types,scopes,role,description,linked_to,recorded,details,source,source_detail
+domain,free-software.cc,next_stage_host,operator,next-stage host,Host the first-stage script fetched its next stage from,,2026-12-21,,sandbox run | script read,
+domain,pisichka.cc,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
+domain,rabbids.cc,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
+domain,fucksociety.cc,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
+domain,rabbitfuns.su,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
+domain,github-software.su,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
+domain,verificator.cc,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
+domain,trust-soft.cc,loader_script_host,operator,loader script host,"Host that a command copied by this case's fake plugin page fetches its install script from, or that public scan records show serving the same loader paths",,2026-12-21,,,
+domain,true-soft.su,loader_script_host,operator,loader script host,"Host that a command copied by this case's fake plugin page fetches its install script from, or that public scan records show serving the same loader paths",,2026-12-21,,,

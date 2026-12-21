@@ -30,6 +30,62 @@
     "value": "csrwin.cfd",
     "to_ids": true,
     "comment": "case github-game-lure-hidden-screenconnect; next_stage_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "free-software.cc",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; next_stage_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "pisichka.cc",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "rabbids.cc",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "fucksociety.cc",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "rabbitfuns.su",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "github-software.su",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "verificator.cc",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "true-soft.su",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; loader_script_host"
    }
   ]
  }

@@ -61,6 +61,12 @@ A video promises free ChatGPT Plus, and the setup page it leads to shows you one
 
 **Inside:** the page and its hidden command, what the program's strings show, and what to do if you ran the line.
 
+### 8. [One Geofenced PowerShell Kit Behind Two GitHub Lure Campaigns](cases/encrypted-powershell-kit/index.md)
+
+You paste a line from a cracked-program page on GitHub into PowerShell. Behind it sits the same small kit that serves another lure campaign: it checks which country your computer is in, sends a description of it and two screenshots to its server, and starts a program that waits for orders.
+
+**Inside:** the kit's fixed paths and servers, what its scripts do step by step, and the signs to look for in logs.
+
 ## What is here
 
 * `feed/` the IOC feed: one set of files for each day with something new, holding what was first published that day (CSV, STIX-style JSON, MISP JSON), plus a rolling 30-day CSV of what is published now. Every CSV row and every MISP attribute names its case and the evidence types behind it.
