@@ -4,7 +4,7 @@ Before anyone gets robbed, there is groundwork.
 
 In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later.
 
-Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In four of the seven cases, the reader starts at a bait repository on GitHub. In two others, the reader follows public setup instructions for an AI tool, and in one a video promising a free AI subscription leads to the trap.
+Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In five of the eight cases, the reader starts at a bait repository on GitHub. In two others, the reader follows public setup instructions for an AI tool, and in one a video promising a free AI subscription leads to the trap.
 
 ## The layers of groundwork
 
