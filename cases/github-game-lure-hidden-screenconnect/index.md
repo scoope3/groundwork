@@ -136,17 +136,17 @@ We downloaded the ScreenConnect scripts and the installer from `cmcfd[.]stream` 
 
 ## Indicators
 
-13 indicators, listed in [indicators.csv](indicators.csv).
+14 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | next-stage archive host | 6 |
+| next-stage host | 2 |
 | command-and-control host | 1 |
 | delivery host | 1 |
 | host with the same page | 1 |
 | installer download host | 1 |
 | lure repository | 1 |
-| next-stage host | 1 |
 | remote-access server | 1 |
 
 ## Files

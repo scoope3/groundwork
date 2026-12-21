@@ -1,0 +1,2 @@
+published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-21T03:38:18Z,domain,shcmd.cfd,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,next_stage_host,2026-12-21T03:21:16Z,next-stage host,,sandbox run | script read

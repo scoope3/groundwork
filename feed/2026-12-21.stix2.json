@@ -1,0 +1,21 @@
+{
+ "type": "bundle",
+ "id": "bundle--bfe35d96-ca23-5e1f-8dea-271eaacde649",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--05b2322f-3065-5a1b-a413-651e4aba0bee",
+   "created": "2026-12-21T00:00:00.000Z",
+   "modified": "2026-12-21T00:00:00.000Z",
+   "name": "domain shcmd.cfd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-21T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'shcmd.cfd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}
