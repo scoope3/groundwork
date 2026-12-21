@@ -13,3 +13,4 @@ domain,kernelscv.cfd,archive_path_host,operator,next-stage archive host,Host tha
 domain,nkrnl.cfd,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-12,,scan record,
 ip,2.26.150.12,same_page_host,kit,host with the same page,"Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything",,2026-12-15,,scan record,
 domain,shcmd.cfd,next_stage_host,operator,next-stage host,Host the first-stage script fetched its next stage from,,2026-12-21,,sandbox run | script read,
+domain,csrwin.cfd,next_stage_host,operator,next-stage host,Host the first-stage script fetched its next stage from,,2026-12-21,,script read,

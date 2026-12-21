@@ -23,6 +23,13 @@
     "value": "shcmd.cfd",
     "to_ids": true,
     "comment": "case github-game-lure-hidden-screenconnect; next_stage_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "csrwin.cfd",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; next_stage_host"
    }
   ]
  }
