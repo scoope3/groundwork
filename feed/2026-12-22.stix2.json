@@ -46,6 +46,36 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e2c1a430-c9fa-5c1c-8280-acd4226d3609",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "domain devtool.ruball.cl",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'devtool.ruball.cl']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a1644473-85ba-5ffe-beb3-261b0ba93a3a",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "domain installs78.tools",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'installs78.tools']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
   }
  ]
 }

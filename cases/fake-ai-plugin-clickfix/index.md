@@ -108,10 +108,10 @@ Our sandbox loaded the landing pages and the loader hosts, ran the Windows loade
 
 ## Indicators
 
-9 indicators, listed in [indicators.csv](indicators.csv).
+11 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| loader script host | 5 |
+| loader script host | 7 |
 | fake plugin page host | 3 |
 | decoded server name | 1 |

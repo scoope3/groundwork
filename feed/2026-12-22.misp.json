@@ -30,6 +30,20 @@
     "value": "verify-node.cc",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "devtool.ruball.cl",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "installs78.tools",
+    "to_ids": true,
+    "comment": "case fake-ai-plugin-clickfix; loader_script_host"
    }
   ]
  }
