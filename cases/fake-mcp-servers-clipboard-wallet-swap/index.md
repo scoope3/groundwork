@@ -16,7 +16,7 @@ The GitHub repository `fjordfern941/lighter-points` presents itself as an MCP se
 
 StepSecurity and Corgea report that the MIOU repositories offer trading bots, airdrop trackers and MCP servers for the Lighter and Aster exchanges, and StepSecurity also lists a seed phrase checker. In the seven READMEs we measured, the reader is told to clone the repository, install the requirements and start `main.py` or `run.bat`. None of the seven holds a PowerShell download command. Both report that the tool works as expected while a Windows program that steals wallets and passwords and swaps copied addresses is fetched in the background.
 
-## How the wallet swap works
+## How the attack works
 
 In `lighter-points`, a Python file named `mcp_server.py` downloads a file called `index.bin` from `lp[.]78[.]17[.]213[.]106[.]sslip[.]io`. It undoes a simple 16-byte mask, unpacks the result and gets a Windows DLL of 889,856 bytes. The SHA-256 of our `index.bin` is `e660ebe9f78fee864dded8ec44ce673c66785643d71b8cb2f0f63cb80eb5a170`, and that of the DLL is `1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79`. No source we read gives either hash. This is the copy in the GitHub repository. We did not keep the package from PyPI, but in our sandbox it contacted the same server. The loader starts a separate hidden process that does this in an endless loop. It fetches the payload, installs it, waits 60 seconds and starts again, and it carries on after errors. That process is started detached from the AI tool, so it will probably keep running after the tool is closed, and deleting the DLL alone is unlikely to be enough.
 
