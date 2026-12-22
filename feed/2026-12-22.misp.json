@@ -11,6 +11,643 @@
   ],
   "Attribute": [
    {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "farh6222kawka@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "hazmsharaf9995@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "shahaama4812ibtisaama@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "anwarsaabiq2489@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "mahfoodhafaw4681@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "muha1112aaqil@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "sumaita824@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ilyaassaleet1784@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "i82906467@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "t32762756@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "toreevube2898@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ilektralevo1118@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "aleethanutu4365@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "adczxf1270@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ayusoceferino6823@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ruthgarciah078@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "beircheart9@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "yamin294341@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "laptopbrowserrunnerodryc3333@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "alkalilauya40@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "northcottwhiteobrien@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ragasapierri19@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "routercliffsideskateborhopx909@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "jose364mariu@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "kanennittes@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "tahleela972@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "meliketurkdogan23856@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "mannanuxi0435@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "curlscutrerjuroho27@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "sabira218habiba@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "f31398300@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "lyubomislkorsun30022@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "l23080954@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "haifaaa836@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "khaleelalubna3062@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "humaidaansha3057@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "hishma627@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "rasheeqa74@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "uwaismuhjar3840@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "t45644710@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "naseebaabb8209@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "hanoona4043zuhr@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "radwamiqdaam6268@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "taylordesorbobwdzh@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "callemlawe4144@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "kimberlygonzalezq175@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ymshadin715@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "dahnlaureen@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "kimberlycampbelli789@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "lindathomaso437@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "coryjanee9@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "sumon4923069@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "juankacic34@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "eunpitkin@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "afifrusdi938@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "lydianqk432552@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "capitalblanketsneakerbcoa52727@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "missyzanella@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "deborahgarciac474@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "maryyoungx459@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "abjsidjjshysjx@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "champouxkaroliina@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "m48785997@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "helengreenn837@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "mirrowcelo106@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ovidioaylln62369@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "patrickn92abj74varro6@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "badshakhan007hr0@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ralecheverra80465@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "foursixity001@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "joaopedropaivasantos5@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "jinu2k9@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "teacer0050@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ranggastandar6@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "gultekelioglu19613@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "sofiappblc316@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ulkuadal83578@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "oliversovgn336@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "elenanrwyec287@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "salisukabiru31945@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "samuh6629@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "emilymmglue531@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "latifeakyuz89985@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "tizalegnsimon@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ulkuozbey60099@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "mestancetiner88064@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "dhikz4441@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "denizuluhan13867@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "carolwilsonh884@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ambarishaviba4075@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ailibeyerlein@gmail.com",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
     "type": "domain",
     "category": "Network activity",
     "value": "verify-unlock.cc",
@@ -30,6 +667,167 @@
     "value": "verify-node.cc",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "vittocaseres2000@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "autoprojecthm@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ishaimaan72@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "belvaguppy@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "deborahhallg487@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "luciano.lima.scp@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "hp606710@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "jacopo.laptop@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "wildcatnews4@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "gkumar12345678901234567@gmail.com",
+    "to_ids": false,
+    "comment": "case github-lure-page-hops; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "sarahbakerf814@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "nathansm2186@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ni2096261@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "tdpmak87@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "saerstonsufieldise@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "courtemanchefalkenhagen@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "radcliffelangonivoxido90@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "sensorbeaverbirchne9y9707@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "cdangjl20372@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "islunielwlunlina@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "sirhanwupuzo25u11@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "shuchadekgvkvpm@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "bevelliinagelyetato27@gmail.com",
+    "to_ids": false,
+    "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
    },
    {
     "type": "domain",
@@ -142,6 +940,20 @@
     "value": "https://github.com/Geraldzengin30/Crypto-Seed-Recovery",
     "to_ids": true,
     "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "fanpwagr790@hotmail.com",
+    "to_ids": false,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+   },
+   {
+    "type": "email-src",
+    "category": "Network activity",
+    "value": "ifpimbu2212@hotmail.com",
+    "to_ids": false,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
    },
    {
     "type": "sha256",

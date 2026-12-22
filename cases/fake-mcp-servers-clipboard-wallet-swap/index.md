@@ -271,11 +271,12 @@ We read the DLL and the MIOU loaders without running them. We did not read the c
 
 ## Indicators
 
-14 indicators, listed in [indicators.csv](indicators.csv).
+16 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | lure repository | 13 |
+| lure repository owner address (may belong to a victim) | 2 |
 | next-stage host | 1 |
 
 ## Files

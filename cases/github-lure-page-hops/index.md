@@ -114,11 +114,12 @@ Nothing was installed or run for this case, and we did not unpack the ZIP file. 
 
 ## Indicators
 
-30 indicators, listed in [indicators.csv](indicators.csv).
+40 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
 | lure repository | 14 |
+| lure repository owner address (may belong to a victim) | 10 |
 | lure page download host | 8 |
 | host with the same page | 4 |
 | stealer command-and-control host | 4 |

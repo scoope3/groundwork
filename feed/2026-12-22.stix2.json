@@ -5,6 +5,1371 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--d94f459c-884f-5380-a88f-e694f6ccca08",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email farh6222kawka@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'farh6222kawka@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9a07e923-b97f-5735-ad90-7c5864313a98",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email hazmsharaf9995@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'hazmsharaf9995@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8d18ad68-bdab-547a-9e09-ef4fbf7be859",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email shahaama4812ibtisaama@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'shahaama4812ibtisaama@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--12110560-1f67-5a11-b2dd-6adbfb2c1839",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email anwarsaabiq2489@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'anwarsaabiq2489@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--02a93793-0c48-5577-a779-e5a9604cff56",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email mahfoodhafaw4681@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'mahfoodhafaw4681@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3b2cbb52-d658-51b0-bd41-eeb449cdc54f",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email muha1112aaqil@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'muha1112aaqil@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a78340f7-ab87-5e03-b804-90053226e4cc",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email sumaita824@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sumaita824@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7a61a88a-7364-53cc-817e-204fa0c49a66",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ilyaassaleet1784@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ilyaassaleet1784@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4039437c-62c7-5eb3-b8b3-4a34d2d1d523",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email i82906467@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'i82906467@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ec50b20f-44f3-5e48-bfbf-f5ca8d95549f",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email t32762756@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 't32762756@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a62b42c9-84ad-5b1d-b607-fb16771ece09",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email toreevube2898@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'toreevube2898@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c27a5363-75d9-5784-8325-ab10b0c41a78",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ilektralevo1118@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ilektralevo1118@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f1af2586-7102-56d7-9b9f-ae73a847d967",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email aleethanutu4365@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'aleethanutu4365@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--75b5e1a2-c842-5464-8315-0f75ecd2a564",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email adczxf1270@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'adczxf1270@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f9f4120e-55c2-50da-b84c-2e79fe11bacc",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ayusoceferino6823@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ayusoceferino6823@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f457bbda-1c54-5c85-a3bc-80f6c43feced",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ruthgarciah078@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ruthgarciah078@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1522f577-5a73-5f63-afd9-08c6c61d3856",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email beircheart9@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'beircheart9@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8fa318de-3d48-5c92-8a93-7f420a45eb6c",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email yamin294341@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'yamin294341@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ae169a01-3aaa-580f-89a5-7504e76f04b2",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email laptopbrowserrunnerodryc3333@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'laptopbrowserrunnerodryc3333@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8267dcc8-f69c-5b7e-92c8-82d66e879aa5",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email alkalilauya40@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'alkalilauya40@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7026cafe-44df-573d-81f5-b485c99bbc7f",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email northcottwhiteobrien@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'northcottwhiteobrien@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8c6b6f9f-35ae-5605-bdfa-7d3d9d762248",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ragasapierri19@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ragasapierri19@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1f1238b2-2226-5fd8-b1fd-ab4da57e67ce",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email routercliffsideskateborhopx909@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'routercliffsideskateborhopx909@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ae0b53a2-212e-5113-bc66-1efaad794a48",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email jose364mariu@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'jose364mariu@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2ad7136f-7ce3-5b71-80ef-e56a92239170",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email kanennittes@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'kanennittes@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7823ad75-4312-56d7-b24b-42476d523471",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email tahleela972@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'tahleela972@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--20dbc416-b92e-5c3b-9a96-90309dc3db5b",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email meliketurkdogan23856@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'meliketurkdogan23856@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cfbc3df8-4052-598d-ae92-acdeebf3db00",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email mannanuxi0435@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'mannanuxi0435@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--aacb4c06-1898-5037-b196-6f1f30ad196e",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email curlscutrerjuroho27@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'curlscutrerjuroho27@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d6a49768-0564-50c5-9eff-9ef096a041e0",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email sabira218habiba@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sabira218habiba@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4acb88d3-9ff0-521d-a4a8-c18f2e9844e5",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email f31398300@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'f31398300@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ed118178-bde8-5e52-880e-bf2547563a42",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email lyubomislkorsun30022@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'lyubomislkorsun30022@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--39baf2f5-690f-5050-a5f4-a9ecf6b354b1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email l23080954@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'l23080954@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d26d7242-9b62-5abf-83fb-fc024c2c927d",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email haifaaa836@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'haifaaa836@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c45306b6-c339-5440-8b90-26e25c4ca5bd",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email khaleelalubna3062@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'khaleelalubna3062@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--80e848be-0289-56cb-a809-cd44d732883c",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email humaidaansha3057@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'humaidaansha3057@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2262e78b-d3b4-5802-bec1-81c3dd45c66c",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email hishma627@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'hishma627@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--789b72e4-70e4-5364-b63b-aaca512732e1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email rasheeqa74@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'rasheeqa74@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--405c2e8b-0ce2-5a54-a20a-ecd06e284c72",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email uwaismuhjar3840@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'uwaismuhjar3840@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--748c6528-1e75-5f76-8944-d573b3de79e1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email t45644710@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 't45644710@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ba1336b1-b972-5041-ab4e-40211fd4e055",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email naseebaabb8209@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'naseebaabb8209@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a12494be-bd5f-5856-ba5b-9256f228dee7",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email hanoona4043zuhr@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'hanoona4043zuhr@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5b68fb11-8453-5006-953a-b9e831f282f9",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email radwamiqdaam6268@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'radwamiqdaam6268@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--03dc8387-2715-53ba-819d-cd1d52bf1190",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email taylordesorbobwdzh@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'taylordesorbobwdzh@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6345a4b9-6e13-54a8-9c5f-70847728cbe6",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email callemlawe4144@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'callemlawe4144@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e961e480-dbc6-51f1-a1a4-9327fa36d037",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email kimberlygonzalezq175@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'kimberlygonzalezq175@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2bdfc71a-4b52-572a-9847-5f51e9368aa9",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ymshadin715@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ymshadin715@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5ad44ec9-f063-5034-85f3-cada0d694e43",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email dahnlaureen@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'dahnlaureen@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0260cda0-54f6-5722-93cb-3cf8f92b2268",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email kimberlycampbelli789@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'kimberlycampbelli789@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--63c9259d-980d-51a4-8d68-eec635e768ce",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email lindathomaso437@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'lindathomaso437@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--46f221a9-3e78-595c-93e4-d36dbd72b0d9",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email coryjanee9@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'coryjanee9@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0f87ebc4-fe45-53e7-9097-e3cce8a25c66",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email sumon4923069@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sumon4923069@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c7a7f006-858d-57e0-8279-6436c8ea8b38",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email juankacic34@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'juankacic34@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d10b2880-3646-5dfa-9ecf-88414835fd0e",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email eunpitkin@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'eunpitkin@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cccf83b9-b5c0-5901-b3c1-2ddf74f5624b",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email afifrusdi938@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'afifrusdi938@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f4f4825d-598c-5d08-8abe-b63902ad4789",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email lydianqk432552@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'lydianqk432552@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b1368c0f-5c69-5217-9097-59db01f4c62e",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email capitalblanketsneakerbcoa52727@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'capitalblanketsneakerbcoa52727@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ed7bc1ca-59ee-5f84-8b77-27ea9e49c4e0",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email missyzanella@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'missyzanella@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ca1b1df7-0318-5696-a86a-fb75c5002638",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email deborahgarciac474@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'deborahgarciac474@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8771ee75-d756-54f7-aec6-ef4e9b09b0ec",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email maryyoungx459@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'maryyoungx459@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--154bb66f-d81c-5be2-8e6d-a3fd9f5d4b2b",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email abjsidjjshysjx@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'abjsidjjshysjx@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--eff67ca2-0ec7-51a9-8a0d-062f46582b11",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email champouxkaroliina@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'champouxkaroliina@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--51325680-6d6b-507d-9212-c2a88056acfd",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email m48785997@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'm48785997@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ad86df06-95ff-5e90-a02c-a9d5e1f7ed64",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email helengreenn837@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'helengreenn837@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--10cc5561-a57d-585a-9eee-bd633d583832",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email mirrowcelo106@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'mirrowcelo106@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fbfa3c18-bfe0-54ae-877a-29b9a0ab1a87",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ovidioaylln62369@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ovidioaylln62369@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bb6c6cb4-ce35-5a23-b898-a92d7e908463",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email patrickn92abj74varro6@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'patrickn92abj74varro6@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4da25af9-3608-5562-9b5d-65879f55fe7d",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email badshakhan007hr0@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'badshakhan007hr0@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--830702c4-f9bc-530f-aaf2-147713255667",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ralecheverra80465@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ralecheverra80465@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--77e005ac-f7b1-5e8b-ac14-5657b899c782",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email foursixity001@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'foursixity001@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--359ab6ef-c21e-5988-81f9-5cdaf94fdf4e",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email joaopedropaivasantos5@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'joaopedropaivasantos5@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--14f03c2f-c2d4-5acf-9e7c-511f93815e09",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email jinu2k9@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'jinu2k9@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--37617af0-3baf-5f9e-a9b4-73dce9aa9044",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email teacer0050@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'teacer0050@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bedd43e3-57d3-5b1f-91da-e388c4437c72",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ranggastandar6@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ranggastandar6@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--89a553a5-f270-5685-b753-0a763f231e6f",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email gultekelioglu19613@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'gultekelioglu19613@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--13517e50-5cc3-57bc-aa80-a4befd5d02b5",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email sofiappblc316@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sofiappblc316@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2e487a36-e7eb-5914-9491-94b75c437666",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ulkuadal83578@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ulkuadal83578@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6c372d30-8526-5833-a01c-7cd17bff38fb",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email oliversovgn336@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'oliversovgn336@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5dcad163-06ba-5692-9764-c4dcebbb649c",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email elenanrwyec287@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'elenanrwyec287@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--67201409-cff8-5d66-a0fd-57d2c6e51ebc",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email salisukabiru31945@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'salisukabiru31945@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8df0313a-462e-5b28-8a95-3d1341ea249f",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email samuh6629@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'samuh6629@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2260578a-69d6-504b-8008-36d76a75d31d",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email emilymmglue531@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'emilymmglue531@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d2761ed7-8cf4-5d9e-9aa4-1305850a6b8c",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email latifeakyuz89985@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'latifeakyuz89985@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9a9b5a1a-f23c-526a-8c09-4961b7fd5151",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email tizalegnsimon@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'tizalegnsimon@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a1cef2ed-110d-5053-b9c5-951c34a06551",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ulkuozbey60099@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ulkuozbey60099@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b1ac648e-84d4-548f-8822-e3d77290f11d",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email mestancetiner88064@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'mestancetiner88064@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cc9cc7e6-8a03-59ea-9741-8eaf9da997ae",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email dhikz4441@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'dhikz4441@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a62afea9-b8b1-524e-8a64-88163316cb5a",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email denizuluhan13867@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'denizuluhan13867@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f09cb5ff-c252-53b2-b1b2-84aa5f7886d2",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email carolwilsonh884@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'carolwilsonh884@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--31743d18-4280-5c26-88f2-9854e1e1f406",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ambarishaviba4075@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ambarishaviba4075@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8e92aae7-53f1-5295-802e-9edbc05e6cfd",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ailibeyerlein@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ailibeyerlein@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--61e6aea0-10e6-5c8b-84e8-6e523937d3a3",
    "created": "2026-12-22T00:00:00.000Z",
    "modified": "2026-12-22T00:00:00.000Z",
@@ -46,6 +1411,351 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a6a9cc6d-40e8-5446-94ea-3c071c62873a",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email vittocaseres2000@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'vittocaseres2000@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6bec4a16-6b68-59ed-84a7-65a4f4b05c16",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email autoprojecthm@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'autoprojecthm@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f1f2d68d-784d-59b8-a4ed-2487e1cff316",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ishaimaan72@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ishaimaan72@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a7fad20e-4b08-5a36-8d59-7ec66b5f8d78",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email belvaguppy@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'belvaguppy@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c919825f-f7e6-547b-9d28-15297f2b62e5",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email deborahhallg487@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'deborahhallg487@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8129b85c-369c-573c-99b8-085f6f366a96",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email luciano.lima.scp@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'luciano.lima.scp@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--90ed0534-cd6f-5bca-823f-024a3c1bc4a5",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email hp606710@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'hp606710@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4b78d97d-f0c7-5afd-a302-ae7d472a351c",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email jacopo.laptop@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'jacopo.laptop@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2dfff99d-2816-5dd5-aca0-c4a4c1aef49d",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email wildcatnews4@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'wildcatnews4@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0b52e22e-b970-52f2-a9e3-13dfb52548f4",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email gkumar12345678901234567@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'gkumar12345678901234567@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1402eae3-d40f-58c7-8614-c4b09624bfcd",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email sarahbakerf814@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sarahbakerf814@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--378a7608-e246-5f4e-917c-b267fc66575c",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email nathansm2186@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'nathansm2186@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5e72d823-6fd6-5aa0-9351-1feeb827a657",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ni2096261@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ni2096261@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--77619e6d-29ca-5a33-9ebe-280f2d4313ae",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email tdpmak87@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'tdpmak87@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--233b079d-9caa-5b5c-8ed5-1921a96879a8",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email saerstonsufieldise@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'saerstonsufieldise@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--25f7fe37-88b2-56a2-94d6-0c4a9e0a52b1",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email courtemanchefalkenhagen@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'courtemanchefalkenhagen@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0533ab28-4c19-5ede-83a4-3c0ce5d07e14",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email radcliffelangonivoxido90@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'radcliffelangonivoxido90@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0a9cb2b6-e6ce-548e-8bdf-1c42da39d75a",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email sensorbeaverbirchne9y9707@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sensorbeaverbirchne9y9707@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b6054f16-5bc2-5e9c-b3d5-60dc2d989c74",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email cdangjl20372@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'cdangjl20372@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--afb8b9d1-f7f1-5bed-b3d5-578d3d9b1310",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email islunielwlunlina@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'islunielwlunlina@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--407c4b5b-d5a7-5980-9357-be68b3fe6fdf",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email sirhanwupuzo25u11@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'sirhanwupuzo25u11@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--60614c37-386d-5778-93c5-dfc3c548d592",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email shuchadekgvkvpm@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'shuchadekgvkvpm@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5a087ca3-7757-5fd1-a90c-9a15853f1b6f",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email bevelliinagelyetato27@gmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'bevelliinagelyetato27@gmail.com']",
+   "labels": [
+    "infrastructure-setup-patterns"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
   },
   {
    "type": "indicator",
@@ -286,6 +1996,36 @@
     "malicious-activity",
     "ai-devtool-supply-chain"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2029e11a-3837-5b57-a281-617b763b035e",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email fanpwagr790@hotmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'fanpwagr790@hotmail.com']",
+   "labels": [
+    "ai-devtool-supply-chain"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0ecb852f-4558-5793-80e5-ebe64f2e9b50",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "email ifpimbu2212@hotmail.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[email-addr:value = 'ifpimbu2212@hotmail.com']",
+   "labels": [
+    "ai-devtool-supply-chain"
+   ],
+   "description": "Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
   },
   {
    "type": "indicator",
