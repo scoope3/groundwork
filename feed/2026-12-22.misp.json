@@ -44,6 +44,139 @@
     "value": "installs78.tools",
     "to_ids": true,
     "comment": "case fake-ai-plugin-clickfix; loader_script_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/fjordfern941/lighter-points",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "lp.78.17.213.106.sslip.io",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; next_stage_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/dugffoanh1992/Keylogger-Crypto-Clipper",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Gemma41/Onchain-Accounting",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ninamorozov1982/Aster-Dex-Airdrop-Tracker",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/noloyswy1993/Tonkeeper-Fake-Balance",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ftbmfqikfrost/Electrum-Fake-Balance",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wirwuahpafox99/TRX-Drainer-Tool",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/qduijvh04/MCP-Server-Lighter",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/joaovitorliguori1992/Crypto-Whale-Tracker",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gvszqcq1985/Polymarket-Prediction-Bot",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/pspomyl2020/Hyperliquid-Trade-Bot",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hillevijacobijackel77/Seed-Generator",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Geraldzengin30/Crypto-Seed-Recovery",
+    "to_ids": true,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; lure_repo"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "e660ebe9f78fee864dded8ec44ce673c66785643d71b8cb2f0f63cb80eb5a170",
+    "to_ids": false,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79",
+    "to_ids": false,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "91875439e73b6a8dd5cbfbbb8c1ffecdee9e99e89e8daa46ba5e32aa709197f7",
+    "to_ids": false,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "40e52f645b48a47011c00c3abef4bcf8c65fcd5345d2074709865bcbbc246315",
+    "to_ids": false,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "5c3e749b1bb46516c4e77586f099c653ac9877171661292a6e9a6f114295aa65",
+    "to_ids": false,
+    "comment": "case fake-mcp-servers-clipboard-wallet-swap; file_hash"
    }
   ]
  }

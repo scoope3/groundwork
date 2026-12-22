@@ -76,6 +76,291 @@
     "malicious-activity",
     "infrastructure-setup-patterns"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6512d116-80e8-52ab-9ea1-19eda2dc3262",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/fjordfern941/lighter-points",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/fjordfern941/lighter-points']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--94a0e75d-c08e-5a4d-b4ed-71a85af000bb",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "domain lp.78.17.213.106.sslip.io",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'lp.78.17.213.106.sslip.io']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--687d21ca-c12f-5bcf-bb9f-a1e51cdeac81",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/dugffoanh1992/Keylogger-Crypto-Clipper",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/dugffoanh1992/Keylogger-Crypto-Clipper']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5ce39de1-c57b-5b89-a364-504a233b8b76",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/Gemma41/Onchain-Accounting",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Gemma41/Onchain-Accounting']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--416f8710-4b6c-56ab-8920-ae24b315b3e5",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/ninamorozov1982/Aster-Dex-Airdrop-Tracker",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/ninamorozov1982/Aster-Dex-Airdrop-Tracker']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--21ce0284-46e9-5a77-881a-2a428399fceb",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/noloyswy1993/Tonkeeper-Fake-Balance",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/noloyswy1993/Tonkeeper-Fake-Balance']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--98be72bd-978d-5095-87f8-e71d468a5a14",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/ftbmfqikfrost/Electrum-Fake-Balance",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/ftbmfqikfrost/Electrum-Fake-Balance']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--28f64645-3061-5a72-855f-814e95307dcb",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/wirwuahpafox99/TRX-Drainer-Tool",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/wirwuahpafox99/TRX-Drainer-Tool']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2c012f29-26eb-5a7c-b405-db76b933daab",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/qduijvh04/MCP-Server-Lighter",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/qduijvh04/MCP-Server-Lighter']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--750fc0db-c813-5ddf-bd9f-afc08338b27e",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/joaovitorliguori1992/Crypto-Whale-Tracker",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/joaovitorliguori1992/Crypto-Whale-Tracker']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--616d3990-7964-5223-bec4-f42716cacef0",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/gvszqcq1985/Polymarket-Prediction-Bot",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gvszqcq1985/Polymarket-Prediction-Bot']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a23e3889-b334-555f-bbe1-1ed662ebeb1a",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/pspomyl2020/Hyperliquid-Trade-Bot",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/pspomyl2020/Hyperliquid-Trade-Bot']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d3fa2c20-d8ac-5a9c-aa0b-51db542c6a96",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/hillevijacobijackel77/Seed-Generator",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/hillevijacobijackel77/Seed-Generator']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5a68bc51-a04b-5aec-872b-e887677962a5",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "url https://github.com/Geraldzengin30/Crypto-Seed-Recovery",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Geraldzengin30/Crypto-Seed-Recovery']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--664a78da-c274-54c9-811d-842fb95e370d",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "sha256 e660ebe9f78fee864dded8ec44ce673c66785643d71b8cb2f0f63cb80eb5a170",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'e660ebe9f78fee864dded8ec44ce673c66785643d71b8cb2f0f63cb80eb5a170']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ea8c3664-ec31-52cd-be13-5ac3c2f2562a",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "sha256 1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1022a75d-2ff6-544c-a406-f60c8bd785ab",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "sha256 91875439e73b6a8dd5cbfbbb8c1ffecdee9e99e89e8daa46ba5e32aa709197f7",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '91875439e73b6a8dd5cbfbbb8c1ffecdee9e99e89e8daa46ba5e32aa709197f7']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--61fea473-bc8c-53ed-9b64-b303b6a7bc3a",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "sha256 40e52f645b48a47011c00c3abef4bcf8c65fcd5345d2074709865bcbbc246315",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '40e52f645b48a47011c00c3abef4bcf8c65fcd5345d2074709865bcbbc246315']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3ed818f0-0453-5f77-b729-51314826d181",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "sha256 5c3e749b1bb46516c4e77586f099c653ac9877171661292a6e9a6f114295aa65",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '5c3e749b1bb46516c4e77586f099c653ac9877171661292a6e9a6f114295aa65']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
   }
  ]
 }
