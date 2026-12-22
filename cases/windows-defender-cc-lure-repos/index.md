@@ -191,6 +191,8 @@ The host scheduler[.]echoform32[.]club is the server Ethan Kawley reported for t
 
 The domain appkit69[.]lol and the addresses 192.162.199[.]246 and 192.162.199[.]249 have the role "host with the same page". Public urlscan.io scans recorded the same main document on them, byte for byte, as on appget29[.]tools, fastpkg64[.]cc, pkgload2[.]tools and quickrun31[.]cc. That match alone does not show that they delivered anything.
 
+The domain trust-soft[.]cc has the same role. A public urlscan.io scan of 2026-09-21 recorded the same loader script on it, byte for byte, as on power-shell[.]cc and ps-ps[.]cc. The scripts it served are described in [encrypted-powershell-kit](../encrypted-powershell-kit/).
+
 ### The GitHub accounts
 
 Most lure repositories sit on GitHub accounts that were created in batches in June, August and September 2026. Each of those accounts got one placeholder repository and was then left alone. From 2026-10-01 at the latest those accounts began carrying the lure README, either in the placeholder itself or in a second repository beside it.

@@ -58,7 +58,7 @@ On the Windows side, `dev-gitools[.]pro` was registered through Eranet on 2026-1
 
 On the Mac side, `appload19[.]tools` was registered through Dynadot on 2026-11-30, and `getpkg0[.]tools` through Dynadot on 2026-11-08. The second one is on hold at the registry and has no name servers.
 
-The front page of `appload19[.]tools` is an empty HTML page, and public urlscan.io scans show the identical page on four hosts of [case 18](../windows-defender-cc-lure-repos/), namely `fastpkg64[.]cc`, `pkgload2[.]tools`, `quickrun31[.]cc` and `appget29[.]tools`. A byte match on an empty page is weak evidence. We infer, and have not shown, that the two campaigns use the same delivery back end, whether run by one group or offered as a service to several.
+The front page of `appload19[.]tools` is an empty HTML page, and public urlscan.io scans show the identical page on four hosts of [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), namely `fastpkg64[.]cc`, `pkgload2[.]tools`, `quickrun31[.]cc` and `appget29[.]tools`. A byte match on an empty page is weak evidence. We infer, and have not shown, that the two campaigns use the same delivery back end, whether run by one group or offered as a service to several.
 
 ### Reach
 

@@ -52,6 +52,10 @@ The macOS route runs through a `telegra.ph` page and a script on `toolset17[.]to
 
 On 2026-12-11 we repeated the lookups for the five download hosts named above and the four stealer servers. The hosts `activation-suite[.]xyz`, `unlock-tool[.]cc`, `activation-gateway[.]com` and `activation-gateway[.]cc` were all registered between 2026-10-30 and 2026-11-26, and by that day only `activation-gateway[.]com` among them still answered with an address.
 
+Three more download hosts appeared in December 2026. On 2026-12-22 we counted 604 live repositories whose GitHub Pages site opens a page on `verify-unlock[.]cc`, 305 that open one on `bot-protect[.]cc` and 89 that open one on `verify-node[.]cc`. All three names were registered through NameSilo, `verify-unlock[.]cc` on 2026-12-15 and the other two on 2026-12-09.
+
+The sites carry an encoded screen that asks the visitor to copy a PowerShell command. In our sandbox `verify-unlock[.]cc` and `verify-node[.]cc` answered from the same server address with the same human check. The page on `bot-protect[.]cc` was behind an anti-bot check, and its template and server differ from those of the other two.
+
 The four servers in the stealer's configuration are `lewokodwqko[.]icu`, `shopguoerve[.]pro`, `dfsjfisafosdikfos[.]info` and `isosissisisossfiof[.]com`.
 
 The indicator list also has three domains and one address with the role "host with the same page", namely `kweokdqlwpldpqldpqldq[.]com`, `owqkoqoqoqoqoqqoqoo[.]info`, `wdqoqwdkoqdw[.]info` and `196.251.107[.]171`. Public urlscan.io scans recorded the same main document on them, byte for byte, as on the four stealer servers. That match alone does not show that they delivered anything.
@@ -103,7 +107,7 @@ We looked at each repository in an isolated virtual machine. One installer from 
 
 ## Limits
 
-Nothing was installed or run for this case, and we did not unpack the ZIP file. We read the macOS program without running it, so none of its behaviour was seen happening, and we did not read the code that would copy Discord or wallet data. We contacted none of the four stealer servers, and the pictures do not show where each page led. This case does not claim that one operator runs both these repositories and the README-command lures, and nobody is attributed.
+Nothing was installed or run for this case, and we did not unpack the ZIP file. We read the macOS program without running it, so none of its behaviour was seen happening, and we did not read the code that would copy Discord or wallet data. For the three hosts found in December 2026 we never saw the command that follows the human check, or any malware file. We contacted none of the four stealer servers, and the pictures do not show where each page led. This case does not claim that one operator runs both these repositories and the README-command lures, and nobody is attributed.
 
 ## Reading the indicators
 

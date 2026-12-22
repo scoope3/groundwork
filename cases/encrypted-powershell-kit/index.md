@@ -12,7 +12,7 @@ The reader never sees this kit directly. They see the README of a cracked-progra
 
 ## How the attack works
 
-Public urlscan.io scans stored copies of the first script that case 18's hosts `power-shell[.]cc` and `true-soft[.]su` served at /powershell/Loader.ps1. They decode to a request for /encrypted/update.ps1 with a fixed User-Agent string. On 2026-12-21 our sandbox ran the first script of `free-software[.]cc`, which sends the same string, letter for letter, when it asks for its own /encrypted/update.ps1. That server refused our sandbox with an HTTP 403 answer, so we did not get its second script.
+Public urlscan.io scans stored copies of the first script that `power-shell[.]cc`, a host of [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), and `true-soft[.]su` served at /powershell/Loader.ps1. They decode to a request for /encrypted/update.ps1 with a fixed User-Agent string. On 2026-12-21 our sandbox ran the first script of `free-software[.]cc`, which sends the same string, letter for letter, when it asks for its own /encrypted/update.ps1. That server refused our sandbox with an HTTP 403 answer, so we did not get its second script.
 
 The same night our sandbox ran the first script of `shcmd[.]cfd`. It is 675 bytes long and decodes a short command that downloads `shcmd[.]cfd/apix.ps1` with a User-Agent of 112 letters that differs from free-software's. This time the second script arrived and ran in the sandbox until a call that works only on Windows stopped it. Program starts are blocked in the sandbox, so no downloaded program ran.
 

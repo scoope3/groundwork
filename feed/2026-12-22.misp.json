@@ -830,6 +830,13 @@
     "comment": "case fake-desktop-app-share-links; lure_repo_owner; Address on a commit that GitHub links to the account that owns the lure repository; it is not known whether this address added the lure, and the account may have been taken over, which was not checked, so it may belong to a victim"
    },
    {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/clawwhaleannihilate/kmslabs",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
     "type": "domain",
     "category": "Network activity",
     "value": "devtool.ruball.cl",
