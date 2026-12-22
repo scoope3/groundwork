@@ -1,0 +1,51 @@
+{
+ "type": "bundle",
+ "id": "bundle--7b00b9aa-9898-5b3d-b73c-e5a37a1df0c3",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--61e6aea0-10e6-5c8b-84e8-6e523937d3a3",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "domain verify-unlock.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'verify-unlock.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9f601227-9598-58c8-b50b-04f3c30cfefb",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "domain bot-protect.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'bot-protect.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e7818efd-85ac-5798-a599-a87ac5ea6a02",
+   "created": "2026-12-22T00:00:00.000Z",
+   "modified": "2026-12-22T00:00:00.000Z",
+   "name": "domain verify-node.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'verify-node.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}

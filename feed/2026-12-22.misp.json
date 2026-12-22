@@ -1,0 +1,36 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-22",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "verify-unlock.cc",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "bot-protect.cc",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "verify-node.cc",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   }
+  ]
+ }
+}
