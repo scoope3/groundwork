@@ -14,8 +14,8 @@
     "type": "domain",
     "category": "Network activity",
     "value": "trust-soft.cc",
-    "to_ids": false,
-    "comment": "case windows-defender-cc-lure-repos; same_page_host; Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything"
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; loader_script_host"
    },
    {
     "type": "domain",
