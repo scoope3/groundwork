@@ -1,11 +1,11 @@
 {
  "type": "bundle",
- "id": "bundle--000000000002994800847604976939",
+ "id": "bundle--c263d277-ba41-5696-933a-c4303a504795",
  "objects": [
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007109789818314014787",
+   "id": "indicator--65c1d3c3-b823-5ce7-bf25-addd1fcf65f1",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain windows-defender.cc",
@@ -20,7 +20,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001924553170984359192",
+   "id": "indicator--d05c33ba-917d-541c-836c-630aa3bb4af2",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain monolit.sbs",
@@ -35,7 +35,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004969300928768232397",
+   "id": "indicator--f01249d2-c428-57f5-81cc-c9e049dd2147",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain devtools8.lol",
@@ -50,7 +50,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007787371285963153488",
+   "id": "indicator--a15d1bfb-5daf-54a5-92b5-a6ad4903be45",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain toolget2.lol",
@@ -65,7 +65,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000914958996381340734",
+   "id": "indicator--764f9721-00a7-5f8d-96a1-50bd2b0533ff",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain power-shell.cc",
@@ -80,7 +80,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002118514007906701825",
+   "id": "indicator--580b417a-31cd-55dd-95cd-925a1777d04f",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain powershell.lat",
@@ -95,7 +95,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000256936893909561861",
+   "id": "indicator--fc81c3e7-2aee-5247-be49-1170fe741cec",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain meta3.grovestack.one",
@@ -110,7 +110,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000054515942023101702",
+   "id": "indicator--4613a707-53d5-5c2a-847c-c3ca1d80cc83",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://telegra.ph/Clear-ridge-11-10",
@@ -125,7 +125,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005761715790444256158",
+   "id": "indicator--f38f217b-ba2c-5105-921b-cb66a692b121",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "contract_address 0x1ee6A331881102B84d2DebdD5eefd2E591a65f14",
@@ -140,7 +140,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007430030998840415593",
+   "id": "indicator--80919340-81ac-5edc-b465-66dc371a3a77",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "crypto_address 0x8bAddf058D11005360900a0542484eE446F2d494",
@@ -155,7 +155,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005911910738036426863",
+   "id": "indicator--d00b03b1-3380-5636-8869-be6ef986faeb",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "domain scheduler.echoform32.club",
@@ -170,7 +170,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005876187004350218102",
+   "id": "indicator--2920ece9-c244-51ea-ba40-503e66e1a002",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/dreamtherapistcrypt/Chaos-Enscape-Collection-Free-Professional-3D-Rendering",
@@ -185,7 +185,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004876219707432528422",
+   "id": "indicator--33340342-c204-5cca-a936-ebe98815c771",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/petacockatooblock/Chaos-Corona-Collection-Free-Professional-Architectural-Rendering",
@@ -200,7 +200,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004346450444661540542",
+   "id": "indicator--6db1d4de-4a46-5d20-b929-623cf406a3c8",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Blizzardteawning/IK-Multimedia-AmpliTube-5-MAX-v2-Free-Guitar-Bass-Modeling",
@@ -215,7 +215,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000768794357148895744",
+   "id": "indicator--b039e1bb-c59a-5cd6-86b9-83effe3f3351",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Pondshoreproduce/Celemony-Melodyne-5-Studio-Free-Professional-Vocal-Tuning",
@@ -230,7 +230,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004012208535710648380",
+   "id": "indicator--c3cd4217-7a11-5f01-8c6f-feabb3d53e4f",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Scalarbatturn/Serato-DJ-Suite-Free-Professional-DJ-Software",
@@ -245,7 +245,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002185692093319456165",
+   "id": "indicator--0d2fbc69-4017-512d-a328-e3b7d1bb0802",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/ChromePheasant/Neural-DSP-Plugins-Free-Professional-Guitar-Bass-Production",
@@ -260,7 +260,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000009132968717179058520",
+   "id": "indicator--a4ab9c8c-d865-5b5e-92e9-b7e0adaa4f72",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Wayvontitle2/Autodesk-Revit-2027-Free-Professional-BIM-Software",
@@ -275,7 +275,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000182388452166259140",
+   "id": "indicator--b07fe6a7-edd4-5dd1-867f-b7f50c4efda9",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/magentacrabsoul/Native-Instruments-Traktor-Pro-4-Free-Professional-DJ-Software",
@@ -290,7 +290,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007619170145518469832",
+   "id": "indicator--af2e6406-6d52-5f91-a313-88c0eb0a84b1",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/RestrictionCarpenter/iZotope-RX-12-Advanced-Free-Professional-Audio-Restoration",
@@ -305,7 +305,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003251019933953410756",
+   "id": "indicator--17f94012-b780-5ce8-9e36-c306405364c4",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/ratequeenask/Native-Instruments-Guitar-Rig-7-Pro-Free-Guitar-Amp-Effects",
@@ -320,7 +320,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004499535353354359739",
+   "id": "indicator--39214202-c5ce-5819-a990-0ee0edefd1e2",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Gloryfromcall/Steinberg-SpectraLayers-Pro-13-Free-AI-Audio-Editing",
@@ -335,7 +335,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004655969999168917935",
+   "id": "indicator--55b22001-819b-571f-8ebf-3a1d3231aa02",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/gpujouninravine/rekordbox-Professional-7-Free-Professional-DJ-Software",
@@ -350,7 +350,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003824375217458229566",
+   "id": "indicator--371a58e2-1b4b-58e0-b358-5346abc34b29",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/MinotaurByteBond10/Twinmotion-2026-Free-Professional-Architectural-Visualization",
@@ -365,7 +365,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006693885746613588173",
+   "id": "indicator--478dc6b0-31f2-5090-aa8b-ce0f79b3fb67",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SkyGeomancer/Chaos-V-Ray-Collection-Free-Professional-3D-Rendering",
@@ -380,7 +380,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004396722236667341254",
+   "id": "indicator--9f8e89b5-c311-55ef-a541-702505652803",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Galaxyeitriumph/Graphisoft-Archicad-29-Collaborate-Free-Professional-BIM-Design",
@@ -395,7 +395,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005365862852153427237",
+   "id": "indicator--93519f97-af90-54b9-9a57-33612ccf7a24",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/spirebossrescue/D5-Render-Teams-3.1.1-Free-Professional-3D-Rendering",
@@ -410,7 +410,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008111004230890747936",
+   "id": "indicator--9b0fbd4a-3c33-51ad-a6ac-f4226bfcdee4",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SheetMythStretch/Vectorworks-Architect-2027-Free-Professional-BIM-Design",
@@ -425,7 +425,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006129157527638463232",
+   "id": "indicator--08097b39-2c24-5c24-96a6-825e084cf890",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/existenceblazecanyon/SOLIDWORKS-Design-Ultimate-2026-Free-Professional-3D-CAD",
@@ -440,7 +440,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001977075704997392253",
+   "id": "indicator--6ca06582-d0cb-5764-bd2a-8d6588c1a144",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/LavaDeerHook/Autodesk-Inventor-Professional-2027-Free-3D-CAD-Design",
@@ -455,7 +455,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004480372753843509449",
+   "id": "indicator--4b3bf236-5589-5599-b361-f907fdcad279",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/AnalystSucceed/HWID-Testing-Utility-Free-Hardware-ID-Management",
@@ -470,7 +470,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004562432306889708344",
+   "id": "indicator--7bb671d2-368e-56bb-9da7-e415519630d6",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/CoalSmokeMake/voicemod",
@@ -485,7 +485,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007603981170004751456",
+   "id": "indicator--b49dcaa2-6076-5a72-83ca-9fc10449a02e",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/PulverizeFrogFigure/voicemod",
@@ -500,7 +500,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006151116786073506370",
+   "id": "indicator--8784dc45-471d-5061-ae8c-21fcbbddef3f",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/FloodChemistQuilt/voicemod",
@@ -515,7 +515,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004536254943968946717",
+   "id": "indicator--be03c0a7-9c12-5d7a-9f4d-9f79626af43b",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/cliffmotormanvolt38/winutilits",
@@ -530,7 +530,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007292696796895693879",
+   "id": "indicator--661aea65-b3c5-5c8b-9eb2-00ecabf9d349",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
@@ -545,7 +545,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004102578547948661389",
+   "id": "indicator--bf68744f-33af-5db6-a5bd-1258e76b15b3",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/limetempodemodulator/Microsoft-Power-BI-Pro",
@@ -560,7 +560,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006639118422704667917",
+   "id": "indicator--a7d9686c-eda4-55a3-871e-4f4ca6ec66c2",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/ColorsSwanFlare/After-Effects",
@@ -575,7 +575,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004913550893701300067",
+   "id": "indicator--65eeb012-15e5-56d8-9eb1-3edb101d5ae9",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/AreaCounselorFurnace/EaseUS-Todo-Backup",
@@ -590,7 +590,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006950215650172106125",
+   "id": "indicator--de62e7f6-fea2-58ee-a959-8530ce7d40e7",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/ForestBladesmith/Adobe-Audition-PC",
@@ -605,7 +605,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003756212448784886395",
+   "id": "indicator--f37ebe9f-f6eb-53ef-8141-43e30ac43570",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Modernlavilla/GTA6-PC",
@@ -620,7 +620,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001360370991144880074",
+   "id": "indicator--c5f7f90b-8a77-5732-a66b-8070c8488116",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SolarMistSay/REAPER-7.84-Free-Professional-Audio-Production",
@@ -635,7 +635,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006159656828111410883",
+   "id": "indicator--00fb34e6-4c54-5525-b2dc-87dc5ef2d730",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/beatlarkknow/Foundry-Nuke-Studio-Free-Download-VFX-Software",
@@ -650,7 +650,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007384447364072221793",
+   "id": "indicator--333c745b-9b60-52dc-a6e2-cac105f9789f",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Entityoverregister/FL-Studio-Free-Download-Modified-Edition",
@@ -665,7 +665,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007606705505388438378",
+   "id": "indicator--27a37ac0-6f4d-53e4-9587-25ef10957d98",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/creekspiderwrench/Neat-Video-Professional-Video-Noise-Reduction",
@@ -680,7 +680,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008430657891338199209",
+   "id": "indicator--a6cd1172-8eab-596b-9af5-4aa4af956988",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/marblecashierdeflate/Adobe-After-Effects-Modified-Edition",
@@ -695,7 +695,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003399749239241318434",
+   "id": "indicator--d3d378a6-616c-55b3-b039-b7aa2d5ed955",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SoundCourier/Steinberg-Cubase-Music-Production-Software",
@@ -710,7 +710,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006047322034588263736",
+   "id": "indicator--548d70ec-e1fe-55a3-82c3-c3f28fb4257e",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Sandglodepot35/Boris-FX-Suite-VFX-Motion-Graphics",
@@ -725,7 +725,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002357643928896623300",
+   "id": "indicator--f3859a46-fc76-5fc8-93c0-20afa8562117",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/RetroDukeGrasp/CapCut-Pro-Advanced-Video-Editing-Software",
@@ -740,7 +740,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002382423481975859230",
+   "id": "indicator--33c197d7-f592-5475-93ad-c4fcedbda4f5",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Goliathvubarrier/VEGAS-Pro-Professional-Video-Editing-Software",
@@ -755,7 +755,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002453361919567641314",
+   "id": "indicator--0823969e-7717-599f-bd89-05b26090cca8",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/AttorneyPrime/DVDFab-Enlarger-AI-Free-AI-Video-Upscaling",
@@ -770,7 +770,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005195905376483226180",
+   "id": "indicator--cdfa71b5-763c-54f8-88a4-8d2217e7c4f3",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Celestialdenlure/DaVinci-Resolve-Studio-Video-Editing-Color-Grading",
@@ -785,7 +785,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001649150908820817483",
+   "id": "indicator--36640977-c0d7-53d9-aee5-ebfc1b0edb81",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/beingtyrantdescribe/Wondershare-Filmora-Premium-Video-Editing-Software",
@@ -800,7 +800,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001018942032229639651",
+   "id": "indicator--3ac433fc-195b-5320-a681-f59749662707",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/LovebirdQuest/Mocha-Pro-Free-Download-Motion-Tracking-VFX",
@@ -815,7 +815,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000677797071050809559",
+   "id": "indicator--f413d5e4-68f3-51bf-99c2-85064c326762",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SpikeEmissary/Avid-Pro-Tools-Ultimate-Free-Professional-Audio-Production",
@@ -830,7 +830,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004992760988041863628",
+   "id": "indicator--b319a937-2bd6-5d6a-a552-fafd7da591e0",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/HighwayPixel/Avid-Media-Composer-Professional-Video-Editing",
@@ -845,7 +845,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002481202399001613798",
+   "id": "indicator--74f1548a-a30a-5f08-ac79-e7886de67944",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SageSpanner84/Cavalry-Free-2D-Animation-Motion-Graphics-Software",
@@ -860,7 +860,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002480928972710916215",
+   "id": "indicator--7bcc9099-0360-5f05-b912-8d8b83d3adb8",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/GlazeFighter9/Maschine-3-Bundle-Free-Beat-Making-Music-Production",
@@ -875,7 +875,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006459524513570043589",
+   "id": "indicator--d5e74e90-4d61-54d7-823c-a8d1bce33479",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/opencolonelswell/Bitwig-Studio-6-Free-Professional-Music-Production",
@@ -890,7 +890,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006027514582995582741",
+   "id": "indicator--62c0b266-2753-57aa-9fff-064bee77f0eb",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Capturebrifence/Adobe-Audition-26.5-Professional-Audio-Editing",
@@ -905,7 +905,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008302307404145105371",
+   "id": "indicator--fb8a9aa3-4a2f-5b84-bcbe-ca94f0084634",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/ChauffeurMoon91/FilmLight-Baselight-v7-Free-Professional-Color-Grading",
@@ -920,7 +920,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006839390608593705313",
+   "id": "indicator--a19a992e-d4a2-5b00-aad3-84b335aa6fe5",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/PanelLocksmithSquare/Blackmagic-Fusion-Studio-21-Free-Professional-VFX",
@@ -935,7 +935,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005536693238971319349",
+   "id": "indicator--993cd9b7-3201-5d9d-b443-3d7b3e7c1535",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/handcuffrajarepair/Adobe-Premiere-Pro-Free-Professional-Video-Editing",
@@ -950,7 +950,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008037693137922845025",
+   "id": "indicator--459c6204-b77a-5df7-839b-2fca269b9afd",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/macrosergeantsquare/Native-Instruments-Massive-X-1.7-Free-Professional-Synthesizer",
@@ -965,7 +965,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003292061073610391167",
+   "id": "indicator--4b8f543f-5366-5a8f-be55-e194b37b67cf",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/RealRegionKind/iZotope-Ozone-12-Advanced-Free-Professional-Audio-Mastering",
@@ -980,7 +980,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000937599306696257512",
+   "id": "indicator--664f5e28-1157-5f56-bbaa-4824013c1cc4",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Psycheoftrim36/Spitfire-Audio-BBC-Symphony-Orchestra-Professional-Free",
@@ -995,7 +995,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001060043565083992793",
+   "id": "indicator--fbba8f5e-2f23-5dca-a0a5-e1456523283d",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Torrentdreinferno/EastWest-ComposerCloud-Free-Premium-Virtual-Instruments",
@@ -1010,7 +1010,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005342760849689801061",
+   "id": "indicator--a50f2e16-cc05-564f-99ba-79e44436de12",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Slowgrerhythm/Xfer-Serum-2-Free-Professional-Wavetable-Synthesizer",
@@ -1025,7 +1025,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008231726692155254986",
+   "id": "indicator--efa0cdca-062f-555c-bb11-516dcea677fa",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/LusterJouninAtone25/Spectrasonics-Omnisphere-3-Free-Professional-Synthesizer",
@@ -1040,7 +1040,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008727972708581759619",
+   "id": "indicator--c1fc2c7c-2155-5d20-8e25-4f941f98f239",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/BreezeFlamingoGorge/Sound-Forge-Plus-2026-Free-Professional-Audio-Editing",
@@ -1055,7 +1055,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000849197200141720154",
+   "id": "indicator--4c441f73-4829-5bfe-b223-89386c136e18",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/ComponentSupplier/Waves-Ultimate-V17-Free-Professional-Audio-Plugins",
@@ -1070,7 +1070,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000028472594217799074",
+   "id": "indicator--4e87b4a9-5abc-5d1e-9570-68deb18b287a",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/dreamcyclevoyage/Plugin-Alliance-PRO-Free-Professional-Audio-Plugins",
@@ -1085,7 +1085,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008674342387270182530",
+   "id": "indicator--1e8df542-6a84-5110-810e-1e010729d848",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/RouteShelter/Arturia-Pigments-7-Free-Professional-Synthesizer",
@@ -1100,7 +1100,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000009204881342653898283",
+   "id": "indicator--d43a1bab-9eda-571c-87f7-889ac0f0746f",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Shellfespiral/Native-Instruments-Kontakt-8-Full-Free-Professional-Sampler",
@@ -1115,7 +1115,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000009187897278523673863",
+   "id": "indicator--e81a6293-5204-5776-9cb1-6bf3803c0a1f",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/PointAirRecover56/Wise-Care",
@@ -1130,7 +1130,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007198301763778233422",
+   "id": "indicator--5212d002-3754-533d-a7f7-4a67a6bbdd58",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Rhythmtrualter/Wise-Registrity",
@@ -1145,7 +1145,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004194743607930710268",
+   "id": "indicator--14d894c3-83f7-54f2-b8bd-6d7fbb7a7415",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/silverindustrialgap/Auslogics",
@@ -1160,7 +1160,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002131800740638067828",
+   "id": "indicator--bf8b8c8a-441b-517f-8b0c-4f4ec611bf5a",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/RopemakerCoil/Burning-Studio",
@@ -1175,7 +1175,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008023203795458809854",
+   "id": "indicator--5373209f-3986-5531-be27-a68bbbeae718",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/sandsheriffbeat/Cinebench",
@@ -1190,7 +1190,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007960703909342260665",
+   "id": "indicator--7ddfc7b3-a362-5aa5-8622-d0dec4936130",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SegmentWarden/Data-Grip",
@@ -1205,7 +1205,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007522888479325413051",
+   "id": "indicator--8cf24781-f693-5681-b0a8-06cfb8eb8b09",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/squareswimmeryell/Easy-Worship",
@@ -1220,7 +1220,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007342374178633085766",
+   "id": "indicator--17f28b31-4516-5b6c-8570-1df24fefe282",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SplendorCooper/ExitLag",
@@ -1235,7 +1235,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005939218320414916954",
+   "id": "indicator--fd97cd0c-a762-54df-9901-9631a8e89bed",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/StylistMultiplexer/HitFilm",
@@ -1250,7 +1250,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002727880947032059382",
+   "id": "indicator--08f58675-b2bc-5481-b082-1b62c91f1765",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/symboladvocateshaft/KeyShot-Pro",
@@ -1265,7 +1265,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008639510604904533527",
+   "id": "indicator--f1723398-e44e-5980-8b49-97e3b997ba0e",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/VaultAssurance/PHP-Storm",
@@ -1280,7 +1280,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002550186445567192898",
+   "id": "indicator--9b69c70d-d1ff-5cfd-bc07-19d63aa07b64",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/wellflashalter/RX-11-Audio-Editor",
@@ -1295,7 +1295,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006104585146630984065",
+   "id": "indicator--98565e70-81e4-5869-948f-76b15bfcf6f5",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/vortexlakecanal/Rufus",
@@ -1310,7 +1310,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001962945904714444634",
+   "id": "indicator--58ac7666-da0c-5de1-a80b-b9e4e1322a30",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Wyrmfosafeguard/Sylenth-1",
@@ -1325,7 +1325,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002050972606861734837",
+   "id": "indicator--d13ddf4e-64fa-5159-ac5f-16adb4258a93",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/yarnvoicedesignate/ultra-Iso",
@@ -1340,7 +1340,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005720863168610902027",
+   "id": "indicator--44b7dc29-59d5-52fc-910a-eb65cb45a008",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/MediatorRevive/CCleaner-Pro",
@@ -1355,7 +1355,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003223153154572339530",
+   "id": "indicator--29dab22a-bf74-574e-902b-2431899f8f2a",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Attodreslicer/drphone-data-recovery",
@@ -1370,7 +1370,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005292142699158725061",
+   "id": "indicator--ae9c3b43-7026-5e94-b3cb-414430a9b2ad",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/56411952/aion-2-enhancement-suite",
@@ -1385,7 +1385,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004400003479941798914",
+   "id": "indicator--3ecd6dbe-65bc-5e60-92f8-d67b967aeef0",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/foursixity001-hub/aion-2-enhancement-suite",
@@ -1400,7 +1400,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001749502460435627396",
+   "id": "indicator--09b6b809-a1a9-58db-b518-8c81161937ec",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/joaopedro903/delta-executor-desktop-toolkit",
@@ -1415,7 +1415,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004910442083361996075",
+   "id": "indicator--398bc49d-97d7-5a5c-af4d-c6b7614d68c4",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/GpiceQ/inventor-desktop-installer",
@@ -1430,7 +1430,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005857027462028317506",
+   "id": "indicator--e6a694e1-1ee8-5e3f-906d-dc15bb9b15a2",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Hubkrereanimate/Secure-PDF-Workstation",
@@ -1445,7 +1445,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006978205630218111841",
+   "id": "indicator--e54b8e88-b5c5-53b8-9c26-672f32f2b450",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Omegaofidolize/ableton-live-12",
@@ -1460,7 +1460,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000138624778300976142",
+   "id": "indicator--42df58cd-5969-5a9d-a541-2989b0f1ffa0",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/phantomsociallook/auslogics",
@@ -1475,7 +1475,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005260912422333688550",
+   "id": "indicator--a2361e84-a3d0-5052-8224-63f3ba491420",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Pointyodemolish/bloxshade-for-roblox",
@@ -1490,7 +1490,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000372557282006782375",
+   "id": "indicator--d6beba82-0425-5508-ab06-5b5437f2f69a",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/PlanetCraneInterface/autodesk-revit",
@@ -1505,7 +1505,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006375303153004897358",
+   "id": "indicator--baaa5a79-567f-59ad-b739-0b9ce0efd0ce",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/platooncaptainmarket/better-discord",
@@ -1520,7 +1520,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000007292560878125632860",
+   "id": "indicator--1b24ea5f-f36c-52f8-aafb-099f9c901892",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/QuakeAdmiral/crash-plan",
@@ -1535,7 +1535,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001661881391621952768",
+   "id": "indicator--dae82fbe-92f3-5dda-8d6d-668d58c1f67e",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/ShackleCosmetologist/genesis-scanner",
@@ -1550,7 +1550,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000258853470127978885",
+   "id": "indicator--a6b24e0d-d7ec-562b-80c1-c74fdf507682",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/shalecorporatelabel/grayket",
@@ -1565,7 +1565,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002220725950666460641",
+   "id": "indicator--acb72e3f-f5a3-5270-90e0-08636d141751",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SmokeObliterate/imyfone",
@@ -1580,7 +1580,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008088732800924006627",
+   "id": "indicator--75edbe33-decd-55ec-918e-2c79509329cd",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/SphereMagistrate39/metatrader",
@@ -1595,7 +1595,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008273164050085423342",
+   "id": "indicator--f0ec262d-2aa7-5c1e-995a-f1065362d0ff",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/TerminusPotter/quant-trading-bot",
@@ -1610,7 +1610,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000005446366238190338017",
+   "id": "indicator--f0f45f3b-af58-5f15-a093-ac90f6cb3336",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/VillageExecutive/ultra-edit",
@@ -1625,7 +1625,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002543502843590935821",
+   "id": "indicator--0d4b38c7-acd3-5762-a676-672f876d8b38",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/VolcanoBaseCock/voicechanger",
@@ -1640,7 +1640,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006132235235387787730",
+   "id": "indicator--c8da4231-0602-5ebd-ac5d-69370f9caa5d",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/WeaponsmithPray/winutilits",
@@ -1655,7 +1655,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000008684489546244141806",
+   "id": "indicator--15681ae7-d558-5507-9f57-cf1231860732",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/WeaveSeekerJinx/wise-care",
@@ -1670,7 +1670,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004544374878204245056",
+   "id": "indicator--a996bc3f-1974-5e92-a503-ae31ac7103e7",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Falsetervitalize/discord-server-raider",
@@ -1685,7 +1685,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003601746860119352455",
+   "id": "indicator--ded885d0-402a-51b9-b82c-f5a7379309b6",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/gripdiplomatendure1/melodyne-5",
@@ -1700,7 +1700,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006810980306110617527",
+   "id": "indicator--950f2047-61c9-52e5-ab1d-8c747109650a",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/gryphonduckdefend/microsoft-office",
@@ -1715,7 +1715,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001223669296149437803",
+   "id": "indicator--a7bf459d-1f02-54e7-9f81-c120daab4689",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/Grottoflachain/microsoft-365",
@@ -1730,7 +1730,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000003249674137987693710",
+   "id": "indicator--e56dfefe-2e79-5db9-a52f-6591601a1afc",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/hopegiraffestride/movavi-video-editor-plus",
@@ -1745,7 +1745,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002358303233540938506",
+   "id": "indicator--031f2d05-70d5-52a4-bc88-42cd99173a81",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/JumperCrater/pump-fun",
@@ -1760,7 +1760,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000006471007661630948933",
+   "id": "indicator--05a006f9-a1d2-5890-a4a8-56bb9546ce73",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/MechanicClaim/total-commander",
@@ -1775,7 +1775,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002117939006237548656",
+   "id": "indicator--1074b886-01de-5653-b854-20e6fcf5cc11",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/mortalswanstrait/wise-care",
@@ -1790,7 +1790,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000000530544373009262999",
+   "id": "indicator--e3d723d0-23c7-5716-8b32-3e3e34cccf09",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/DeimosPhobos666/office-suite-validator",
@@ -1805,7 +1805,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000009131019555655193915",
+   "id": "indicator--b19b04af-4042-573e-b467-15afba36f13a",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "url https://github.com/rimoharp/melodyne-5",
@@ -1820,7 +1820,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002875140700398644493",
+   "id": "indicator--8f154e46-1dcc-5789-a680-aaa6edc603de",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "sha256 fbaeb724f58c6c90c38e1af9333b265dabe6e6f78509b47a21da9f9db0db23ec",
@@ -1835,7 +1835,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000001286315890147272138",
+   "id": "indicator--4758cbbb-f16f-5a7d-b20f-42ebdb51efe1",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "sha256 75cae8dc8680c83a30588f24bfb2902071396117b8fd48a982f8ab8d031ecc9d",
@@ -1850,7 +1850,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000002526841464970981278",
+   "id": "indicator--6fbd7502-b7e2-5aa4-bca3-d1adb4d588c4",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "sha256 df3a3973900153a363e21385ca3394addac8d52c7547827dc334ebff75ee451b",
@@ -1865,7 +1865,7 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--000000000004624462684364891800",
+   "id": "indicator--5179c782-a63c-56f6-94c0-46b17bdbe9ae",
    "created": "2026-11-20T12:49:04.000Z",
    "modified": "2026-11-20T12:49:04.000Z",
    "name": "sha256 9f293cda819b74342bb598291010ee02a96af71eb2dabc7ab4c94edea21afa9c",
