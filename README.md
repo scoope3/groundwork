@@ -4,7 +4,7 @@ Before anyone gets robbed, there is groundwork.
 
 In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later.
 
-Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In five of the eight cases, the reader starts at a bait repository on GitHub. In two others, the reader follows public setup instructions for an AI tool, and in one a video promising a free AI subscription leads to the trap.
+Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In six of the nine cases, the reader starts at a bait repository on GitHub. In two others, the reader follows public setup instructions for an AI tool, and in one a video promising a free AI subscription leads to the trap.
 
 ## The layers of groundwork
 
@@ -66,6 +66,12 @@ A video promises free ChatGPT Plus, and the setup page it leads to shows you one
 You paste a line from a cracked-program page on GitHub into PowerShell. Behind it sits the same small kit that serves another lure campaign: it checks which country your computer is in, sends a description of it and two screenshots to its server, and starts a program that waits for orders.
 
 **Inside:** the kit's fixed paths and servers, what its scripts do step by step, and the signs to look for in logs.
+
+### 9. [Fake MCP Servers on GitHub and PyPI Swap Copied Crypto Wallet Addresses on Windows](cases/fake-mcp-servers-clipboard-wallet-swap/index.md)
+
+You install a small helper so that your AI tool can look up points on a crypto exchange. The lookups work. On Windows it also installs a program that watches your clipboard, and the wallet address you paste can be a thief's.
+
+**Inside:** how the swap picks its address, how the larger MIOU campaign compares, and what to do if you installed one of these tools.
 
 ## What is here
 
