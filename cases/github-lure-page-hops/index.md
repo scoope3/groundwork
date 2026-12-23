@@ -28,7 +28,7 @@ The third is the GitHub Pages site of a lure repository that offers a gameplay e
 
 We have seen two routes from the repository to the download so far.
 
-In the first route, twelve of the repositories link to a `github.io` page on the same account. That page sets one of the hosts in this case as its download address, either `activation-gateway[.]com` or `activation-gateway[.]cc`.
+In the first route, the repository links to a `github.io` page on the same account. On the first twelve repositories we recorded, that page sets either `activation-gateway[.]com` or `activation-gateway[.]cc` as its download address. The larger group found in December, described under Infrastructure, uses three newer hosts.
 
 In the second route, two of the repositories link to a `share.google` short link. It leads to a `telegra.ph` page, and that page links to a ZIP file of about 100 MB hosted on GitLab. We downloaded the file in an isolated virtual machine and read its file list without unpacking anything for this case. The list shows one Windows program, two text files and one other large file. A Windows installer from the same route was read later and is described in [fake-desktop-app-share-links](../fake-desktop-app-share-links/).
 
@@ -52,7 +52,7 @@ The macOS route runs through a `telegra.ph` page and a script on `toolset17[.]to
 
 On 2026-12-11 we repeated the lookups for the five download hosts named above and the four stealer servers. The hosts `activation-suite[.]xyz`, `unlock-tool[.]cc`, `activation-gateway[.]com` and `activation-gateway[.]cc` were all registered between 2026-10-30 and 2026-11-26, and by that day only `activation-gateway[.]com` among them still answered with an address.
 
-Three more download hosts appeared in December 2026. On 2026-12-22 we counted 604 live repositories whose GitHub Pages site opens a page on `verify-unlock[.]cc`, 305 that open one on `bot-protect[.]cc` and 89 that open one on `verify-node[.]cc`. All three names were registered through NameSilo, `verify-unlock[.]cc` on 2026-12-15 and the other two on 2026-12-09.
+Three more download hosts appeared in December 2026. By 2026-12-23 we had read the page files of 3,101 repositories that open a page on one of them. There are 1,469 for `verify-node[.]cc`, 1,090 for `verify-unlock[.]cc` and 542 for `bot-protect[.]cc`. The repositories belong to 3,100 accounts and were created between 2026-05-25 and 2026-12-23. We do not know whether those accounts were made for this or taken from other people. We did not check that every site was online. All three names were registered through NameSilo, `verify-unlock[.]cc` on 2026-12-15 and the other two on 2026-12-09.
 
 The sites carry an encoded screen that asks the visitor to copy a PowerShell command. In our sandbox `verify-unlock[.]cc` and `verify-node[.]cc` answered from the same server address with the same human check. The page on `bot-protect[.]cc` was behind an anti-bot check, and its template and server differ from those of the other two.
 
@@ -118,11 +118,11 @@ Nothing was installed or run for this case, and we did not unpack the ZIP file. 
 
 ## Indicators
 
-40 indicators, listed in [indicators.csv](indicators.csv).
+3141 indicators, listed in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 14 |
+| lure repository | 3115 |
 | lure repository owner address (may belong to a victim) | 10 |
 | lure page download host | 8 |
 | host with the same page | 4 |
