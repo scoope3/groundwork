@@ -1,4 +1,4 @@
-# One Geofenced PowerShell Kit Behind Two GitHub Lure Campaigns
+# A Geofenced PowerShell Kit Behind Cracked-Software Lures
 
 Category: infrastructure-setup-patterns  
 Published: 2026-12-21  
@@ -12,9 +12,17 @@ The reader never sees this kit directly. They see the README of a cracked-progra
 
 ## How the attack works
 
-Public urlscan.io scans stored copies of the first script that `power-shell[.]cc`, a host of [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), and `true-soft[.]su` served at /powershell/Loader.ps1. They decode to a request for /encrypted/update.ps1 with a fixed User-Agent string. On 2026-12-21 our sandbox ran the first script of `free-software[.]cc`, which sends the same string, letter for letter, when it asks for its own /encrypted/update.ps1. That server refused our sandbox with an HTTP 403 answer, so we did not get its second script.
+Public urlscan.io scans stored copies of the first script that `power-shell[.]cc`, a host of [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), and `true-soft[.]su` served at /powershell/Loader.ps1. They decode to a request for /encrypted/update.ps1 with a fixed User-Agent string. On 2026-12-21 our sandbox ran the first script of `free-software[.]cc`, which sends the same string, letter for letter, when it asks for its own /encrypted/update.ps1. That server refused our sandbox with an HTTP 403 answer, so we did not get its second script. The first script is 8,892 bytes long and has the SHA-256 `0111700e58d5c284dcdb089eb03747f98b15f390a42e4e16d88a43c21d9cffa1`.
 
-The same night our sandbox ran the first script of `shcmd[.]cfd`. It is 675 bytes long and decodes a short command that downloads `shcmd[.]cfd/apix.ps1` with a User-Agent of 112 letters that differs from free-software's. This time the second script arrived and ran in the sandbox until a call that works only on Windows stopped it. Program starts are blocked in the sandbox, so no downloaded program ran.
+![Terminal output of a sandbox run of the free\-software Setup\.ps1 script](images/a383ef3bebbf.png)
+
+*Our sandbox run of free\-software\'s Setup\.ps1\, 2026\-12\-21\: its hash\, what it decoded and ran\, and the 403 for the second script\. Selected lines\.*
+
+The same night our sandbox ran the first script of `shcmd[.]cfd`. It is 675 bytes long (SHA-256 `80404bc84994f772361ae12cc6344491080e43e3a89d5185d19174b808df81c1`) and decodes a short command that downloads `shcmd[.]cfd/apix.ps1` with a User-Agent of 112 letters, slightly different from free-software's. This time the second script arrived and ran in the sandbox until a call that works only on Windows stopped it. Program starts are blocked in the sandbox, so no downloaded program ran.
+
+![Terminal output of a sandbox run of the 675\-byte first script](images/0e2e442f8f32.png)
+
+*Our sandbox run of shcmd\'s 675\-byte first script\, 2026\-12\-21\, program starts blocked\: its hash and the second script it asked for\. Selected lines\.*
 
 The second scripts name the same outside addresses. The apix.ps1 we received from `shcmd[.]cfd`, and the one we received from `cmcfd[.]cfd` on 2026-12-11, name ipapi.co, ipinfo.io, ipwho.is, learn.microsoft.com and three addresses on their own host. A copy of `trust-soft[.]cc/encrypted/update.ps1` that urlscan.io stored from a public scan in September names the same three lookup services, a Microsoft Q&A page about error code 0xc0000135, and `rabbids[.]cc`.
 
@@ -34,9 +42,19 @@ The kit keeps its files at fixed paths, and public urlscan.io scans recorded the
 | `free-software[.]cc` | /powershell/Setup.ps1, /encrypted/update.ps1 | 85.193.69.72, earlier 109.238.86.133 | 2026-11-19 to 2026-12-20 |
 | `pisichka[.]cc` | /encrypted/1.zip (85.193.69.72), /encrypted/7za.exe (185.7.214.205) | 85.193.69.72, 185.7.214.205 | 2026-12-19 |
 
-Three of these servers are shared with hosts of the cracked-software case. `fucksociety[.]cc` and, in November, `free-software[.]cc` answered from 109.238.86.133, the address of `git-software[.]cc`. `trust-soft[.]cc` and `rabbids[.]cc` answered from 196.251.107.72, the address of `power-shell[.]cc`. The block 192.162.199.0/24 also holds 192.162.199.167, the command server of the program that `cmcfd[.]cfd` served.
+Two of these servers also carried hosts of the cracked-software case. `fucksociety[.]cc` and, in November, `free-software[.]cc` answered from 109.238.86.133, the address of `git-software[.]cc`. `trust-soft[.]cc` and `rabbids[.]cc` answered from 196.251.107.72, the address of `power-shell[.]cc`.
 
-On 2026-12-21 our sandbox downloaded `pisichka[.]cc/encrypted/1.zip`, a ZIP archive of 625,587 bytes with two entries, and `shcmd[.]cfd/assets/2.zip`, a ZIP archive of 605,463 bytes with two entries. We did not open either archive. The `7za.exe` that public scans recorded on `rabbids[.]cc` and `pisichka[.]cc` is the same file (SHA-256 bfb34635f295df13...). It is the genuine 32-bit 7za.exe from 7-Zip 26.02, byte for byte the copy in that release's official package, so the kit brings a real copy of 7-Zip to unpack its password-protected archive. Seeing that file on a server is not a sign of this kit.
+On 2026-12-22 `fucksociety[.]cc` used the name servers `coral[.]spicas[.]top` and `harbor[.]spicas[.]top`, which hosts in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/) also used, and it is not known whether these name servers belong to a provider or to the actor. On the same day `free-software[.]cc` and `pisichka[.]cc` shared the name servers `onyx[.]limerence[.]at` and `willow[.]limerence[.]at`, which a host in [github-lure-page-hops](../github-lure-page-hops/) also used, and for these too it is not known whether they belong to a provider or to the actor.
+
+`cmcfd[.]cfd` and `shcmd[.]cfd` shared the address 2.26.150.12. The command server of the program that `cmcfd[.]cfd` served had the address 192.162.199.167.
+
+Six of the domains were registered through the registrar NICENIC. The first was `verificator[.]cc` on 2026-07-27, followed by `trust-soft[.]cc` and `rabbids[.]cc` on 2026-09-18, `fucksociety[.]cc` on 2026-10-14, `free-software[.]cc` on 2026-11-14 and `pisichka[.]cc` on 2026-12-13.
+
+On 2026-12-21 our sandbox downloaded `pisichka[.]cc/encrypted/1.zip`, a ZIP archive of 625,587 bytes with two entries, and `shcmd[.]cfd/assets/2.zip`, a ZIP archive of 605,463 bytes with two entries. We did not open either archive. The SHA-256 of `1.zip` is `14953bf267bd612d38b6af0eb6f0eedde3d647bf37d8c00e528436712e579051`, and that of `2.zip` is `39c25669926b88c4e64a90462b17e16d729c495d5115503f2d1a8e0726563ee4`. The `7za.exe` that public scans recorded on `rabbids[.]cc` and `pisichka[.]cc` is the same file (SHA-256 bfb34635f295df13...). It is the genuine 32-bit 7za.exe from 7-Zip 26.02, byte for byte the copy in that release's official package, so the kit brings a real copy of 7-Zip to unpack its password-protected archive. Seeing that file on a server is not a sign of this kit.
+
+![Terminal output of two archive downloads measured in the sandbox](images/cd6f68c59031.png)
+
+*The archives of pisichka \(top\) and shcmd \(below\)\, 2026\-12\-21\: size and hash measured in the VM\, entry count as each archive claims\. Neither was opened\.*
 
 ### Reach
 
@@ -46,7 +64,7 @@ We found no figure for how many people ran the kit's scripts. This case lists ho
 
 Someone who pastes the line from the README starts two scripts that run in memory. The first turns on TLS 1.2, decodes a short base64 command, downloads the second script with the fixed User-Agent string and runs it with Invoke-Expression. Our run of the `cmcfd[.]cfd` copy wrote no file at this stage.
 
-We read the second script, apix.ps1, from the copy `cmcfd[.]cfd` served on 2026-12-11. In the order it runs, the older copy:
+We read the second script, apix.ps1, from the copy `cmcfd[.]cfd` served on 2026-12-11. The copy `shcmd[.]cfd` served on 2026-12-21 matches it closely, but the number 1352, which the older copy passes to 7-Zip as the archive password, is not in the newer one. In the order it runs, the older copy:
 
 1. asks ipwho.is, ipapi.co or ipinfo.io where the machine is, and stops if the country is Russia, Belarus, Ukraine, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, Armenia, Azerbaijan or Moldova;
 2. collects the serial number of drive C: or the machine UUID, the Windows version, the installed antivirus products, the PowerShell version and the computer name, and sends them to start.php on its own host;
@@ -79,6 +97,10 @@ We opened the program from the archive `cmcfd[.]cfd` served on 2026-12-11 in a R
 ## What to do
 
 Block the hosts in the indicator file. Search proxy logs for the User-Agent and the paths in the table, and PowerShell logs for the lookup trio. Look on machines for the dwm.exe copy in ProgramData and the mutex. A machine that shows any of them should be treated as running an unknown bot that takes orders from its operator.
+
+## How this was found
+
+We came to this kit while studying the two linked cases. We ran its first scripts in our sandbox and read its second script and the program it starts.
 
 ## Limits
 

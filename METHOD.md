@@ -1,8 +1,12 @@
 # Method
 
-I accept hosts, servers and packages by hand. Nobody is attributed automatically.
+What the published columns mean, and how far each kind of evidence reaches.
 
-A case is first published when I have decided it. Cases that turned out to be noise are closed and never appear here.
+## Before a case is published
+
+I accept hosts, servers and packages by hand. Some repository rows that lead to an accepted host are published without my looking at each one. Nobody is attributed automatically.
+
+A case is first published when I have decided it. Cases that turned out to be noise never appear here.
 
 ## Evidence scope
 
@@ -22,7 +26,7 @@ A case page gives a count of the indicators by role. Each indicator, with its sc
 
 ## Indicator columns
 
-Each case directory holds `indicators.csv`, the full current list of what is published for that case. The first four columns name the indicator and the evidence behind it. The next six describe the indicator, and they come only from accepted evidence of that case, except the repository status that `details` can end with. A row with no accepted evidence of a type listed below has those six cells empty. The last column, `source_detail`, is described under "Source".
+Each case directory holds `indicators.csv`, the full current list of what is published for that case. The first four columns name the indicator and the evidence behind it. The next six describe the indicator, and they come only from accepted evidence of that case, except the repository status that `details` can end with. A row with no accepted evidence of a type listed below has those six cells empty. The last column, `source_detail`, is about the repository's README and is described under "Source".
 
 | Column | Meaning |
 | --- | --- |
@@ -38,7 +42,7 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | source | One or more fixed words for the kind of material the indicator was read from, as listed under "Source" below, or empty. |
 | source_detail | A short list of `key=value` pairs about a read of the repository's README, with only the keys listed under "Source" below. |
 
-`recorded` is the day an observation was written into my store, and it is not a sighting.
+`recorded` is the day an observation was written into my store, and it is not a sighting. Many rows can share one day, because they were written together.
 
 `linked_to` can be filled for a lure repository with the delivery host recorded for it in the evidence. When the repository's README names no host, it can instead be filled with the lure page download host that a link in the repository leads to, directly or through a web page. The link can be in the README or in the notes of a release. It can also be filled for a dead-drop page with the command-and-control host its encrypted value decrypts to. For a lure repository or a dead-drop page the cell only ever holds a host name, and it is filled only when that host is itself a row of the same file with the matching evidence type. For an email address it holds the address of the lure repository whose commits carry it, matched by the repository id on record for that row (described under the status words below), and only when that repository is itself a row of the same file. Several repositories are joined with ` | `. In every other case the cell is empty and the sentence says nothing about a link. A dead-drop value that decrypts to an IP address or to anything else that is not a host name gives no link. A row that carries two evidence types that could each hold a link has no link at all, except an email address, which keeps its repositories. When a linked host is taken back, the link and its sentence leave the rows that named it at the next publication. When a lure repository is taken back, its link leaves the email address row at the next publication, and when it was the last published repository on record for that address, the address leaves the list with it. The daily files of earlier days and the history of this git repository are not rewritten, so they still hold the address.
 
@@ -87,19 +91,19 @@ Where several evidence rows of one type give the same key, the value of the row 
 
 ### Repository status
 
-A lure repository row can end its `details` with two more keys, `status` and `status_since`.
+A lure repository row can end its `details` with two more keys, `status` and `status_since`. They say whether the repository still answered at its address on GitHub when it was last checked.
 
 | status | Meaning |
 | --- | --- |
 | up | The address answered with the repository id I have on record, under the same owner and name, ignoring letter case. |
 | moved | The repository id I have on record answered under another owner or name, and the new name is not published. |
 | replaced | The address answered with a different repository id from the one on record, or with a repository created after the row was recorded. |
-| not_found | GitHub answered "not found". |
+| not_found | GitHub answered "not found", and a later check confirmed it. |
 | unverified | The address answers with a repository created on or before the row was recorded, but I have no id on record to confirm it is the same one. |
 
-`status_since` is the UTC day of the read that first showed the current status after it last changed. It is the day I saw the change, and the change itself can be older. A row with no `status` has not been given one yet.
+`status_since` is the UTC day on which I established the current status, and the change itself can be older. For `not_found` it is the day of the check that confirmed it. A row with no `status` has not been given one yet.
 
-The id on record is the repository id saved in the row's accepted evidence, when that evidence has one. A repository put at the address before my first read cannot be told apart from the original by these reads.
+The id on record is GitHub's numeric id of the repository. It comes from the row's accepted evidence, when that evidence has one. For a row recorded without an id, it can be the id of the repository that later answered at the address, but only when GitHub reports it was created on or before the day the address was first recorded as a lure. In that case a repository put at the address before the first check cannot be told apart from the original. A row can also stay without an id.
 
 A status describes the address and says nothing about what the repository holds today. `up` does not mean the lure text is still in the README, and `not_found` does not say whether the owner, GitHub or anyone else removed it. A repository can be made private and public again, so a status is not a reason to stop blocking an indicator. The status keys appear only in `indicators.csv`, and the feed files, the STIX files and the MISP files do not carry them.
 
@@ -113,13 +117,13 @@ A status describes the address and says nothing about what the repository holds 
 | lure page | The host was read from a web page that a lure repository links to, or from where the repository's link led when it was opened. On a lure repository row, `linked_to` names that host. |
 | script read | A script that I retrieved and read named paths on this host. |
 | sandbox run | The next-stage host was seen on the wire during a run in a sandbox. |
-| scan record | The host was seen in public scan records (urlscan.io), either serving the path its row describes or holding the same main document as hosts of the case; no file was retrieved from it here for that row. |
+| scan record | The host was seen in public scan records (urlscan.io), either serving the path its row describes or holding the same main document as hosts of the case; no file was retrieved from it here for that row. The row rests on those records alone, also where the case page describes a later download from the host. |
 | static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. For a package it means that I read the package's code. |
 | chain record | The value comes from public blockchain records, such as the deployer of a contract. |
 | commit record | The address was read from the author field of a commit in a lure repository. |
 | third-party report | The value was reported in another researcher's publication and was not verified here. |
 
-For a lure repository, `source_detail` can hold `readme_sha256` and `readme_read`. The first is the SHA-256 of the README found at the repository's address, and the second is the UTC day of that read. The pair is printed only when that read found the row's current `linked_to` host in the README. It describes the README on the day of the read, and that day can be later than the day the repository was first recorded.
+For a lure repository, `source_detail` can hold `readme_sha256` and `readme_read`. The first is the SHA-256 of the README found at the repository's address, and the second is the UTC day on which that README was read. The pair is printed only when the README held the row's current `linked_to` host. It describes the README on that day, which can be later than the day the repository was first recorded. When a row has no pair, that says nothing about its README.
 
 ## Verification
 

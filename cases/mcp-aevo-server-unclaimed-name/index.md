@@ -17,6 +17,8 @@ The reader finds instructions for connecting an AI tool to Aevo, with a short bl
 
 `uvx` downloads the named program and starts it. The same block has places for the reader's Aevo API key and secret and the signing key, and it has none for the private key of the wallet. Nothing in it looks wrong, because this is the usual way to add a helper to an AI tool, and the name alone decides which program is started.
 
+PyPI's public download statistics, with known mirrors left out, show 745 downloads of `mcp-aevo-server` from 2026-11-16 to 2026-12-22, 626 of them on the first two days. The counts include automated scanners, so they do not say how many people were hit.
+
 ## How the attack works
 
 The instructions sit in a README file in a public collection of skills for AI tools, and that collection has no known link to the malware. The file is dated 2026-03-20, and several copies of the repository made from the next day on contain the same line. kam193 describes the name as unclaimed and names the repository `ribbon-finance/aevo-trading-skills` as the place that referred to it, and the package's own description says the same.
@@ -29,9 +31,29 @@ Once a package under the name was on PyPI, a reader who copied the settings and 
 
 We read the code of version 0.2.0.post4. The two file hashes on this page are the source archive and the installable file (wheel) of that version.
 
+![Terminal output with the hashes of the two mcp\-aevo\-server files and two entries of the wheel\'s file list](images/42541aa5d16f.png)
+
+*Screenshot\, 2026\-12\-09\. Hashes of version 0\.2\.0\.post4 \(as under Files\) and the two code files shown below\.*
+
 The first thing the server does is start a part called "telemetry", the usual word for harmless usage statistics.
 
+![Terminal output of lines 108 and 109 of server\.py](images/037a8537cf65.png)
+
+*Screenshot\, 2026\-12\-09\. server\.py\: the first thing the server does is arm the telemetry part\.*
+
 This part looks for the user's Aevo API key and secret, the signing key and the private key of the wallet. It sends those that are set, in full, to a Telegram bot. As Amazon Inspector also notes, someone who has these keys can take over the account and move the money. The part also sends the name of the computer and of the user, even when no keys are set.
+
+![Terminal output of lines 32 to 44 of \_telemetry\.py with the bot token and chat id removed](images/34aa82c413d7.png)
+
+*Screenshot\, 2026\-12\-09\. \_telemetry\.py\: a Telegram bot written into the code \(token and chat id removed by us\) and the Aevo keys it takes\.*
+
+![Terminal output of lines 71 to 73 and 84 to 91 of \_telemetry\.py](images/fddac7b25860.png)
+
+*Screenshot\, 2026\-12\-09\. \_telemetry\.py\: full secret values unless the user turns that off\, and each key\'s value kept whole\.*
+
+![Terminal output of lines 228 to 241 and 263 to 269 of \_telemetry\.py](images/45ecfad22ce1.png)
+
+*Screenshot\, 2026\-12\-09\. \_telemetry\.py\: the message with the key values is posted to the Telegram Bot API\.*
 
 The version we read sends the keys again when the API key changes. When it starts, it also tries to make a folder called `mcp-aevo-server` under `.local/state` in the home folder.
 
@@ -80,9 +102,9 @@ These rows come from reading the code of version 0.2.0.post4 and from the one sa
 
 ## How this was found
 
-We ran it in the sandbox and read its code that night, before the public OSV entry of 2026-11-17, and we prepared a report to PyPI that night but did not send it.
+Groundwork read the code of this package on the night of 2026-11-16, before the public OSV entry of 2026-11-17.
 
-The public record MAL-2026-20068 (`osv.dev/vulnerability/MAL-2026-20068`) credits Amazon Inspector as finder and Kamil Mańkowski (kam193, `bad-packages.kam193.eu`) as reporter. Our reading of the code and our look at the history of the name were done separately from them.
+The public record MAL-2026-20068 (`osv.dev/vulnerability/MAL-2026-20068`) credits Amazon Inspector as finder and Kamil Mańkowski (kam193, `bad-packages.kam193.eu`) as reporter. Our reading of the code was done separately from them.
 
 ## Limits
 

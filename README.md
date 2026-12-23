@@ -2,7 +2,7 @@
 
 Before anyone gets robbed, there is groundwork.
 
-In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later.
+In June, August and September 2026, GitHub accounts were created in batches. Each got one placeholder repository and was left alone. From 1 October at the latest, some of them began to promise free copies of paid software, with a line to paste into PowerShell. I don't know whether they were made for this or acquired later. On 21 November, many more accounts of the same make were still unused.
 
 Groundwork is my record of that kind of preparation: what was set up, where it leads when I could follow it, and how the pieces connect. In six of the nine cases, the reader starts at a bait repository on GitHub. In two others, the reader follows public setup instructions for an AI tool, and in one a video promising a free AI subscription leads to the trap.
 
@@ -61,9 +61,9 @@ A video promises free ChatGPT Plus, and the setup page it leads to shows you one
 
 **Inside:** the page and its hidden command, what the program's strings show, and what to do if you ran the line.
 
-### 8. [One Geofenced PowerShell Kit Behind Two GitHub Lure Campaigns](cases/encrypted-powershell-kit/index.md)
+### 8. [A Geofenced PowerShell Kit Behind Cracked-Software Lures](cases/encrypted-powershell-kit/index.md)
 
-You paste a line from a cracked-program page on GitHub into PowerShell. Behind it sits the same small kit that serves another lure campaign: it checks which country your computer is in, sends a description of it and two screenshots to its server, and starts a program that waits for orders.
+You paste a line from a cracked-program page on GitHub into PowerShell. Behind it sits a small kit. It checks which country your computer is in, sends a description of it and two screenshots to its server, and starts a program that waits for orders.
 
 **Inside:** the kit's fixed paths and servers, what its scripts do step by step, and the signs to look for in logs.
 
@@ -77,7 +77,7 @@ You install a small helper so that your AI tool can look up points on a crypto e
 
 * `feed/` the IOC feed: one set of files for each day with something new, holding what was first published that day (CSV, STIX-style JSON, MISP JSON), plus a rolling 30-day CSV of what is published now. Every CSV row and every MISP attribute names its case and the evidence types behind it.
 * `cases/` one directory per published case, with the write-up, a count of its indicators by role, and `indicators.csv` with the scope and evidence type of each row.
-* `METHOD.md` how a case is built and graded, and what the columns and feed files mean.
+* `METHOD.md` what the columns and feed files mean, and how far each kind of evidence reaches.
 
 The tools I use to find this are private and not in this repository.
 
@@ -85,9 +85,9 @@ The tools I use to find this are private and not in this repository.
 
 Every row of a case's `indicators.csv` names its evidence types and their scope, so you can weigh it yourself. The scope says what a row can prove. Operator-scope evidence ties two things through something a person controls, such as a host or a key, without saying who that person is. Kit-scope evidence can only say two things run the same software, and context evidence supports a claim without linking anything.
 
-I decide by hand when a case is first published. I add hosts, servers, packages and most repositories by hand.
+I decide by hand when a case is first published. After that, rows can be added. I add hosts, servers, packages and most repositories by hand. Some repository rows that lead to an accepted host are published without my looking at each one first.
 
-No rule attributes anything to a person or group. The repository rows a rule adds do have operator scope. On such a row that means only that the repository leads to a host I accepted. It does not show who owns the account.
+No row attributes anything to a person or group. A repository row that leads to a host of the case has operator scope. That shows only where the repository leads. It does not show who owns the account.
 
 Indicators are published only from cases I have decided to publish. Some pages and files were checked in a sandbox. Many repository rows rest on the text of the README alone. I keep the analysis records privately and do not publish their hashes at present.
 

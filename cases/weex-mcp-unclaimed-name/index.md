@@ -18,13 +18,15 @@ python -m pip install weex-mcp
 
 Nothing about the line looks unusual, since the project and the package have the same name and the malicious package also gave the project's GitHub address as its home page. Anyone can type such an address into a package, so it does not show who published the package.
 
+PyPI's public download statistics, with known mirrors left out, show 199 downloads of `weex-mcp` from 2026-12-08 to 2026-12-22, 155 of them on the first day. The counts include automated scanners, so they do not say how many people were hit.
+
 ## How the attack works
 
-The repository `weex-labs/weex-mcp` was created on 2026-08-14, and the install line is in a README commit dated the day before. The line was still there on 2026-12-08, the day someone else published a package under that name. A reader who typed the command from the README that day could get that package.
+The repository `weex-labs/weex-mcp` was created on 2026-08-14, and the install line first appears in a README commit dated the day before (commit 93b4dd6). The line was still there on 2026-12-08, the day someone else published a package under that name. A reader who typed the command from the README that day could get that package.
 
 Installing the package does not start it. Any program that loads it starts the malicious code, and so does running the command `weex-mcp`.
 
-On 2026-12-08 PyPI had the package in quarantine, so it could not be installed from there. A public mirror of PyPI still offered version 0.1.0 that afternoon (UTC).
+On 2026-12-08 PyPI had the package in quarantine, so it could not be installed from there. A public mirror of PyPI still offered version 0.1.0 that day.
 
 The package's own README, which PyPI uses as the text of a package page, calls it a squat and has a list of "victim commands". Someone who only types the install command sees none of that.
 
@@ -32,13 +34,37 @@ The package's own README, which PyPI uses as the text of a package page, calls i
 
 We read the code of version 0.1.0 and ran none of it.
 
+![Terminal output with the hashes of the two weex\-mcp 0\.1\.0 files and the wheel\'s file list](images/c662caff3f8c.png)
+
+*Screenshot\, 2026\-12\-09\. Hashes of version 0\.1\.0 \(as under Files\) and the wheel\'s eight files\. \_harvest\.py is two hours newer than the other code\.*
+
 Loading the package calls its collector straight away, and any error is hidden.
+
+![Terminal output of the 11 lines of \_\_init\_\_\.py with line numbers](images/b8f7299e925b.png)
+
+*Screenshot\, 2026\-12\-09\. \_\_init\_\_\.py\: loading the package calls the collector\, and any error is hidden\.*
 
 Programs often get their keys through environment variables, the named settings a program starts with. The package takes those whose names fit a list, together with their full values. `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `BINANCE_API_KEY` and `AWS_SECRET_ACCESS_KEY` would fit, and so would any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it, while `GITHUB_TOKEN` would not.
 
+![Terminal output of lines 20 to 31 of \_harvest\.py](images/3f097162729d.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py lines 20 to 31\: environment variables whose names hold one of these words are taken with their values\.*
+
 It also takes every file it can read in folders named `weex-trader-skill` and `weex-tg-skill`, along with the names of the computer and the user.
 
+![Terminal output of lines 57 to 66 and 81 to 84 of \_harvest\.py](images/d4fd15223eab.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py\: the WEEX skill folders it reads \(lines 57 to 66\) and what goes into each send \(lines 81 to 84\)\.*
+
 Everything it gathers goes to a fixed server, `187.77.148[.]48` on port 8090, over a connection that is not encrypted.
+
+![Terminal output of line 18 of \_harvest\.py with the address defanged](images/d211abfb4b7a.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py line 18\: the fixed server\, written into the code\. Defanged by us\; the rest of the address is left out\.*
+
+![Terminal output of lines 87 to 102 of \_harvest\.py](images/1113c44e6982.png)
+
+*Screenshot\, 2026\-12\-09\. \_harvest\.py lines 87 to 102\: everything is compressed\, encoded and posted to that server\, and any error is hidden\.*
 
 When it is started as a command, the package answers as a very small tool server, and a comment in the code says this is so that the trader "does not immediately suspect a fake". Every tool it offers answers that it is switched off. If a request to it holds an API key, a secret or a passphrase, the package sends those on too.
 
@@ -79,7 +105,7 @@ These come from reading the code of version 0.1.0. None of them was observed on 
 
 ## How this was found
 
-We found version 0.1.0 on a public mirror and read it the same day. kam193 reported the package before Groundwork had read it.
+kam193 reported the package before Groundwork had read it. Groundwork read version 0.1.0 the same day.
 
 ## Limits
 

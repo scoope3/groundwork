@@ -36,7 +36,7 @@ The Windows script on `dev-gitools[.]pro` was live and came over plain HTTP, 10,
 
 The write-up describes a ZIP archive of 631,433 bytes that held a papagey.exe of 895,488 bytes. Our papagey.exe has the same name and different bytes, and we have not shown that the two were built from the same code.
 
-We fetched the Mac script and read it without running it. It came back as 2,255 bytes and was byte for byte the copy that urlscan.io stored on 2026-12-07. It is a copy of an installer for a developer tool under a made-up name. The archive it names returned 404 for both the arm64 and the x64 build, so the script stops at that download, and further on it would also stop on a variable that is never set. We infer that this script is a decoy for visitors that are not a Mac, and we do not know what a real Mac receives. Public scans of the same host show bash scripts posing as installers named Korcore, Ranlink and Lomkit, the one we fetched among them, at paths shaped like GitHub release downloads.
+We fetched the Mac script and read it without running it. It came back as 2,255 bytes, the same file that urlscan.io stored on 2026-12-07. It is a copy of an installer for a developer tool under a made-up name. The archive it names returned 404 for both the arm64 and the x64 build, so the script stops at that download, and further on it would also stop on a variable that is never set. We infer that this script is a decoy for visitors that are not a Mac, and we do not know what a real Mac receives. Public scans of the same host show bash scripts posing as installers named Korcore, Ranlink and Lomkit, the one we fetched among them, at paths shaped like GitHub release downloads.
 
 ## What the code does
 
@@ -50,15 +50,17 @@ The write-up's author reports that sessions taken from their computer were used 
 
 ## Infrastructure
 
-The two December landing hosts were registered through the same registrar, Internet Domain Service BS, with `plugin-share[.]net` on 2026-12-03 and `my-pluginshare[.]net` on 2026-12-07. RDAP gives 16:55 UTC for the second one, about 55 minutes after the video went up, so we infer that it probably was not where the guide's link led when the video went up. A public scan of `my-pluginshare[.]net` on 2026-12-08 carried a tracking tag in its address whose value resembles the channel's name and does not match it. The November host `share-plugins[.]com` was registered through NameSilo on 2026-11-13, and by 2026-12-12 `plugin-share[.]net` no longer resolved while `share-plugins[.]com` answered with a 522 error.
+The two December landing hosts were registered through the same registrar, Internet Domain Service BS, with `plugin-share[.]net` on 2026-12-03 and `my-pluginshare[.]net` on 2026-12-07. The second one was registered at 16:55 UTC, about 55 minutes after the video went up, so we infer that it probably was not where the guide's link led when the video went up. A public scan of `my-pluginshare[.]net` on 2026-12-08 carried a tracking tag in its address whose value resembles the channel's name and does not match it. The November host `share-plugins[.]com` was registered through NameSilo on 2026-11-13, and by 2026-12-12 `plugin-share[.]net` no longer resolved while `share-plugins[.]com` answered with a 522 error.
 
-When we looked again on 2026-12-17, all three landing hosts resolved, `plugin-share[.]net` among them, and RDAP showed that `tech-nano-plugins[.]net` was registered on 2026-12-04 through SGADDRESS PTE. LTD.
+On 2026-12-17 all three landing hosts resolved, `plugin-share[.]net` among them. The server name from papagey.exe, `tech-nano-plugins[.]net`, was registered on 2026-12-04 through SGADDRESS PTE. LTD.
 
 On the Windows side, `dev-gitools[.]pro` was registered through Eranet on 2026-12-03. A third Windows host, `plugin-tool[.]pro`, was registered through Eranet on 2026-11-30 and appears in public scans of `/aiplug/` paths on 2026-12-01, and its name servers now read as domain-suspended. The November Windows host `supportpromo[.]shop` dates from 2025-11-23 at REG.RU, and its name servers now read as expired.
 
 On the Mac side, `appload19[.]tools` was registered through Dynadot on 2026-11-30, and `getpkg0[.]tools` through Dynadot on 2026-11-08. The second one is on hold at the registry and has no name servers.
 
-The front page of `appload19[.]tools` is an empty HTML page, and public urlscan.io scans show the identical page on four hosts of [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), namely `fastpkg64[.]cc`, `pkgload2[.]tools`, `quickrun31[.]cc` and `appget29[.]tools`. A byte match on an empty page is weak evidence. We infer, and have not shown, that the two campaigns use the same delivery back end, whether run by one group or offered as a service to several.
+The indicator list also holds two more loader script hosts, `devtool[.]ruball[.]cl` and `installs78[.]tools`.
+
+Public scan records show the same almost empty front page on `appload19[.]tools` and on four hosts of [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/). That is weak evidence, so we infer, and have not shown, that the two campaigns use the same delivery back end, whether run by one group or offered as a service to several.
 
 ### Reach
 
@@ -88,14 +90,14 @@ These rows come from the page, from the Windows script as run under stubs and th
 
 **For defenders**
 
-- Search proxy and DNS logs for `plugin-share[.]net`, `my-pluginshare[.]net`, `share-plugins[.]com`, `dev-gitools[.]pro`, `plugin-tool[.]pro`, `supportpromo[.]shop`, `appload19[.]tools`, `getpkg0[.]tools` and `tech-nano-plugins[.]net`. Finding nothing does not prove that a computer is clean.
+- Search proxy and DNS logs for `plugin-share[.]net`, `my-pluginshare[.]net`, `share-plugins[.]com`, `dev-gitools[.]pro`, `plugin-tool[.]pro`, `supportpromo[.]shop`, `appload19[.]tools`, `getpkg0[.]tools`, `devtool[.]ruball[.]cl`, `installs78[.]tools` and `tech-nano-plugins[.]net`. Finding nothing does not prove that a computer is clean.
 - Search files for papagey.exe and for the hash given above, and keep in mind that the write-up's copy has different bytes under the same name.
 - A dllhost.exe started by papagey.exe would fit our reading of the program, an inference from its strings that we never saw running.
 - Tell users that a page which asks them to paste a command into PowerShell or Terminal to get an AI subscription is a warning sign, and that what the Copy button puts on the clipboard can differ from the text on the screen.
 
 ## How this was found
 
-We credit that write-up for pointing us to the campaign, and the rest of this page rests on public urlscan.io scans, RDAP, YouTube's own record of the video, our sandbox loads and our static read of papagey.exe.
+The public repository fake-ai-plugin-infostealer, one person's write-up of their own infection, pointed us to this campaign, and we credit it. The rest of this page rests on our sandbox loads, our static read of papagey.exe and public records.
 
 ## Limits
 
@@ -104,7 +106,7 @@ Our sandbox loaded the landing pages and the loader hosts, ran the Windows loade
 ## Reading the indicators
 
 - Each host is listed by its role, where a fake plugin page host serves the page with the Copy button, a loader script host serves the script that the copied command fetches, and the decoded server name is the name read out of papagey.exe.
-- The hashes on this page come from the copies our sandbox and analysis machine received on 2026-12-12. The write-up's archive and program have other hashes, and we have not shown how the two files relate.
+- The hash on this page comes from the copy our analysis machine received on 2026-12-12. The write-up's archive and program have other hashes, and we have not shown how the two files relate.
 
 ## Indicators
 

@@ -16,7 +16,7 @@ An AI tool server, or MCP server, is a helper program that an AI assistant start
 
 The GitHub repository `fjordfern941/lighter-points` presents itself as an MCP server that reports airdrop points for Lighter. The account behind it was created on 2026-12-02, and the repository appeared on 2026-12-18 at 08:12 UTC. The same day it sent pull requests to six public lists of such servers, and two lists merged the link. Both links were still there on 2026-12-22. Corgea reports that the package went up on PyPI that evening, in versions 1.0.0 and 1.0.1. PyPI has since quarantined it, and the README still gives a way to install from the source code.
 
-StepSecurity and Corgea report that the MIOU repositories offer trading bots, airdrop trackers and MCP servers for the Lighter and Aster exchanges, and StepSecurity also lists a seed phrase checker. In the seven READMEs we measured, the reader is told to clone the repository, install the requirements and start `main.py` or `run.bat`. None of the seven holds a PowerShell download command. StepSecurity reports that the MCP servers work normally while a Windows program that steals wallets and passwords and swaps copied addresses is fetched in the background, and Corgea found a working server in the Aster repository it read. Not every tool works: OpenSourceMalware read one that promises a fake Exodus balance and found that this feature does nothing.
+StepSecurity and Corgea report that the MIOU repositories offer trading bots, airdrop trackers and MCP servers for the Lighter and Aster exchanges, and StepSecurity also lists a seed phrase checker. In the seven READMEs we read, the reader is told to clone the repository, install the requirements and start `main.py` or `run.bat`. None of the seven holds a PowerShell download command. StepSecurity reports that the MCP servers work normally while a Windows program that steals wallets and passwords and swaps copied addresses is fetched in the background, and Corgea found a working server in the Aster repository it read. Not every tool works: OpenSourceMalware read one that promises a fake Exodus balance and found that this feature does nothing.
 
 ## How the attack works
 
@@ -72,23 +72,17 @@ The four loaders hide the server name in four different ways, and all four lead 
 
 Most of what is left of MIOU on GitHub is forks, copies of the original repositories under other account names. StepSecurity counted 78 originals behind them. Taking down an original leaves its forks in place, and StepSecurity reports that somebody who searches GitHub for one of the names can land on such a fork.
 
-| What we looked at on 2026-12-22 | Result |
-|---|---|
-| Repositories named in public write-ups that still held a MIOU loader | 18 |
-| More forks | 854, under 852 accounts |
-| Further repositories we read one by one | 5 |
+We estimate that about 877 repositories with a MIOU loader were still online on 2026-12-22. The figure rests on a sample and is probably low. It also does not mean 877 pieces of work by one operator, because a fork can belong to somebody who copied the code without knowing what it was. StepSecurity counted 910 live repositories on 2026-12-04 by another method, so the difference does not show a fall. OpenSourceMalware found 1,381 on 8 and 9 December and reports that 1,354 of them were still up on 14 December, so our 877 is probably well below the real number. At least 63 of the forks were made on or after 2026-12-05, when the write-ups were already out.
 
-Together that makes about 877. It is an estimate. It is probably low. It also does not mean 877 pieces of work by one operator, because a fork can belong to somebody who copied the code without knowing what it was. StepSecurity counted 910 live repositories on 2026-12-04 by another method, so the difference does not show a fall. OpenSourceMalware found 1,381 on 8 and 9 December and reports that 1,354 of them were still up on 14 December, so our 877 is probably well below the real number. At least 63 of the forks were made on or after 2026-12-05, when the write-ups were already out.
-
-We looked at 22 accounts that hold campaign repositories. Twenty of them fall into two groups, one registered between mid-July and 1 August and one between late November and early December. Most of them have no followers. That looks like one operator with automation, or a paid service that does the same, and we cannot tell which.
+Most of the accounts we looked at were registered in batches and have no followers. That looks like one operator with automation, or a paid service that does the same, and we cannot tell which.
 
 ## How the campaign hides
 
-MIOU seems to make new repositories look old and busy. One repository made on 2026-12-04 shows commits dated January 2026. Another, `hillevijacobijackel77/Seed-Generator`, had 119 stars. We could not see who gave most of the 119 stars. An automatic commit job adds activity. StepSecurity reports that it last saw that job on 2026-11-29. We found it running again from 2026-12-08 to 2026-12-15 on three repositories, and on 2026-12-15 on two more.
+MIOU seems to make new repositories look old and busy. One repository made on 2026-12-04 shows commits dated January 2026. Another, `hillevijacobijackel77/Seed-Generator`, had many stars. Some accounts that hold copies of it had starred it too, which suggests that such accounts are used to make a few originals look popular. We could not see who gave most of the stars. An automatic commit job adds activity. StepSecurity reports that it last saw that job on 2026-11-29. We found it running again from 2026-12-08 to 2026-12-15 on three repositories, and on 2026-12-15 on two more.
 
-Two MIOU repositories with stars, `hillevijacobijackel77/Seed-Generator` and `Geraldzengin30/Crypto-Seed-Recovery`, were uploaded on the evening of 2026-12-04. OpenSourceMalware names the first as the parent of a fork, and no source we read names the second. StepSecurity reports 910 live repositories that day, and we could not get its full list, which may hold both. The same operator probably uploaded them, because the key, server and loader design match, though a copy of the public code could look the same.
+Two MIOU repositories with stars, `hillevijacobijackel77/Seed-Generator` and `Geraldzengin30/Crypto-Seed-Recovery`, were both uploaded on the evening of 2026-12-04. OpenSourceMalware names the first as the parent of a fork, and no source we read names the second. StepSecurity reports 910 live repositories that day, and we could not get its full list, which may hold both. The same operator probably uploaded them, because the key, server and loader design match, though a copy of the public code could look the same.
 
-In all campaign repositories whose loader file we searched for it, the `__init__.py` file of the tool's own folder contains `sys.stdin.buffer.read()`. Honest programs can use that call too, so it is a reason to read the file and not a verdict.
+In the campaign repositories we read, the `__init__.py` file of the tool's own folder contains `sys.stdin.buffer.read()`. Honest programs can use that call too, so it is a reason to read the file and not a verdict.
 
 ## The payload next to MIOU's
 
@@ -112,13 +106,13 @@ On most blockchains every payment to the thief's wallet stays readable, with its
 
 MIOU's 23 published addresses all come from one build. Eight of them show activity, 13 were empty, and we could not check two (Monero and Zilliqa). Payments have come in since February 2026, and the latest one we saw came on 2026-12-21.
 
-We left out the operator's own swaps, payments of less than a dollar, spam and six payments that do not fit a swapped address. What remains is 1,007 payments of 1 dollar or more from 792 addresses, worth 87,783 dollars on the day they were paid.
+We left out the operator's own swaps, very small payments and some others. What remains is 1,007 payments of 1 dollar or more from 792 addresses, worth 87,783 dollars on the day they were paid.
 
 ![Column chart of dollars per month\, with peaks in June\, October and November that come from the five largest payments](images/497d6273e87e.png)
 
 *Drawn from our payment ledger\. Payments of 1 dollar or more to MIOU\'s 23 published addresses\, at the price on the day\.*
 
-That is not a sum stolen from victims. The chain shows that a payment came in and not that the payer was tricked. One payment of 27,170 USDT, a coin meant to be worth one dollar, on 2026-11-18 makes up almost a third, and any of the five largest could be the operator's own money. Without those five, 36,853 dollars remain. A stricter count, of payments that came from exchanges, payout services or very busy wallets, gives 44,715 dollars, or 14,739 without the large ones.
+That is not a sum stolen from victims. The chain shows that a payment came in and not that the payer was tricked. One payment of 27,170 USDT, a coin meant to be worth one dollar, on 2026-11-18 makes up almost a third, and any of the five largest could be the operator's own money. Without those five, 36,853 dollars remain.
 
 About half of all payments are 10 dollars or less, which looks like many people losing small sums.
 
@@ -130,7 +124,7 @@ Three companies had counted before us. Our figures come out close to those of St
 
 ### Where it went
 
-For most of the year the operator did little with the money. In June, October and November, coins worth 46,875 dollars were swapped into DAI, another coin meant to be worth one dollar, and came back as 46,483 dollars to MIOU's own Ethereum wallet. For three of those five swaps the swap service's public record names a MIOU wallet at both ends. So one party very probably controls MIOU's wallets on four blockchains, TON, TRON, Litecoin and Ethereum. We left these swaps out of the takings, because counting them would count the same money twice.
+For most of the year the operator did little with the money. In June, October and November, coins worth 46,875 dollars were swapped into DAI, another coin meant to be worth one dollar, and came back as 46,483 dollars to MIOU's own Ethereum wallet. Public records tie three of those five swaps to a MIOU wallet at both ends. So one party very probably controls MIOU's wallets on four blockchains, TON, TRON, Litecoin and Ethereum. We left these swaps out of the takings, because counting them would count the same money twice.
 
 ![Flow chart from eight groups of wallets to 45\,347 dollars emptied in December\, 8\,400 sent on through a bridge\, 33\,360 left over](images/12ada20a7fda.png)
 
@@ -138,7 +132,7 @@ For most of the year the operator did little with the money. In June, October an
 
 The 27,170 USDT arrived on 2026-11-18 at 10:11:39 UTC. At 10:23:48 it left TRON together with older money, and at 10:27:23 it was DAI. StepSecurity reports that Apiiro had told the issuers of USDT and USDC about these wallets on 2026-11-17 and 2026-11-18. Those issuers can freeze a balance, and DAI has no company that can. The timing fits a reaction to that report, and it does not prove one.
 
-Twice, in June and in August, 4,200 dollars left the Ethereum wallet and went on through Relay, a service that moves money between blockchains. We could not see where it came out.
+Twice, in June and in August, 4,200 dollars left the Ethereum wallet and went on through Relay, a service that moves money between blockchains.
 
 ### The night of 5 December
 
@@ -154,20 +148,13 @@ The Bitcoin, the Litecoin and the main coins of Solana and Ethereum were left wh
 
 ### A possible partner or second wallet
 
-Between 2026-03-26 and 2026-04-03 the MIOU wallets paid `0xf6ae42786c768cb2dd6e28955b8e838f66d427b4` four times, on Ethereum and BNB Chain, about 95 dollars in all. Each payment was close to half of what had just come in.
+Between 2026-03-26 and 2026-04-03 the MIOU wallets paid `0xf6ae42786c768cb2dd6e28955b8e838f66d427b4` four times, on Ethereum and BNB Chain, about 95 dollars in all. Most of the payments were close to half of what had just come in.
 
-| Date | Had just come in | Paid to that wallet | Share |
-|---|---|---|---|
-| 2026-03-26 | 59.60 dollars | 30 USDT | 50 percent |
-| 2026-03-27 | 10 dollars | 5 USDT | 50 percent |
-| 2026-03-27 | 94.65 dollars | 45 USDT | 48 percent |
-| 2026-04-03 | 29.63 dollars | 15 USDC | 51 percent |
-
-The likely reading is that the wallet belongs to a partner or is the operator's own second one. We cannot tell which, and neither is proven. The sums are tiny, the halves could be chance, and the wallet could belong to somebody with no part in the theft. The last row holds only if a Litecoin payment from an hour earlier is counted, and without it the share is 65 percent. The money before the first two payments was probably not a swapped address either. A MIOU wallet had first sent a little coin for fees to another wallet, which then emptied into it, and that looks like the use of a stolen key.
+The likely reading is that the wallet belongs to a partner or is the operator's own second one. We cannot tell which, and neither is proven. The sums are tiny, the halves could be chance, and the wallet could belong to somebody with no part in the theft. The money that came in before the first two payments was probably not a swapped address either and looks like the use of a stolen key.
 
 ### The lighter-points wallets
 
-We saw no victim payment to the seven `lighter-points` wallets, up to 2026-12-22, on the chains and tokens we checked. Five of the seven were given their opening funds on 2026-12-18. That suggests one person prepared them.
+We saw no victim payment to the seven `lighter-points` wallets, up to 2026-12-22, on the chains and tokens we checked. Five of the seven were given their opening funds close together on 2026-12-18. That suggests one person prepared them.
 
 On the chains we compared, we found no payment between the two sets of wallets. That gives no support to one operator behind both and does not rule it out.
 
@@ -243,11 +230,11 @@ None of these was observed by us on a victim's computer.
 
 ## How this was found
 
-Others published both of these before us, and the credits below say who. We claim no discovery. We read the loaders, the `lighter-points` DLL and the public payment records ourselves.
+Others published both of these before us, and the credits below say who. We claim no discovery, and we read the loaders, the `lighter-points` DLL and the public payment records ourselves.
 
 ## Limits
 
-We read the DLL and the MIOU loaders without running them. We did not read the code of the PyPI package by hand, only that of the GitHub repository. our sandbox run of it on 2026-12-18 did not show what it does on Windows. It may also have fetched an earlier build than the one described here. What the DLL does on a real computer is taken from its code and from the reports credited here. We did not get MIOU's current program, did not compare the two swappers byte for byte, and did not see what else its server hands out. The number of live repositories is an estimate from a sample. We traced the wallets of one MIOU build only, so the real takings may be higher, and money taken with stolen passwords or keys would mostly go elsewhere. We cannot say who is behind either campaign or how many people lost money.
+We read the DLL and the MIOU loaders without running them. We did not read the code of the PyPI package by hand, only that of the GitHub repository. Our sandbox run of version 1.0.1 on 2026-12-18 did not show what it does on Windows. It may also have fetched an earlier build than the one described here. What the DLL does on a real computer is taken from its code and from the reports credited here. We did not get MIOU's current program, did not compare the two swappers byte for byte, and did not see what else its server hands out. The number of live repositories is an estimate from a sample. We traced the wallets of one MIOU build only, so the real takings may be higher, and money taken with stolen passwords or keys would mostly go elsewhere. Some payments may be missing from our figures. We cannot say who is behind either campaign or how many people lost money.
 
 ## Credits
 

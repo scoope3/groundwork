@@ -8,38 +8,38 @@ Someone who wants a desktop version of a paid program finds a GitHub repository 
 
 ## What the reader sees
 
-The first three are repositories from this case, one for each of the first three routes described below, and the other three are pages that such links lead to. The links themselves are not visible in the pictures.
+These pages were captured on 2026-12-07, and no button was pressed on any of them. The first three are repositories from this case, one for each of the first three routes described below, and the other three are pages that such links lead to. Where the links lead is not visible in the pictures.
 
 ![Screenshot of a GitHub repository page](images/0451d2a77020.png)
 
-*Lure repository on the telegra\.ph to GitLab route \(top of the page only\)\. 2026\-12\-07\.*
+*Lure repository on the telegra\.ph to GitLab route \(top of the page only\)\. The grey box covers a contributor\'s name\. Captured 2026\-12\-07\.*
 
 ![Screenshot of a GitHub repository page](images/ca31428f9e16.png)
 
-*Lure repository on the Cloudflare Worker route \(top of the page only\)\. 2026\-12\-07\.*
+*Lure repository on the Cloudflare Worker route \(top of the page only\)\. Captured 2026\-12\-07\.*
 
 ![Screenshot of a GitHub repository page](images/09a8de6f4724.png)
 
-*Lure repository on the route through uzbvidt\[\.\]club \(top of the page only\)\. 2026\-12\-07\.*
+*Lure repository on the route through uzbvidt\[\.\]club \(top of the page only\)\. The grey box covers a contributor\'s name\. Captured 2026\-12\-07\.*
 
 ![Screenshot of a telegra\.ph page with a download offer](images/2496d91dbcfc.png)
 
-*A telegra\.ph page that a share link leads to \(top of the page only\)\. 2026\-12\-07\.*
+*A telegra\.ph page that a share link leads to \(top of the page only\)\. Captured 2026\-12\-07\.*
 
 ![Screenshot of a telegra\.ph page with a download offer](images/99900616adf4.png)
 
-*A telegra\.ph page that links to the Cloudflare Worker address \(top of the page only\)\. 2026\-12\-07\.*
+*A telegra\.ph page that links to the Cloudflare Worker address \(top of the page only\)\. Captured 2026\-12\-07\.*
 
 ![Screenshot of a web page that offers a program for download](images/12b361476b50.png)
 
-*A fake download page on alpharhymemound\[\.\]github\[\.\]io\, reached through a share link\. 2026\-12\-07\.*
+*A fake download page on alpharhymemound\[\.\]github\[\.\]io\, reached through a share link\. Captured 2026\-12\-07\.*
 
 ## How the attack works
 
 We saw the links take five routes.
 
-- **Through `uzbvidt[.]club`.** Links from several repositories pass through this host to a ZIP file on GitLab. On 2026-12-07 we saw the host lead to one ZIP and to a different one holding a newer build.
-- **Through one Cloudflare Worker address.** Share links start a download from this address, and so do `telegra.ph` pages that other repositories link to. The same link gave two different ZIP files.
+- **Through `uzbvidt[.]club`.** Links from several repositories pass through this host to a ZIP file on GitLab. On 2026-12-07 we saw the host lead to one ZIP, and later to a different one holding a newer build.
+- **Through one Cloudflare Worker address.** Share links start a download from this address, and so do `telegra.ph` pages that other repositories link to. The same link has given two different ZIP files.
 - **Through `telegra.ph` to GitLab.** The two repositories listed here share one link with two repositories in [github-lure-page-hops](../github-lure-page-hops/). The Windows installer at the end of this route is packaged differently from the others, and we describe it in the next section.
 - **Through a GitHub Pages site.** On 2026-12-07 five share links led to `alpharhymemound[.]github[.]io`, where one template draws download pages for several well-known programs. The template's settings file names the Cloudflare Worker address above, and that is what ties the site to this case.
 - **Through `frost92[.]b-cdn[.]net`.** Share links also led to ZIP files on this host named after game mods. One ZIP we retrieved on 2026-11-28 held 27 copies of a single Java file, with one class that names functions for decryption and for starting programs and one data file that cannot be read as it is. Nothing found so far ties this host to the other routes, and we do not know what the file does.
@@ -60,15 +60,19 @@ Each build carries a main server address and two places where it can look up a r
 
 All four contracts were created by the wallet already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), and they were made between 2026-11-18 and 2026-12-06. That suggests the stealer in that case and in this one comes from one source.
 
-On 2026-12-11 we looked up `uzbvidt[.]club` and the four stealer server names. Three of the server domains were registered through Dynadot between 2026-11-29 and 2026-12-06, and RDAP returned no record for the fourth, while all five names still answered with an address.
+The picture below shows both places for the four builds, read on 2026-12-09, with the server that each one gives.
 
-The four stealer servers are `scheduler[.]aquacircle[.]work`, `audit0[.]maxpark82[.]wiki`, `lookup9[.]garden-commons[.]today` and `relay[.]lightsquare[.]website`. The Cloudflare Worker address from the second route is the host in the indicator list that ends in `workers[.]dev`.
+![Terminal text for four builds\. For each one a contract value and a telegra\.ph page decrypt to the same server\.](images/1e05b5f39449.png)
 
-One of the repositories added on resemblance, `GpuPremierOrder/russlabr`, holds no link in its README. Groups of accounts starred it in short bursts, and its release archive holds a Windows installer beside the same kinds of data files as an archive already examined in this case. That installer was not read or run by us at any point.
+*Each build\'s Polygon value and telegra\.ph page\, read on 2026\-12\-09 and decrypted with its key\. Values shortened\; no stealer server contacted\.*
+
+The four stealer servers are `scheduler[.]aquacircle[.]work`, `audit0[.]maxpark82[.]wiki`, `lookup9[.]garden-commons[.]today` and `relay[.]lightsquare[.]website`. `scheduler[.]aquacircle[.]work` was registered on 2026-11-29, `audit0[.]maxpark82[.]wiki` on 2026-12-04 and `relay[.]lightsquare[.]website` on 2026-12-06, all through Dynadot. We have no registration record for `lookup9[.]garden-commons[.]today`. All four names and `uzbvidt[.]club` still answered with an address on 2026-12-11. The Cloudflare Worker address from the second route is the host in the indicator list that ends in `workers[.]dev`.
+
+One of the repositories added on resemblance only, `GpuPremierOrder/russlabr`, holds no link in its README. Its release archive holds a Windows installer beside the same kinds of data files as an archive already examined in this case. That installer was not read or run by us at any point.
 
 ### Reach
 
-We do not know how many people downloaded or ran one of these installers. The closest figure we have is the public view counter of the `telegra.ph` page on the third route described above. We read it on 2026-12-07 and verified 3,520 views since September 2026. It counts loads of one page on one of the five routes, a page that two repositories in [github-lure-page-hops](../github-lure-page-hops/) also lead to, and one person or a researcher can account for several of them. On 2026-12-17 the 18 listed repositories that had not been marked as not found had between 1 and 68 stars each. The highest count belongs to `GpuPremierOrder/russlabr`, which groups of accounts starred in bursts, so stars do not show how many people were reached. GitHub shows page views only to people with write access to a repository.
+We do not know how many people downloaded or ran one of these installers. The closest figure we have is the public view counter of the `telegra.ph` page on the third route described above. We read it on 2026-12-07 and verified 3,520 views since September 2026. It counts loads of one page on one of the five routes, a page that two repositories in [github-lure-page-hops](../github-lure-page-hops/) also lead to, and one person or a researcher can account for several of them. On 2026-12-17 the 18 listed repositories not known to be gone had between 1 and 68 stars each. The highest count belongs to `GpuPremierOrder/russlabr`, which groups of accounts starred in bursts, so stars do not show how many people were reached. GitHub shows page views only to people with write access to a repository.
 
 ## Behavioural indicators
 
@@ -97,15 +101,13 @@ These rows come from the pages we loaded and the files we read, and we started o
 
 **For defenders**
 
-- Treat a GitHub repository that offers a paid desktop program and sends readers to an outside download as a warning sign, even when its README holds no command.
+- Treat a GitHub repository that offers a paid desktop program and sends readers to an outside download as a warning sign, even when its README holds no command. A scanner that looks only for commands in the README would probably miss these repositories.
 - Block or watch the hosts in the indicator list, and do not rely on ZIP hashes, because the files behind the links change often.
 - Look for Defender exclusions that cover files from a downloaded installer, and for Node.js unpacked by an MSI installer on computers where nobody installed it.
 
 ## How this was found
 
-We opened the pages and the downloads in isolated virtual machines and read the files there with static tools. We also started one installer and its hidden program in a hosted sandbox set to run without a network, where the hidden program stopped by itself after a few seconds and we read its unpacked code from memory.
-
-A scanner that looks only for commands in the README would probably miss these repositories.
+Groundwork found these repositories in late 2026. We opened pages and read downloads from them in isolated machines, but not every listed repository was checked this far, and some were added on resemblance only. One installer was also started in a hosted sandbox without a network, where its hidden program stopped by itself after a few seconds.
 
 ## Limits
 
