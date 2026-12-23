@@ -95,4 +95,4 @@ Indicators are published only from cases I have decided to publish. Some pages a
 
 The feed comes as CSV, as a MISP event and as a STIX-style bundle. Every indicator in the bundle has the fields STIX 2.1 requires. Smart contracts and wallets use a custom pattern. Everything is TLP:CLEAR unless a case page says otherwise. No case here attributes anything to a person or group.
 
-No licence has been chosen yet for the write-ups; the indicator files may be used freely with a link back.
+The write-ups and the indicator files are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and change them if you credit Groundwork. Quotes and screenshots of other people's material keep their own terms.

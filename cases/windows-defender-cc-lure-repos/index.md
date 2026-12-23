@@ -263,7 +263,7 @@ The loader's comments are in Russian, and that is not reliable evidence of who w
 - The `dead_drop` and `resolver_contract` rows are a page on a public publishing service and a contract on a public blockchain. Block the specific page or watch for the specific call, and leave the services themselves open.
 - The `deployer_wallet` row has kit scope, and whether the wallet belongs to one operator or to a service used by many is not known.
 - The `third_party_c2` row was reported by another researcher and is credited to him, and we did not re-derive it.
-- The `same_page_host` rows are one domain and two addresses, and they rest only on the page match described under Infrastructure.
+- The `same_page_host` rows are two domains and two addresses, and they rest only on the page match described under Infrastructure.
 
 ## Indicators
 

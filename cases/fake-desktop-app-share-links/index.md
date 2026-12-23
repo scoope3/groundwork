@@ -42,7 +42,7 @@ We saw the links take five routes.
 - **Through one Cloudflare Worker address.** Share links start a download from this address, and so do `telegra.ph` pages that other repositories link to. The same link gave two different ZIP files.
 - **Through `telegra.ph` to GitLab.** The two repositories listed here share one link with two repositories in [github-lure-page-hops](../github-lure-page-hops/). The Windows installer at the end of this route is packaged differently from the others, and we describe it in the next section.
 - **Through a GitHub Pages site.** On 2026-12-07 five share links led to `alpharhymemound[.]github[.]io`, where one template draws download pages for several well-known programs. The template's settings file names the Cloudflare Worker address above, and that is what ties the site to this case.
-- **Through `frost92[.]b-cdn[.]net`.** Share links also led to ZIP files on this host named after game mods. One ZIP we retrieved on 2026-11-28 held 27 copies of a single Java file, with one class that names functions for decryption and for starting programs and one data file that cannot be read as it is. Nothing found so far ties this host to the other routes, and we list it as context.
+- **Through `frost92[.]b-cdn[.]net`.** Share links also led to ZIP files on this host named after game mods. One ZIP we retrieved on 2026-11-28 held 27 copies of a single Java file, with one class that names functions for decryption and for starting programs and one data file that cannot be read as it is. Nothing found so far ties this host to the other routes, and we do not know what the file does.
 
 The files behind these links change often, so the hash of any one ZIP is a poor indicator.
 

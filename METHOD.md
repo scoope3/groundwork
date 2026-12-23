@@ -149,7 +149,7 @@ Until the layout change of 2026-11-24 the feed files had three more columns abou
 
 ## File hashes
 
-A case directory can hold `files.csv`, with one row for each file whose hash is published for the case.
+A case directory can hold `files.csv`, with one row for each file whose hash is published for the case. Each of these files is part of the attack the case describes, so its hash can be used for detection.
 
 | Column | Meaning |
 | --- | --- |
