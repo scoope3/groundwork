@@ -1,0 +1,21 @@
+{
+ "type": "bundle",
+ "id": "bundle--2b434d09-ab46-5d4f-9c9d-a07a5c5dd768",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--51644336-62ea-5912-95eb-1f3e63c4ab75",
+   "created": "2026-12-23T00:00:00.000Z",
+   "modified": "2026-12-23T00:00:00.000Z",
+   "name": "url https://github.com/Destroyerterbarn/PClabs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Destroyerterbarn/PClabs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}
