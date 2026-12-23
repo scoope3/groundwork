@@ -6,5 +6,5 @@ domain,fucksociety.cc,archive_path_host,operator,next-stage archive host,Host th
 domain,rabbitfuns.su,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
 domain,github-software.su,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
 domain,verificator.cc,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-21,,scan record,
-domain,trust-soft.cc,loader_script_host,operator,loader script host,"Host that a command copied by this case's fake plugin page fetches its install script from, or that public scan records show serving the same loader paths",,2026-12-21,,,
-domain,true-soft.su,loader_script_host,operator,loader script host,"Host that a command copied by this case's fake plugin page fetches its install script from, or that public scan records show serving the same loader paths",,2026-12-21,,,
+domain,trust-soft.cc,loader_script_host,operator,loader script host,"Host that a lure command of this case fetches its install script from, or that public scan records show serving the same loader paths",,2026-12-21,,,
+domain,true-soft.su,loader_script_host,operator,loader script host,"Host that a lure command of this case fetches its install script from, or that public scan records show serving the same loader paths",,2026-12-21,,,

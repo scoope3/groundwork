@@ -52,7 +52,7 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | archive_path_host | next-stage archive host | "Host that public scan records show serving this case's next-stage archive path" | none |
 | same_page_host | host with the same page | "Host whose public scan record holds the same main document, byte for byte, as hosts of this case; the match alone does not show that it delivered anything" | none |
 | clickfix_page_host | fake plugin page host | "Host that public scan records or a sandbox page load show serving this case's fake plugin page, which copies a hidden install command for the visitor" | none |
-| loader_script_host | loader script host | "Host that a command copied by this case's fake plugin page fetches its install script from, or that public scan records show serving the same loader paths" | none |
+| loader_script_host | loader script host | "Host that a lure command of this case fetches its install script from, or that public scan records show serving the same loader paths" | none |
 | decoded_server | decoded server name | "Server name decoded from the strings of a program that a loader of this case downloads; its role is inferred" | none |
 | installer_host | installer download host | "Host that a script of this case names as the place to download an installer from" | none |
 | remote_access_relay | remote-access server | "Server that the remote-access client in an installer of this case is preset to call" | port, contacted_by_me |
