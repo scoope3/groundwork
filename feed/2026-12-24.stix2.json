@@ -11855,6 +11855,51 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--fbf8cb6b-c470-58e8-8ff3-3e2bdc1cd31d",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "name": "domain mine-mods.b-cdn.net",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-24T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'mine-mods.b-cdn.net']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--20ac7590-b35a-5602-a329-0bbe3059cadf",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "name": "url https://github.com/KindStylistString/jenny-mod-official-download",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-24T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/KindStylistString/jenny-mod-official-download']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ad70f387-31ca-5a63-9ad3-ac0302ace580",
+   "created": "2026-12-24T00:00:00.000Z",
+   "modified": "2026-12-24T00:00:00.000Z",
+   "name": "url https://github.com/rapidsshapefill/jenny-mod-forge-hub",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-24T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/rapidsshapefill/jenny-mod-forge-hub']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--69eef4d4-9451-5244-8823-c0865ec0960b",
    "created": "2026-12-24T00:00:00.000Z",
    "modified": "2026-12-24T00:00:00.000Z",

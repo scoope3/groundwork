@@ -789,6 +789,9 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-12-24T12:45:14Z,url,https://github.com/zocdipa-creator/discord-quest-completer-bot,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-24T12:28:25Z,lure repository,verify-unlock.cc,lure page
 2026-12-24T12:45:14Z,url,https://github.com/manyangshen/windsurf-ai-jailbreak,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-24T12:28:25Z,lure repository,verify-unlock.cc,lure page
 2026-12-24T12:45:14Z,url,https://github.com/carlena3497/ashampoo-uninstaller,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-24T12:28:25Z,lure repository,verify-unlock.cc,lure page
+2026-12-24T14:06:10Z,domain,mine-mods.b-cdn.net,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-24T14:06:10Z,lure page download host,,
+2026-12-24T14:06:10Z,url,https://github.com/KindStylistString/jenny-mod-official-download,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-24T14:06:10Z,lure repository,mine-mods.b-cdn.net,lure page
+2026-12-24T14:06:10Z,url,https://github.com/rapidsshapefill/jenny-mod-forge-hub,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-24T14:06:10Z,lure repository,mine-mods.b-cdn.net,lure page
 2026-12-24T12:45:14Z,url,https://github.com/Grand-Theft-Auto-V-pc/.github,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_repo,2026-12-24T12:28:25Z,lure repository,cmcfd.stream,readme command
 2026-12-24T12:45:14Z,url,https://github.com/Grand-Theft-Auto-VI-6/.github,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_repo,2026-12-24T12:28:25Z,lure repository,cmcfd.stream,readme command
 2026-12-24T12:45:14Z,url,https://github.com/KhanComplete/kickb-software,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_repo,2026-12-24T12:28:25Z,lure repository,,readme command
