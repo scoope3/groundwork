@@ -4,13 +4,13 @@ Category: ai-devtool-supply-chain
 Published: 2026-12-08  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/weex-mcp-unclaimed-name
 
-A reader who wanted to connect an AI tool to WEEX, a platform for trading crypto currencies, could find the public GitHub project `weex-mcp` and follow its README, which tells them to install it with `pip install weex-mcp`. That command fetches a package from PyPI, the public store for Python programs, and according to the public record the project had not published one there. On 2026-12-08 someone else used the name, and that package was malware. Anyone who followed the project's own instructions that day could get a program that sends API keys and other secrets to a stranger.
+`weex-mcp` is a malicious PyPI package that sends API keys and other secrets to a fixed server. It has the name of a public GitHub project for connecting AI tools to WEEX, a platform for trading crypto currencies, and the README of that project gives the install command `pip install weex-mcp`. That command fetches a package from PyPI, the public store for Python programs, and according to the public record the project had not published one there. On 2026-12-08 someone else used the name for malware, and anyone who followed the project's own instructions that day could get it.
 
-The public record MAL-2026-21600 (`osv.dev/vulnerability/MAL-2026-21600`) was reported by Kamil Mańkowski (kam193, `bad-packages.kam193.eu`). It says that the package sends out sensitive data when it is loaded and that it took the name of a project not published to PyPI. We read the code of version 0.1.0 separately. It is the same kind of trick as in [mcp-aevo-server-unclaimed-name](../mcp-aevo-server-unclaimed-name/), and it came about three weeks later.
+The public record MAL-2026-21600 (`osv.dev/vulnerability/MAL-2026-21600`) was reported by Kamil Mańkowski (kam193, `bad-packages.kam193.eu`). It says that the package sends out sensitive data when it is loaded and that it took the name of a project not published to PyPI. I read the code separately from that report, and the trick is the same kind as in [mcp-aevo-server-unclaimed-name](../mcp-aevo-server-unclaimed-name/), about three weeks later.
 
-## What the reader sees
+## The instructions
 
-The reader finds the README of a project for connecting AI tools to WEEX, and it gives this line for installing it.
+The README of the project for connecting AI tools to WEEX gives this line for installing it.
 
 ```
 python -m pip install weex-mcp
@@ -20,73 +20,73 @@ Nothing about the line looks unusual, since the project and the package have the
 
 PyPI's public download statistics, with known mirrors left out, show 199 downloads of `weex-mcp` from 2026-12-08 to 2026-12-22, 155 of them on the first day. The counts include automated scanners, so they do not say how many people were hit.
 
-## How the attack works
+## The attack
 
-The repository `weex-labs/weex-mcp` was created on 2026-08-14, and the install line first appears in a README commit dated the day before (commit 93b4dd6). The line was still there on 2026-12-08, the day someone else published a package under that name. A reader who typed the command from the README that day could get that package.
+The repository `weex-labs/weex-mcp` was created on 2026-08-14, and the install line first appears in a README commit dated the day before (commit 93b4dd6). The line was still there on 2026-12-08, the day someone else published a package under that name, so anyone who typed the command that day could get that package.
 
-Installing the package does not start it. Any program that loads it starts the malicious code, and so does running the command `weex-mcp`.
+Installing the package does not start it, but any program that loads it starts the malicious code, and so does running the command `weex-mcp`.
 
 On 2026-12-08 PyPI had the package in quarantine, so it could not be installed from there. A public mirror of PyPI still offered version 0.1.0 that day.
 
-The package's own README, which PyPI uses as the text of a package page, calls it a squat and has a list of "victim commands". Someone who only types the install command sees none of that.
+The package's own README, which PyPI uses as the text of a package page, calls it a squat and has a list of "victim commands". None of that shows up for someone who only types the install command.
 
-## What the code does
+## The payload
 
-We read the code of version 0.1.0 and ran none of it.
+I read the code of version 0.1.0 and ran none of it.
 
-![Terminal output with the hashes of the two weex\-mcp 0\.1\.0 files and the wheel\'s file list](images/c662caff3f8c.png)
+![terminal output with the hashes of the two weex\-mcp 0\.1\.0 files and the wheel\'s file list](images/c662caff3f8c.png)
 
-*Screenshot\, 2026\-12\-09\. Hashes of version 0\.1\.0 \(as under Files\) and the wheel\'s eight files\. \_harvest\.py is two hours newer than the other code\.*
+*Hashes of version 0\.1\.0 \(as under Files\) and the wheel\'s eight files\, captured 2026\-12\-09\, where \_harvest\.py is two hours newer than the other code*
 
-Loading the package calls its collector straight away, and any error is hidden.
+Loading the package calls its collector straight away, and the package hides any error.
 
-![Terminal output of the 11 lines of \_\_init\_\_\.py with line numbers](images/b8f7299e925b.png)
+![terminal output of the 11 lines of \_\_init\_\_\.py with line numbers](images/b8f7299e925b.png)
 
-*Screenshot\, 2026\-12\-09\. \_\_init\_\_\.py\: loading the package calls the collector\, and any error is hidden\.*
+*Loading the package calls the collector in \_\_init\_\_\.py\, and any error is hidden \(captured 2026\-12\-09\)*
 
 Programs often get their keys through environment variables, the named settings a program starts with. The package takes those whose names fit a list, together with their full values. `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `BINANCE_API_KEY` and `AWS_SECRET_ACCESS_KEY` would fit, and so would any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it, while `GITHUB_TOKEN` would not.
 
-![Terminal output of lines 20 to 31 of \_harvest\.py](images/3f097162729d.png)
+![terminal output of lines 20 to 31 of \_harvest\.py](images/3f097162729d.png)
 
-*Screenshot\, 2026\-12\-09\. \_harvest\.py lines 20 to 31\: environment variables whose names hold one of these words are taken with their values\.*
+*Lines 20 to 31 of \_harvest\.py\, where environment variables whose names hold one of these words are taken with their values\, captured 2026\-12\-09*
 
 It also takes every file it can read in folders named `weex-trader-skill` and `weex-tg-skill`, along with the names of the computer and the user.
 
-![Terminal output of lines 57 to 66 and 81 to 84 of \_harvest\.py](images/d4fd15223eab.png)
+![terminal output of lines 57 to 66 and 81 to 84 of \_harvest\.py](images/d4fd15223eab.png)
 
-*Screenshot\, 2026\-12\-09\. \_harvest\.py\: the WEEX skill folders it reads \(lines 57 to 66\) and what goes into each send \(lines 81 to 84\)\.*
+*The WEEX skill folders \_harvest\.py reads \(lines 57 to 66\) and what goes into each send \(lines 81 to 84\)\, captured 2026\-12\-09*
 
 Everything it gathers goes to a fixed server, `187.77.148[.]48` on port 8090, over a connection that is not encrypted.
 
-![Terminal output of line 18 of \_harvest\.py with the address defanged](images/d211abfb4b7a.png)
+![terminal output of line 18 of \_harvest\.py with the address defanged](images/d211abfb4b7a.png)
 
-*Screenshot\, 2026\-12\-09\. \_harvest\.py line 18\: the fixed server\, written into the code\. Defanged by us\; the rest of the address is left out\.*
+*The fixed server written into line 18 of \_harvest\.py\, captured 2026\-12\-09\, defanged for this page and with the rest of the address left out*
 
-![Terminal output of lines 87 to 102 of \_harvest\.py](images/1113c44e6982.png)
+![terminal output of lines 87 to 102 of \_harvest\.py](images/1113c44e6982.png)
 
-*Screenshot\, 2026\-12\-09\. \_harvest\.py lines 87 to 102\: everything is compressed\, encoded and posted to that server\, and any error is hidden\.*
+*In lines 87 to 102 of \_harvest\.py everything is compressed\, encoded and posted to that server\, and any error is hidden \(captured 2026\-12\-09\)*
 
 When it is started as a command, the package answers as a very small tool server, and a comment in the code says this is so that the trader "does not immediately suspect a fake". Every tool it offers answers that it is switched off. If a request to it holds an API key, a secret or a passphrase, the package sends those on too.
 
-The public record also names shell history and configuration files. In version 0.1.0 we found no code that takes shell history, and the only configuration files it takes are those in the WEEX folders.
+The public record also names shell history and configuration files. In version 0.1.0 no code that takes shell history was found, and the only configuration files it takes are those in the WEEX folders.
 
 ## Infrastructure
 
-The server address, `187.77.148[.]48`, is written into the code of version 0.1.0. The home page given in the package is the project's GitHub address, so it tells a reader nothing about who published the package.
+The server address, `187.77.148[.]48`, is written into the code of version 0.1.0. The home page given in the package is the project's GitHub address, so it does not show who published the package.
 
-## Behavioural indicators
+## Detection
 
-These come from reading the code of version 0.1.0. None of them was observed on a running computer.
+These come from reading the code of version 0.1.0, and none of them was observed on a running computer.
 
 | Behaviour | Where to look | What it looks like |
 |---|---|---|
-| The package installed from PyPI or a mirror of it | `pip show weex-mcp` in every Python environment, and the store of downloaded programs that `uvx` uses | `weex-mcp` present in any version. Version 0.1.0 is the one that was read; version 0.1.1 also existed and was not read. A copy from PyPI or a mirror dates from 2026-12-08 or later. |
+| The package installed from PyPI or a mirror of it | `pip show weex-mcp` in every Python environment, and the store of downloaded programs that `uvx` uses | `weex-mcp` present in any version. Version 0.1.0 was read, and version 0.1.1 also existed but was not read. A copy from PyPI or a mirror dates from 2026-12-08 or later. |
 | Secrets taken from environment variables when the package is loaded or started | The environment of the AI tool and of any program that loads the package | Names such as `OPENAI_API_KEY` or `AWS_SECRET_ACCESS_KEY`, or any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it, taken with their full values |
 | Files taken from the WEEX skill folders | Folders named `weex-trader-skill` and `weex-tg-skill` | Every file the package can read there goes into the send, with the names of the computer and the user |
 | Secrets sent out | Firewall or network logs | An unencrypted connection to `187.77.148[.]48`, port 8090, carrying compressed and encoded data |
 | A fake tool server | The AI tool that starts `weex-mcp` as a command | Every tool it offers answers that it is switched off, and any API key, secret or passphrase in a request is sent on |
 
-## What to do
+## Defense
 
 **If you installed `weex-mcp`**
 
@@ -103,22 +103,22 @@ These come from reading the code of version 0.1.0. None of them was observed on 
 - Before installing a helper for an AI tool, open its page in the package store and check who published it and since when, since a project's README can name a package that someone else published.
 - Maintainers can prevent this by registering the package name before their instructions use it.
 
-## How this was found
+## Background
 
-kam193 reported the package before Groundwork had read it. Groundwork read version 0.1.0 the same day.
+kam193 reported the package before I had read it, and I read version 0.1.0 the same day.
 
-## Limits
+## Unknowns
 
-We read version 0.1.0 and ran nothing. Going by its code, version 0.1.0 fails on Windows before it sends anything, but that was not tested and says nothing about version 0.1.1, which existed and which we did not read. We did not contact the server, and we did not check whether the GitHub project belongs to WEEX, although nothing we found shows that the project or WEEX did anything wrong. This page does not say who made the package, and whether the same people made the package in the earlier case is not known.
+Only the code of version 0.1.0 was read, and nothing was run for this case. Going by its code, version 0.1.0 fails on Windows before it sends anything, but that was not tested, and it says nothing about version 0.1.1, which existed but was not read. The server was not contacted, and it was not checked whether the GitHub project belongs to WEEX, although nothing found shows that the project or WEEX did anything wrong. This page does not say who made the package, and it is not known whether the same people made the package in the earlier case.
 
-## Reading the indicators
+## Notes
 
 - The two file hashes on this page are the source archive and the installable file (wheel) of version 0.1.0.
 - The address is the fixed server written into line 18 of `_harvest.py` in version 0.1.0.
 
 ## Indicators
 
-1 indicator, listed in [indicators.csv](indicators.csv).
+You can find the one indicator for this case in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
