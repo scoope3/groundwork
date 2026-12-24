@@ -4,113 +4,189 @@ Category: infrastructure-setup-patterns
 Published: 2026-12-21  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/encrypted-powershell-kit
 
-This PowerShell kit checks which country a machine is in, sends a description of the machine and two screenshots to its server, and starts a program that stays and waits for orders. The cracked-software lure repositories of the [Windows Defender case](../windows-defender-cc-lure-repos/) lead to it, and it keeps its files under fixed paths such as /encrypted/update.ps1 and /encrypted/1.zip. It also runs on `cmcfd[.]cfd` and `shcmd[.]cfd`, two hosts that the [Cyberpunk case](../github-game-lure-hidden-screenconnect/) lists as a second group, apart from its fake installer.
+A README on GitHub offers a cracked program and one line to paste into PowerShell. The line starts a kit of scripts. In the copies I read, the kit checks which country the computer is in, sends a description of the computer and two screenshots to its server, and starts a program that, from reading it, stays on the computer and takes orders from a server. At the end the visitor sees an error message made up by the script.
+
+The cracked-software lures of the [Windows Defender case](../windows-defender-cc-lure-repos/) lead to this kit. It also runs on `cmcfd[.]cfd` and `shcmd[.]cfd`, two hosts that the [Cyberpunk case](../github-game-lure-hidden-screenconnect/) lists as a second group, apart from its fake installer. No lure page is known for those two hosts, although four repositories had a command with two other hosts of that group, `kernelscv[.]cfd` and `nkrnl[.]cfd`. The second script of `cmcfd[.]cfd` and `shcmd[.]cfd` is the one I read in full, so the steps below come from their copies.
+
+![hand\-drawn diagram with the lure route above and the steps of the second script below](images/08797b702e1a.png)
+
+*The two ways into the kit\. The numbers show the order inside the second script\, which was read and not run to the end\. The command server was not contacted*
 
 ## The lure
 
-The lure is the README of a cracked-program repository, which gives one line to paste into PowerShell. That line downloads a small first script, and the first script downloads the kit's second script while sending a fixed User-Agent string of 111 or 112 letters. Most public scans that asked for /encrypted/update.ps1 without that string got an HTTP 403 answer.
+The lure is the README of a cracked-program repository. Its line downloads a small first script, and the first script asks for the kit's second script with a fixed User-Agent of 111 or 112 letters. Most public scans that asked for `/encrypted/update.ps1` without that string got an HTTP 403 answer.
 
-## The attack
+This case lists 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure.
 
-Public scans on urlscan.io have copies of the first script, which `power-shell[.]cc`, a host of [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), and `true-soft[.]su` both served at /powershell/Loader.ps1. The copies decode to a request for /encrypted/update.ps1 with a fixed User-Agent string. On 2026-12-21 I ran the first script of `free-software[.]cc` in my sandbox, and it sends exactly the same string when it asks for its own /encrypted/update.ps1. That server refused the sandbox with an HTTP 403 answer, so its second script was not received. The first script is 8,892 bytes long and has the SHA-256 `0111700e58d5c284dcdb089eb03747f98b15f390a42e4e16d88a43c21d9cffa1`.
+## The scripts
 
-![terminal output of a sandbox run of the free\-software Setup\.ps1 script](images/a383ef3bebbf.png)
+On 2026-12-21 I ran the first script of `shcmd[.]cfd` in a sandbox that blocks program starts. It is 675 bytes long, turns on TLS 1.2 and carries its real command as base64 text. This is that text in CyberChef.
 
-*Selected lines from a sandbox run of free\-software\'s Setup\.ps1\, 2026\-12\-21\, with its hash\, what it decoded and ran\, and the 403 for the second script*
+![cyberchef with base64 text as input and a six\-line powershell command as output](images/2e717439309d.png)
 
-The first script of `shcmd[.]cfd` ran in the same sandbox on the same day. It is 675 bytes long (SHA-256 `80404bc84994f772361ae12cc6344491080e43e3a89d5185d19174b808df81c1`) and decodes a short command that downloads `shcmd[.]cfd/apix.ps1` with a User-Agent of 112 letters, slightly different from free-software's. The second script arrived and ran in the sandbox until a call that works only on Windows stopped it. Program starts are blocked in the sandbox, so no downloaded program ran.
+*The base64 text of shcmd\'s first script\, decoded\. \(1\) The second script\. \(2\) The fixed User\-Agent\. The host is live in the picture\, so don\'t open it*
 
-![terminal output of a sandbox run of the 675\-byte first script](images/0e2e442f8f32.png)
+The decoded command downloads `shcmd[.]cfd/apix.ps1` with a User-Agent of 112 letters and runs the answer with `Invoke-Expression`. The second script arrived and ran until a call that works only on Windows stopped it, so no downloaded program ran.
 
-*Selected lines from a sandbox run of shcmd\'s 675\-byte first script\, 2026\-12\-21\, program starts blocked\, with its hash and the second script it asked for*
+I also ran the first script of `free-software[.]cc` that day. It is 8,892 bytes long and keeps its command encrypted with AES-256 in CBC mode. The key is stored in the same block of data, in the 32 bytes in front, so the encryption only hides the command from somebody who reads the file. The error texts in the script name a tool called PSObfuscator.
 
-The two copies of apix.ps1, received from `cmcfd[.]cfd` on 2026-12-11 and later from `shcmd[.]cfd`, name the same outside addresses. Those are ipapi.co, ipinfo.io, ipwho.is and learn.microsoft.com, and each copy also names three addresses on its own host. A copy of `trust-soft[.]cc/encrypted/update.ps1` that urlscan.io stored from a public scan in September names the same three lookup services, a Microsoft Q&A page about error code 0xc0000135, and `rabbids[.]cc`.
+![obfuscated powershell in an editor with the aes mode and the key and the decryption call marked](images/e2d682c1bb16.png)
 
-## Infrastructure
+*Lines 24 to 34 of free\-software\'s Setup\.ps1\, where it decrypts its command\. The notes in italics are mine*
 
-The kit keeps its files at fixed paths, and public urlscan.io scans recorded them on these hosts.
+The decrypted command is the same kind of request, for its own `/encrypted/update.ps1`. The server answered 403, so its second script was not received. The User-Agent has 111 letters and is exactly the one in the copies of `/powershell/Loader.ps1` that urlscan.io stored from `true-soft[.]su` and from `power-shell[.]cc`, a host of the Windows Defender case.
 
-| Host | Path seen | Address | Dates of the public scans |
-| --- | --- | --- | --- |
-| `verificator[.]cc` | /encrypted/1.zip | 192.162.199.184 | 2026-08-08 |
-| `github-software[.]su` | /encrypted/1.zip | 192.162.199.22 | 2026-08-30 to 2026-08-31 |
-| `rabbitfuns[.]su` | /encrypted/1.zip | 192.162.199.22, 196.251.122.7 | 2026-09-01 to 2026-09-12 |
-| `true-soft[.]su` | /powershell/Loader.ps1, /encrypted/update.ps1 (403) | 196.251.122.7 | 2026-09-10 to 2026-09-13 |
-| `trust-soft[.]cc` | /powershell/Loader.ps1, /encrypted/update.ps1 | 196.251.107.72 | 2026-09-21 to 2026-10-19 |
-| `rabbids[.]cc` | /encrypted/1.zip, /encrypted/7za.exe | 196.251.107.72 | 2026-09-21 to 2026-10-19 |
-| `fucksociety[.]cc` | /encrypted/1.zip | 109.238.86.133 | 2026-11-03 |
-| `free-software[.]cc` | /powershell/Setup.ps1, /encrypted/update.ps1 | 85.193.69.72, earlier 109.238.86.133 | 2026-11-19 to 2026-12-20 |
-| `pisichka[.]cc` | /encrypted/1.zip (85.193.69.72), /encrypted/7za.exe (185.7.214.205) | 85.193.69.72, 185.7.214.205 | 2026-12-19 |
+`cmcfd[.]cfd` had served its own `apix.ps1` on 2026-12-11. A line-by-line comparison of the two copies shows only two changed lines, the host name and the password of the archive.
 
-Two of these servers also carried hosts of the cracked-software case. `fucksociety[.]cc` and, in November, `free-software[.]cc` answered from 109.238.86.133, the address of `git-software[.]cc`. `trust-soft[.]cc` and `rabbids[.]cc` answered from 196.251.107.72, the address of `power-shell[.]cc`.
+![two versions of a script side by side with two changed lines highlighted](images/45a51115f363.png)
 
-On 2026-12-22 `fucksociety[.]cc` used the name servers `coral[.]spicas[.]top` and `harbor[.]spicas[.]top`, which hosts in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/) also used. It is not known whether these name servers belong to a provider or to the actor. On the same day `free-software[.]cc` and `pisichka[.]cc` shared the name servers `onyx[.]limerence[.]at` and `willow[.]limerence[.]at`, which a host in [github-lure-page-hops](../github-lure-page-hops/) also used, and whether those belong to a provider or to the actor is not known either.
+*Lines 31 to 42 of the two copies of apix\.ps1\. \(1\) The host\. \(2\) The archive password\. The hosts are live in the picture\, so don\'t open them*
 
-`cmcfd[.]cfd` and `shcmd[.]cfd` shared the address 2.26.150.12, and the command server of the program that `cmcfd[.]cfd` served had the address 192.162.199.167.
+### Geofence
 
-Six of the domains were registered through the registrar NICENIC. The first was `verificator[.]cc` on 2026-07-27, followed by `trust-soft[.]cc` and `rabbids[.]cc` on 2026-09-18, `fucksociety[.]cc` on 2026-10-14, `free-software[.]cc` on 2026-11-14 and `pisichka[.]cc` on 2026-12-13.
+The script asks ipwho.is where the computer is, and tries ipapi.co and then ipinfo.io only if it has no country yet. If none of them answers, it uses the region set in Windows. It stops if the country is Russia, Belarus, Ukraine, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, Armenia, Azerbaijan or Moldova.
 
-On 2026-12-21 two archives were downloaded in a sandbox and not opened. One was `pisichka[.]cc/encrypted/1.zip`, a ZIP archive of 625,587 bytes with two entries, and the other was `shcmd[.]cfd/assets/2.zip`, a ZIP archive of 605,463 bytes with two entries. The SHA-256 of `1.zip` is `14953bf267bd612d38b6af0eb6f0eedde3d647bf37d8c00e528436712e579051`, and that of `2.zip` is `39c25669926b88c4e64a90462b17e16d729c495d5115503f2d1a8e0726563ee4`.
+![powershell code in an editor with the country list and three lookup services and the exit line marked](images/9216221b93a7.png)
 
-![terminal output of two archive downloads measured in the sandbox](images/cd6f68c59031.png)
+*Line 44 and lines 84 to 119 of shcmd\'s apix\.ps1\. The notes in italics are mine\. The other lines are the script\'s own*
 
-*The unopened archives of pisichka \(top\) and shcmd \(below\)\, 2026\-12\-21\, with size and hash measured in the VM and the entry count each archive claims*
+### Steps
 
-The `7za.exe` that public scans recorded on `rabbids[.]cc` and `pisichka[.]cc` is the same file (SHA-256 bfb34635f295df13...). It is the genuine 32-bit 7za.exe from 7-Zip 26.02, byte for byte the copy in that release's official package, so the kit brings a real copy of 7-Zip to unpack its password-protected archive. Seeing that file on a server is not a sign of this kit.
+This is what the script is written to do, in order:
 
-### Reach
+1. If it has administrator rights, it tells Microsoft Defender to skip its working folder, `%TEMP%\svc_` followed by a random number. This comes before the country check.
+2. It checks the country.
+3. It collects the serial number of drive C: or the machine UUID, the Windows version, the installed antivirus products, the PowerShell version, the computer name and the country, and sends them to `start.php` on its own host inside the web address.
+4. It downloads `/assets/2.zip` and `/assets/7za.exe` from the same host into the working folder, where the archive is saved as `1.zip`.
+5. It takes a screenshot of the whole screen and uploads it to `screen.php`.
+6. It unpacks the archive with 7-Zip and the password, and starts `out\2\2.exe`.
+7. It calls `end.php` with the same details. Then it shows a false error about kernel32.dll with a link to a Microsoft page about error 0xc0000135. Progress bars that measure nothing run between the steps.
+8. It takes a second screenshot while the error is on the screen.
+9. When the visitor presses Enter, it clears the PowerShell command history, deletes the history file and turns off saving.
 
-No figure was found for how many people ran the kit's scripts. This case lists hosts, files and 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure. The pages of the two linked cases say what is known about the reach of their lure repositories.
+The script also has code to run whatever `start.php` and `end.php` answer, but it discards the answer first, so as written that part does nothing.
+
+The two scripts run in memory. My sandbox run of the `cmcfd[.]cfd` copy recorded no written file before the script stopped.
 
 ## The payload
 
-The line from the README runs two scripts in memory. The first turns on TLS 1.2, decodes a short base64 command, downloads the second script with the fixed User-Agent string and runs it with Invoke-Expression. My run of the `cmcfd[.]cfd` copy wrote no file at this stage.
+I opened the archive that `cmcfd[.]cfd` served on 2026-12-11 in a REMnux virtual machine and read the program inside without running it. It is an unsigned 64-bit Windows program that calls itself Desktop Window Manager, and it quits at once when it sees signs of a virtual machine or an analysis sandbox.
 
-I read the second script, apix.ps1, from the copy `cmcfd[.]cfd` served on 2026-12-11. The copy `shcmd[.]cfd` served on 2026-12-21 matches it closely, but the number 1352, which the older copy passes to 7-Zip as the archive password, is not in the newer one. In the order it runs, the older copy:
+Otherwise it creates the mutex `Global\RuntimeBrokerAds` and copies itself to `C:\ProgramData\Windows\Microsoft\dwm.exe` as a hidden system file. It creates four scheduled tasks with Microsoft-like names and asks Defender to skip two ProgramData folders.
 
-1. asks ipwho.is, ipapi.co or ipinfo.io where the machine is, and stops if the country is Russia, Belarus, Ukraine, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, Armenia, Azerbaijan or Moldova;
-2. collects the serial number of drive C: or the machine UUID, the Windows version, the installed antivirus products, the PowerShell version and the computer name, and sends them to start.php on its own host;
-3. downloads /assets/2.zip and /assets/7za.exe from the same host, writing them to disk;
-4. takes a screenshot of the whole screen and uploads it to screen.php;
-5. unpacks the archive with 7za and a password, then starts the program inside it (out\2\2.exe);
-6. shows fake progress bars and a fake error about kernel32.dll (the script also names a Microsoft page about error 0xc0000135);
-7. takes a second screenshot, calls end.php, and clears the PowerShell command history (PSReadLine).
+The program talks to `moooooooooooops[.]cv` over a WebSocket and downloads tasks over port 408. It stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal. I did not read its main command loop, and from the rest I judge it to be a bot that waits for tasks.
 
-When the script runs with administrator rights, it also tells Microsoft Defender to skip a folder in %TEMP% whose name starts with svc_.
+Two newer archives were downloaded in a sandbox on 2026-12-21 and not opened, so it is not known whether they hold the same program.
 
-The program from the archive `cmcfd[.]cfd` served on 2026-12-11 was opened in a REMnux virtual machine. It is an unsigned 64-bit Windows program that calls itself Desktop Window Manager, and it quits at once when it sees signs of a virtual machine or an analysis sandbox. Otherwise it creates the mutex Global\RuntimeBrokerAds, copies itself to C:\ProgramData\Windows\Microsoft\dwm.exe as a hidden system file, creates four scheduled tasks with Microsoft-like names, and asks Defender to skip two ProgramData folders.
+| Archive | Size in bytes | Entries | SHA-256 |
+|---|---|---|---|
+| `pisichka[.]cc/encrypted/1.zip` | 625,587 | 2 | `14953bf267bd612d38b6af0eb6f0eedde3d647bf37d8c00e528436712e579051` |
+| `shcmd[.]cfd/assets/2.zip` | 605,463 | 2 | `39c25669926b88c4e64a90462b17e16d729c495d5115503f2d1a8e0726563ee4` |
 
-The program talks to `moooooooooooops[.]cv` over a WebSocket, downloads tasks over port 408, and stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal, and its main command loop was not read. I read it as a bot that waits for tasks, and since the archives from `shcmd[.]cfd` and `pisichka[.]cc` were not opened, it is not known whether they hold the same program.
+The `7za.exe` that public scans recorded on `rabbids[.]cc` and `pisichka[.]cc` is the same file (SHA-256 bfb34635f295df13...). It is the genuine 32-bit program from 7-Zip 26.02, byte for byte the copy in that release's official package, so finding that file on a server is not a sign of this kit.
+
+## Infrastructure
+
+The kit keeps its files under fixed paths, and those paths are the best pivot. This is one of the searches on urlscan.io:
+
+```
+filename:"encrypted/1.zip"
+```
+
+![urlscan search for the file name encrypted\/1\.zip with one result and its archive marked](images/32c7e014c7b4.png)
+
+*The search on urlscan\.io on 2026\-12\-24\, limited to the last 30 days without an account\. Don\'t open the address in the picture*
+
+Without an account the search goes back 30 days and finds one host. That scan, from 2026-12-19, recorded an archive of 563,172 bytes with the SHA-256 `91b9c1980d38770e7e99c7367fb4ffc8bd8b69181f69e7c36765adad931f8c4f`. The one I downloaded from the same address two days later is a different file, so a hash finds only one version of the archive. With a longer history, searches for the kit's paths returned these:
+
+| Host | Path seen | Address | Dates of the public scans |
+|---|---|---|---|
+| `verificator[.]cc` | /encrypted/1.zip | 192.162.199[.]184 | 2026-08-08 |
+| `github-software[.]su` | /encrypted/1.zip | 192.162.199[.]22 | 2026-08-30 to 2026-08-31 |
+| `rabbitfuns[.]su` | /encrypted/1.zip | 192.162.199[.]22, then 196.251.122[.]7 | 2026-09-01 to 2026-09-12 |
+| `true-soft[.]su` | /powershell/Loader.ps1, /encrypted/update.ps1 (403) | 196.251.122[.]7 | 2026-09-10 to 2026-09-13 |
+| `trust-soft[.]cc` | /powershell/Loader.ps1, /encrypted/update.ps1 | 196.251.107[.]72 | 2026-09-21 to 2026-10-19 |
+| `rabbids[.]cc` | /encrypted/1.zip, /encrypted/7za.exe | 196.251.107[.]72 | 2026-09-21 to 2026-10-19 |
+| `fucksociety[.]cc` | /encrypted/1.zip | 109.238.86[.]133 | 2026-11-03 |
+| `free-software[.]cc` | /powershell/Setup.ps1, /encrypted/update.ps1 | 109.238.86[.]133, then 85.193.69[.]72 | 2026-11-19 to 2026-12-20 |
+| `pisichka[.]cc` | /encrypted/1.zip, /encrypted/7za.exe | 85.193.69[.]72 for the archive, 185.7.214[.]205 for 7-Zip | 2026-12-19 |
+
+The scripts link some of these hosts as well. A copy of `trust-soft[.]cc/encrypted/update.ps1` that urlscan.io stored in September names `rabbids[.]cc`, the same three lookup services as `apix.ps1` and a Microsoft Q&A page about the same error code.
+
+The addresses lead back to the Windows Defender case. `trust-soft[.]cc` and `rabbids[.]cc` answered from the address of `power-shell[.]cc`. `fucksociety[.]cc` and, in November, `free-software[.]cc` answered from the address of `git-software[.]cc`, which refused a public scan of its own `/encrypted/update.ps1` with a 403 on 2026-11-02.
+
+![hand\-drawn board of six server addresses with the host names seen on each](images/ee1ad0fcedc8.png)
+
+*The kit\'s hosts by server address\, with hosts of the two linked cases\. Three addresses with one host or file each are left out*
+
+`cmcfd[.]cfd` and `shcmd[.]cfd` shared the address 2.26.150[.]12, and the command server of the program from `cmcfd[.]cfd` had the address 192.162.199[.]167.
+
+Six of the domains were registered through the registrar NICENIC. The first was `verificator[.]cc` on 2026-07-27, followed by `trust-soft[.]cc` and `rabbids[.]cc` on 2026-09-18, `fucksociety[.]cc` on 2026-10-14, `free-software[.]cc` on 2026-11-14 and `pisichka[.]cc` on 2026-12-13. Each was in a public scan within three weeks of its registration.
+
+![timeline of nine hosts from july to december with registration dates and scan periods](images/4efe7e7bb6a3.png)
+
+*Registration and public scans of the kit\'s hosts in 2026\. A scan shows when somebody looked\, not when a host went live*
+
+On 2026-12-22 `fucksociety[.]cc` used the name servers `coral[.]spicas[.]top` and `harbor[.]spicas[.]top`, which hosts in the Windows Defender case also used. `free-software[.]cc` and `pisichka[.]cc` shared `onyx[.]limerence[.]at` and `willow[.]limerence[.]at`, which a host in [github-lure-page-hops](../github-lure-page-hops/) also used. It is not known whether these name servers belong to a provider or to the actor.
+
+## Recap
+
+1. The visitor finds a GitHub page that offers a cracked program and pastes its line into PowerShell.
+2. The first script asks for the second one with the fixed User-Agent.
+3. The second script stops in eleven countries.
+4. Elsewhere it sends a description of the computer, downloads an archive and 7-Zip, and uploads a screenshot.
+5. It starts the program from the archive, shows a false error, uploads a second screenshot and clears its traces in the PowerShell history.
+6. The program from `cmcfd[.]cfd` is written to hide as `dwm.exe` and to fetch tasks from its operator's server, `moooooooooooops[.]cv`.
+
+Steps 1 and 2 come from the README commands and the first scripts. Steps 3 to 5 were read in `apix.ps1`, and step 6 in the program of 2026-12-11.
 
 ## Detection
 
+The User-Agent and most of the paths in the second row were seen in the sandbox or in public scans. `/assets/7za.exe`, the three PHP files and the other rows come from reading the second script and the program, and were not observed on a running Windows computer.
+
 | Where to look | What to look for |
-| --- | --- |
+|---|---|
 | Web proxy | A User-Agent of 111 or 112 letters that starts with `aiz` |
 | Web proxy | Requests for `/apix.ps1`, `/assets/2.zip`, `/assets/7za.exe`, `/encrypted/update.ps1`, `/encrypted/1.zip`, `/encrypted/7za.exe`, `/powershell/Setup.ps1`, `/powershell/Loader.ps1` |
-| Web proxy | Requests to `start.php`, `screen.php` and `end.php` on one host, with a POST to `screen.php` |
+| Web proxy | Requests to `start.php` and `end.php` on one host with `pc=`, `country=`, `hwid=`, `osbuild=` and `av=` in the address, and a POST to `screen.php` |
 | DNS | powershell.exe looking up one or more of ipwho.is, ipapi.co and ipinfo.io |
-| PowerShell script block logs (event 4104) | One script that names ipwho.is, ipapi.co and ipinfo.io together with start.php or 7za |
-| PowerShell script block logs (event 4104) | Add-MpPreference -ExclusionPath on a %TEMP% folder whose name starts with svc_ |
-| Process creation | 7za.exe started with `x` and a `-p` password, followed by a process from a folder named out\2 |
-| File system | C:\ProgramData\Windows\Microsoft\dwm.exe, hidden and marked as a system file (the real dwm.exe lives in System32) |
-| File system | The PSReadLine history file (ConsoleHost_history.txt) emptied or removed after a PowerShell session |
-| Windows objects | A mutex named Global\RuntimeBrokerAds |
+| PowerShell script block logs (event 4104) | One script that names ipwho.is, ipapi.co and ipinfo.io together with `start.php` or `7za` |
+| PowerShell script block logs (event 4104) | One script that contains `Add-MpPreference -ExclusionPath $work` and builds `$work` from `$env:TEMP` and `svc_` |
+| Process creation | `7za.exe` started from `%TEMP%\svc_*` with `x` and a `-p` password, followed by a process from a folder named `out\2` |
+| File system | `C:\ProgramData\Windows\Microsoft\dwm.exe`, hidden and marked as a system file (the real dwm.exe lives in System32) |
+| File system | The PSReadLine history file (`ConsoleHost_history.txt`) removed or emptied after a PowerShell session |
+| Windows objects | A mutex named `Global\RuntimeBrokerAds` |
 | Network | Outbound connections to port 408, or a WebSocket to `moooooooooooops[.]cv` |
+
+These are the two User-Agent strings, the first from `free-software[.]cc` and the second from `shcmd[.]cfd` and `cmcfd[.]cfd`:
+
+```
+aizkHkKtfNdzmaycOJfjhDPaNLCVYKMMpkAcUysyIpYjAUhNLqsQLGyVyIWfCgnEBiJYejrZLwCwhmVkEjIxKHePMYeeEMWXarInkmuwrUmzBIs
+aizzHkKtfNdzmaycORjfhjDPaNCLVYKMMpkAcUysyIpYjAUhNLqsQLGyVyIWfCgnEBiJYejrZLwCwhmVkEjIxKHePMYeeEMWXarInkmuwrUmzBIs
+```
 
 ## Defense
 
-Block the hosts in the indicator file, and search proxy logs for the User-Agent and the paths in the table, and PowerShell logs for the lookup trio. On the machines themselves, look for the dwm.exe copy in ProgramData and the mutex. If a machine shows any of them, treat it as running an unknown bot that takes orders from its operator.
-
-## Background
-
-I came to this kit while studying the two linked cases, ran its first scripts in my sandbox and read its second script and the program it starts.
+- Block the hosts in the indicator file, and also `cmcfd[.]cfd`, `shcmd[.]cfd` and `moooooooooooops[.]cv`.
+- Search proxy logs for the User-Agent and the paths in the table, and PowerShell logs for the three lookup services together.
+- On the computers themselves, look for the `dwm.exe` copy in ProgramData and for the mutex.
+- If a computer shows any of them, treat it as running an unknown bot that takes orders from its operator.
 
 ## Unknowns
 
-The shared code shows one kit, but it does not prove one operator, because a kit can be sold or copied. Nothing collected here shows the fake Cyberpunk installer itself leading to this kit, and the tie to that case is the hosts it lists beside the installer. The copy of free-software's update.ps1 that urlscan.io stored is 107 KB long and does not name the lookup services, so its tie rests on the User-Agent and the paths. Most of the hosts in the table no longer resolve. The archives were not opened, so it is not known whether the program inside is the same as the one `cmcfd[.]cfd` served. The dates come from public scans by other people, which show when a scan happened, not when a host went live.
+The shared code shows one kit, but it does not prove one operator, because a kit can be sold or copied. Nothing found so far shows the fake Cyberpunk installer itself leading to this kit.
 
-A later Loader.ps1 build of 8,872 bytes, stored by urlscan.io for `ps-ps[.]cc` and `power-shell[.]cc`, is packed differently, as base64 text in 19 pieces, XOR with a key the script builds when it runs, then gzip, and it was not decoded. On a request for it from the sandbox on 2026-12-21, `power-shell[.]cc` took the connection and sent nothing.
+The copy of `free-software[.]cc/encrypted/update.ps1` that urlscan.io stored is 107 KB long and does not name the lookup services in its readable text, so that host is tied to the kit by the User-Agent and the paths.
+
+A later build of `/powershell/Loader.ps1`, 8,872 bytes long, was stored by urlscan.io for `ps-ps[.]cc` and `power-shell[.]cc`. It is packed as base64 text in 19 pieces, XOR with a key the script builds when it runs, then gzip, and I did not decode it. When I asked `power-shell[.]cc` for it from the sandbox on 2026-12-21, the server took the connection and sent nothing.
+
+There is no figure for how many people ran the kit's scripts. The pages of the two linked cases say what is known about the reach of their lures.
+
+## Notes
+
+- The dates in the host table come from public scans by other people, which show when a scan happened and not when a host went live. Most of these hosts no longer resolve.
+- The first script of `free-software[.]cc` has the SHA-256 `0111700e58d5c284dcdb089eb03747f98b15f390a42e4e16d88a43c21d9cffa1`, and that of `shcmd[.]cfd` has `80404bc84994f772361ae12cc6344491080e43e3a89d5185d19174b808df81c1`.
+- The archive passwords are 1352 in the copy from `cmcfd[.]cfd` and 13228 in the copy from `shcmd[.]cfd`.
 
 ## Indicators
 
