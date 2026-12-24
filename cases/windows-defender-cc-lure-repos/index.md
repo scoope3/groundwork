@@ -114,7 +114,7 @@ I think the first build is probably a newer build of REVSTEALER, the stealer tha
 
 Elastic explains the marker as a watermark on raw payloads that discourages passing around unprotected copies and never triggers in packed builds. My sample is packed and doesn't end in the marker, so the static read infers that no window appeared in the sandbox run. That would fit if this is the same family, but the purpose is unconfirmed for my sample. Elastic's public YARA file didn't match the unpacked image or the packed file either. Four of its five rules are written for REVSTEALER's add-on modules, and the report on the read says the miss neither confirms nor excludes the family.
 
-### Files
+### Samples
 
 | File | What it is | Size in bytes | sha256 |
 |---|---|---|---|

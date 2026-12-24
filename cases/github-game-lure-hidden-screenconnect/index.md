@@ -34,23 +34,19 @@ This is the command:
 
 I ran the first script once in a sandbox that logs any attempt to start another program and doesn't carry it out. The first script is 653 bytes long, downloads a second script from the same host, saves it and tries to start it.
 
+![code editor with the first script and red bars on the lines that download\, save and start the second script](images/fa4c05121924.png)
+
+*The whole first script in a code editor\, address defanged\. The red bars and the notes at the ends of the lines are added*
+
 I read the second script without running it. It is more than 3,000 lines long. If it doesn't have administrator rights, it copies itself to a temporary folder and starts again, and it keeps asking after every refusal. Then it downloads an installer from another host, `sc[.]cmcfd[.]us`, and runs it without a window.
-
-![terminal output of six script lines with the installer address and the silent option marked](images/3d1f995958a1.png)
-
-*Selected lines of the second script\, address defanged\. \(1\) The host of the installer\. \(2\) The option for an installation without any window*
 
 Once its own client is installed, the script looks for other ScreenConnect clients and uninstalls them. It knows its own by a fixed code, `85bd2f1a18c85ac2`. A company's own support client would be removed too.
 
-![terminal output of eight script lines with the kept client code and the removal list marked](images/88c2adfcceae.png)
-
-*Selected lines of the second script\. \(1\) The code of its own client\. \(2\) Clients on neither its keep list nor its leave list are marked for removal*
-
 Next it sets `SystemComponent` to 1 on its client's uninstall entry. Windows leaves entries with that value out of the list of installed programs, so somebody who looks there won't see it.
 
-![terminal output of six script lines with the registry value systemcomponent marked](images/f4ca033bbdb5.png)
+![terminal output of three groups of script lines with the silent option\, the removal list and systemcomponent marked](images/5a5c8f7a74d0.png)
 
-*Selected lines of the second script\, with the registry value that keeps its client off the list of installed programs*
+*Three recorded outputs joined\, grey lines and marks added\. \(1\) Install without a window\. \(2\) Mark another client for removal\. \(3\) Hide its own entry*
 
 The script leaves antivirus and firewall settings alone, and the client's own service is the only way it starts with Windows.
 
@@ -60,15 +56,15 @@ I unpacked the installer on an analysis machine and did not run it. Inside is a 
 
 The client is preset to call `relay[.]cmcfd[.]us` on port 8041 and to accept a connection when nobody is at the computer.
 
-![terminal output of the client launch parameters with server and port marked](images/75daa91c68fd.png)
+![cyberchef parse uri recipe with the launch parameters as input and the server and port marked in the output](images/dd50db40cf98.png)
 
-*The installer\'s settings\, address defanged and key left out\, with the server and the port marked*
+*The installer\'s settings\, retyped from the recorded output and split in CyberChef\. Address defanged\, key left out\, red box added*
 
 The icon near the clock, the messages on connecting and the banner that says the computer is being controlled are switched off, although the program's own defaults have them on.
 
-![terminal output of fifteen client settings that are all false with three groups marked](images/939f42fd3fb7.png)
+![table of client settings that are all false with the banner\, balloon messages and tray icon rows in red](images/d80503a9eb76.png)
 
-*The client\'s settings\. \(1\) The banner that says the computer is being controlled\. \(2\) The balloon messages\. \(3\) The icon near the clock*
+*The 15 recorded lines of the client\'s settings\, retyped as a table\. An empty cell means no recorded line\. Red rows and descriptions are added*
 
 The client runs as a Windows service named `ScreenConnect Client (85bd2f1a18c85ac2)`. It starts with Windows, restarts after its first two failures and also loads in Safe Mode with Networking. The installer includes the standard parts for the Windows sign-in screen, and nothing found shows that they are used here to capture passwords.
 
@@ -90,13 +86,17 @@ filename:"assets/2.zip"
 
 On 2026-12-11 the same search, with a longer history, returned scans from 2026-10-18 to 2026-11-30 of six domains and the bare address, all at `2.26.150[.]12`. With `cmcfd[.]cfd`, `csrwin[.]cfd` and `shcmd[.]cfd`, which are tied to the group through their scripts, at least nine domains have used that address. They were registered through one company, Global Domain Group LLC, between 2026-09-11 and 2026-11-30, and on 2026-12-11 the registry had put at least five of them on hold.
 
-![hand\-drawn board of two groups of hosts with their addresses and registration dates](images/24140c7eec0d.png)
+![timeline of six domains and one address with registration dates and the days of public scans in 2026](images/6a0587a83da4.png)
 
-*The two groups of hosts side by side\. The dates are the registration dates in 2026*
+*Drawn from the scans found on 2026\-12\-11 and the registration records\. Days without a scan do not show that a host was offline*
 
 The archives of `gitrm[.]sbs`, `gitview[.]sbs`, `viewgit[.]sbs`, `gitsl[.]xyz`, `kernelscv[.]cfd`, `nkrnl[.]cfd` and `shcmd[.]cfd` were not analysed, and requests to the first six on 2026-12-12 got no file. On 2026-12-23 four repositories, one of them a fork, had a README command with `kernelscv[.]cfd` or `nkrnl[.]cfd`. The scripts of `cmcfd[.]cfd` and `shcmd[.]cfd` are described on the page about the [encrypted PowerShell kit](../encrypted-powershell-kit/).
 
 Nothing I found shows that the same people run both groups. `cmcfd[.]cfd` has nearly the same name as the ScreenConnect domains, was registered one day before them and answered the same `?t=setup` request, but its registrar, hosting and code are different.
+
+![hand\-drawn board of two groups of hosts with their addresses and registration dates](images/24140c7eec0d.png)
+
+*The two groups of hosts side by side\. The dates are the registration dates in 2026*
 
 ## Recap
 
