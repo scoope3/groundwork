@@ -60,7 +60,7 @@ The `7za.exe` that public scans recorded on `rabbids[.]cc` and `pisichka[.]cc` i
 
 ### Reach
 
-No figure was found for how many people ran the kit's scripts. This case lists only hosts and files, and the pages of the two linked cases say what is known about the reach of their lure repositories.
+No figure was found for how many people ran the kit's scripts. This case lists hosts, files and 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure. The pages of the two linked cases say what is known about the reach of their lure repositories.
 
 ## The payload
 
@@ -114,10 +114,11 @@ A later Loader.ps1 build of 8,872 bytes, stored by urlscan.io for `ps-ps[.]cc` a
 
 ## Indicators
 
-You can find all 9 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 35 indicators for this case in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
+| lure repository | 26 |
 | next-stage archive host | 6 |
 | loader script host | 2 |
 | next-stage host | 1 |

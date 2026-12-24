@@ -52,7 +52,7 @@ The macOS route runs through a `telegra.ph` page and a script on `toolset17[.]to
 
 The hosts `activation-suite[.]xyz`, `unlock-tool[.]cc`, `activation-gateway[.]com` and `activation-gateway[.]cc` were all registered between 2026-10-30 and 2026-11-26. On 2026-12-11 only `activation-gateway[.]com` among them still answered with an address, `150.241.66[.]246`, and by 2026-12-22 the other three were on hold.
 
-Three more download hosts appeared in December 2026. By 2026-12-23 there were 3,101 recorded repositories that open a page on one of them, 1,469 for `verify-node[.]cc`, 1,090 for `verify-unlock[.]cc` and 542 for `bot-protect[.]cc`. The repositories belong to 3,100 accounts and were created between 2026-05-25 and 2026-12-23. It is not known whether those accounts were made for this or taken from other people, and not every site was checked to be online. All three names were registered through NameSilo, `verify-unlock[.]cc` on 2026-12-15 and the other two on 2026-12-09.
+Three more download hosts appeared in December 2026. By 2026-12-24 there were 3,750 recorded repositories that open a page on one of them, 1,997 for `verify-node[.]cc`, 1,175 for `verify-unlock[.]cc` and 578 for `bot-protect[.]cc`. The repositories belong to 3,736 accounts and were created between 2023-05-09 and 2026-12-23. At least 20 of them are forks, whose owners may only have copied a lure. The count is not complete, because the search reached only part of the repositories without stars. It is not known whether those accounts were made for this or taken from other people, and not every site was checked to be online. All three names were registered through NameSilo, `verify-unlock[.]cc` on 2026-12-15 and the other two on 2026-12-09.
 
 The sites carry an encoded screen that asks you to copy a PowerShell command, and the pages on all three hosts ask you to verify before a command is unlocked. `verify-unlock[.]cc` and `verify-node[.]cc` answered from the same server address with the same human check, and public scan records show both names on `57.129.159[.]50` and on `51.161.177[.]225`. The page on `bot-protect[.]cc` was behind an anti-bot check, and its template and its server, `185.7.214[.]205`, differ from those of the other two. Other sites may use any of these three addresses too. On 2026-12-22 `bot-protect[.]cc` used the name servers `onyx[.]limerence[.]at` and `willow[.]limerence[.]at`, which hosts in [encrypted-powershell-kit](../encrypted-powershell-kit/) also used, and whether these name servers belong to a provider or to the actor is not known.
 
@@ -116,11 +116,11 @@ Nothing was installed or run for this case, and the ZIP file was not unpacked. T
 
 ## Indicators
 
-You can find all 3141 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 3790 indicators for this case in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 3115 |
+| lure repository | 3764 |
 | lure repository owner address (may belong to a victim) | 10 |
 | lure page download host | 8 |
 | host with the same page | 4 |

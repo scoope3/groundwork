@@ -135,7 +135,7 @@ A sibling build from the same download host was analysed first by Ethan Kawley (
 
 ### Delivery hosts
 
-Each command lure names a delivery host, and some also carry a macOS command for a second host, appget29[.]tools in three quickrun31[.]cc lures and pkgload2[.]tools in lures for pkgsetup[.]cc. The table shows the hosts as of 2026-11-30, and more than 400 lure repositories are listed in this case's indicator file.
+Each command lure names a delivery host, and some also carry a macOS command for a second host, appget29[.]tools in at least five quickrun31[.]cc lures and pkgload2[.]tools in lures for pkgsetup[.]cc. The table shows the hosts as of 2026-11-30, and about 600 lure repositories are listed in this case's indicator file. Of those added on 2026-12-24, 78 are forks, whose owners may only have copied a lure.
 
 The earliest date is the first commit where it is known and the last push otherwise. For monolit[.]sbs it is the first lure content in repositories that name it now, because some of them named powershell[.]lat until 2026-11-11. The online column gives how many of a host's repositories were online when last checked, out of those whose status is known. The last column says whether a copy of the loader script was retrieved. Some of the repositories the table counts are not in `indicators.csv`.
 
@@ -155,7 +155,7 @@ The earliest date is the first commit where it is known and the last push otherw
 | toolget2[.]lol | 1 | 2026-11-03 | 1 of 1 | no |
 | appget29[.]tools | 0 | - | not known | no |
 
-appget29[.]tools appears only as the second, macOS command in three quickrun31[.]cc lures.
+appget29[.]tools appears only as the second, macOS command in at least five quickrun31[.]cc lures.
 
 The script at pkgload2[.]tools was retrieved once, and it is written to download an archive from the same host. That archive was not retrieved, so what it installs is not known. A lure README created on 2026-11-26 names fastpkg64[.]cc in its paste command, and nothing was retrieved from that host.
 
@@ -209,9 +209,9 @@ The domain trust-soft[.]cc has the same role in the list. A public urlscan.io sc
 
 ### GitHub accounts
 
-Most lure repositories sit on GitHub accounts that were created in batches in June, August and September 2026. Each of those accounts got one placeholder repository and was then left alone. From 2026-10-01 at the latest those accounts began carrying the lure README, either in the placeholder itself or in a second repository beside it.
+Most of the lure repositories recorded before 2026-12-24 sit on GitHub accounts that were created in batches in June, August and September 2026. Each of those accounts got one placeholder repository and was then left alone. From 2026-10-01 at the latest those accounts began carrying the lure README, either in the placeholder itself or in a second repository beside it.
 
-The owners of the windows-defender[.]cc lures were all created on one day in June 2026. The owners of a group of quickrun31[.]cc lures are newer and were all created on one day in November 2026.
+The owners of the windows-defender[.]cc lures recorded before 2026-12-24 were all created on one day in June 2026. The owners of a group of quickrun31[.]cc lures are newer and were all created on one day in November 2026.
 
 ![the repositories tab of a lure repo owner with a red box around the lure repo and an older repo below it](images/7bd7d31c4a40.png)
 
@@ -280,7 +280,7 @@ The loader's comments are in Russian, and that is not reliable evidence of who w
 ## Notes
 
 - The `lure_delivery_domain`, `next_stage_host` and `stealer_c2` rows are hosts, and six delivery hosts (`windows-defender[.]cc`, `power-shell[.]cc`, `powershell[.]lat`, `ps-ps[.]cc`, `git-software[.]cc`, `fastpkg64[.]cc`) come from README text, and their scripts were never retrieved. The power-shell[.]cc command went to Triage on 2026-11-20 and the host returned nothing. `bloodcheats[.]biz` was linked outside a command, and while its front page with Download buttons loaded, no archive or program file was requested, and nothing was retrieved from it.
-- The `lure_repo` rows are the GitHub repositories carrying the lure. The online column of the table under Delivery hosts gives their last known status as of 2026-11-30, and `indicators.csv` has the current one. They are evidence and a takedown list, and they say nothing about who owns the accounts.
+- The `lure_repo` rows are the GitHub repositories carrying the lure. The online column of the table under Delivery hosts gives their last known status as of 2026-11-30, and `indicators.csv` has the latest one for every row that was checked again since. They are evidence and a takedown list, and they say nothing about who owns the accounts.
 - The `lure_commit_author` rows give the author address on the earliest commit that added the lure command. If the account was taken over, the address belongs to the victim. These rows do not show who runs the lures and they are not a list of malicious senders.
 - The `dead_drop` and `resolver_contract` rows are a page on a public publishing service and a contract on a public blockchain. Block the specific page or watch for the specific call, and leave the services themselves open.
 - The `deployer_wallet` row has kit scope, and the wallet may belong to one operator or to a service used by many.
@@ -289,11 +289,11 @@ The loader's comments are in Russian, and that is not reliable evidence of who w
 
 ## Indicators
 
-You can find all 808 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 949 indicators for this case in [indicators.csv](indicators.csv).
 
 | Role | Count |
 | --- | --- |
-| lure repository | 458 |
+| lure repository | 599 |
 | lure commit author address (may belong to a victim) | 226 |
 | lure repository owner address (may belong to a victim) | 91 |
 | delivery host | 13 |
