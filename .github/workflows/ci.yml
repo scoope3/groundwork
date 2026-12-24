@@ -1,10 +1,14 @@
 name: ci
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   checks:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
       - name: nothing but publications in this repository
         run: |
           test ! -d src && test ! -f pyproject.toml || { echo "engine code does not belong here"; exit 1; }
