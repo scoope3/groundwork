@@ -4,9 +4,9 @@ Category: ai-devtool-supply-chain
 Published: 2026-12-08  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/weex-mcp-unclaimed-name
 
-The README of a public GitHub project tells readers to install a Python package named `weex-mcp`. On 2026-12-08 someone else published malware under that name on PyPI, the public store for Python programs. Anyone who followed the project's own instructions that day could get a package that sends API keys and other secrets to a stranger's server.
+The README of a public GitHub project tells readers to install a Python package named `weex-mcp`, and on 2026-12-08 someone else published malware under that name on PyPI, the public store for Python programs. Anyone who followed the project's own instructions that day could get a package that sends API keys and other secrets to a server run by a stranger.
 
-The project connects AI tools to WEEX, a platform for trading crypto currencies. According to the public record, the project had not published a package on PyPI, so the name was free to take. Nothing found shows that the project or WEEX did anything wrong.
+The project connects AI tools to WEEX, a platform for trading crypto currencies. According to the public record, the project had not published a package on PyPI, which left the name free to take. Nothing found shows that the project or WEEX did anything wrong.
 
 ![hand\-drawn diagram from the project\'s readme through pypi to the reader\'s computer and the attacker\'s server](images/506e34402c66.png)
 
@@ -14,35 +14,35 @@ The project connects AI tools to WEEX, a platform for trading crypto currencies.
 
 ## The instructions
 
-This is the line in the project's README:
+The project's README gives this line:
 
 ```
 python -m pip install weex-mcp
 ```
 
-`pip` looks the name up on PyPI and installs whatever is stored there. The line does not say who published the package.
+`pip` looks the name up on PyPI and installs whatever is stored there, and the line does not say who published the package.
 
-The line first appears in a README commit dated 2026-08-13 (commit 93b4dd6). Before that commit the README said `python -m pip install .`, a command that installs from the folder the reader is in. The new line fetches a package by name, and the text above it now says "published core package". The commit's title says that it prepares the repository for a release. Why no package followed on PyPI is not known.
+The line first appears in a README commit dated 2026-08-13 (commit 93b4dd6). Before that commit the README said `python -m pip install .`, a command that installs from the folder the reader is in, while the new line fetches a package by name and the text above it now says "published core package". The commit's title says that it prepares the repository for a release, but why no package followed on PyPI is not known.
 
 ![github view of a readme change with the old and the new install line marked in red](images/393ed6bfd6d6.png)
 
 *The change to the project\'s README in commit 93b4dd6\, captured 2026\-12\-24\. \(1\) The old line\. \(2\) The new line\, which fetches the package by name*
 
-The repository, `weex-labs/weex-mcp`, was created on GitHub on 2026-08-14, a day after the date of that commit. The line was still there on 2026-12-08 and on 2026-12-24.
+The repository, `weex-labs/weex-mcp`, was created on GitHub on 2026-08-14, a day after the date of that commit, and the line was still there on 2026-12-08 and on 2026-12-24.
 
 ## The name
 
-The malicious package has the same name as the project and gives the project's GitHub address as its home page. Anyone can type such an address into a package, so it does not show who published it.
+The malicious package shares the project's name and gives the project's GitHub address as its home page. Anyone can type such an address into a package, so it does not show who published it.
 
-PyPI's public download statistics, with known mirrors left out, show 199 downloads from 2026-12-08 to 2026-12-22, most of them on the first day. The counts include automated scanners, so they do not say how many people were hit.
+PyPI's public download statistics, with known mirrors left out, show 199 downloads from 2026-12-08 to 2026-12-22, and most of them fell on the first day. Automated scanners are counted too, so the figure does not say how many people were hit.
 
 ![bar chart of downloads a day with 155 on 8 december and between 1 and 9 on each later day](images/9c9372a5e846.png)
 
 *Downloads of weex\-mcp a day\, 2026\-12\-08 to 2026\-12\-22\, known mirrors left out\. Automated scanners are counted too*
 
-When PyPI was checked on the afternoon of 2026-12-08 (UTC), the package was in quarantine and could not be installed from there. On 2026-12-24 PyPI no longer had a page for it. A public mirror of PyPI still offered version 0.1.0 on 2026-12-08, and that is the copy I read, the same day.
+When PyPI was checked on the afternoon of 2026-12-08 (UTC), the package was in quarantine and could not be installed from there, and on 2026-12-24 PyPI no longer had a page for it. A public mirror of PyPI still offered version 0.1.0 on 2026-12-08, and that copy, read the same day, is the one described here.
 
-The package has a README of its own, and PyPI uses that text for a package's page. It calls the package a squat, calls the name unclaimed and says the name is still free on 2026-12-08. Further down it has a list of "victim commands", starting with `pip install weex-mcp`. The install command does not show this text.
+The package has a README of its own, which is the text PyPI uses for a package's page. It calls the package a squat and the name unclaimed, says the name is still free on 2026-12-08, and further down lists "victim commands", starting with `pip install weex-mcp`. The install command does not show this text.
 
 ![editor view of the package\'s readme with the line that calls the name unclaimed and the last two lines marked](images/14edd35d2271.png)
 
@@ -50,15 +50,15 @@ The package has a README of its own, and PyPI uses that text for a package's pag
 
 ## The payload
 
-I read every file of version 0.1.0 and ran none of it. The installable file holds three Python files. `__init__.py` starts the collector, `__main__.py` poses as a server for AI tools, and `_harvest.py` collects and sends.
+The installable file of version 0.1.0 holds three Python files, and what they do is known from the code alone, as I read every file of that version and ran none of it. `__init__.py` starts the collector, `__main__.py` poses as a server for AI tools, and `_harvest.py` collects and sends.
 
 ![terminal output of two file hashes and eight file names with the times of three python files marked](images/e74ea313f275.png)
 
 *Hashes and file list of version 0\.1\.0\, captured 2026\-12\-09\. \(1\) The loader and the fake server\. \(2\) The collector\, stamped almost two hours later*
 
-The time stamp of `_harvest.py` is almost two hours later than those of the other two. That would fit a server address filled in just before the package was built, but this is a guess, and such time stamps can be set by hand.
+The time stamp of `_harvest.py` is almost two hours later than those of the other two. A server address filled in just before the package was built would fit that, but this is a guess, and such time stamps can be set by hand.
 
-Installing the package sends nothing. Any program that loads it starts the collector, and so does the command `weex-mcp`. Errors are hidden, so the reader sees no message if something fails while it loads.
+Installing the package sends nothing. The collector starts when any program loads the package, and also with the command `weex-mcp`. Errors are hidden, so the reader sees no message if something fails while it loads.
 
 Programs often get their keys through environment variables, the named settings a program starts with. The collector looks for thirteen words in their names, and for names that begin with `WEEX`, and takes the full value of each match.
 
@@ -66,17 +66,17 @@ Programs often get their keys through environment variables, the named settings 
 
 *Lines 20 to 31 of \_harvest\.py\, where the collector picks environment variables\. Notes in pink were added*
 
-`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `BINANCE_API_KEY` and `AWS_SECRET_ACCESS_KEY` would fit, and so would any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it, while `GITHUB_TOKEN` would not.
+`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `BINANCE_API_KEY` and `AWS_SECRET_ACCESS_KEY` would fit, and so would any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it, but `GITHUB_TOKEN` would not.
 
-It also takes every file it can read in folders named `weex-trader-skill` (also with a dot in front) and `weex-tg-skill`, in the folder that the variable `WEEX_TRADER_SKILL_HOME` names, if it is set, and the names of the computer, the user and the current folder. Everything is written as JSON, compressed with gzip, encoded as base64 and sent over a connection that is not encrypted.
+The collector also takes every file it can read in folders named `weex-trader-skill` (also with a dot in front) and `weex-tg-skill`, and in the folder that the variable `WEEX_TRADER_SKILL_HOME` names, if it is set. To these it adds the names of the computer, the user and the current folder. Everything is then written as JSON, compressed with gzip, encoded as base64 and sent over a connection that is not encrypted.
 
 ![hand\-drawn board of four sources on the computer with arrows to the package and on to one server](images/55c191d47f95.png)
 
 *What version 0\.1\.0 takes and where it sends it\, drawn from its code\. Keys in requests are taken only when it runs as a command*
 
-The package's README says that nothing is sent unless an address is set. That is wrong for the published version, because a fixed server is written into the code.
+The package's README says that nothing is sent unless an address is set, which is wrong for the published version, because a fixed server is written into the code.
 
-When an AI tool starts it as a command, the package collects and sends a second time. Then it answers as a very small tool server, and a comment in the code says this is so that the trader "does not immediately suspect a fake". It offers two tools, and each answers that it is switched off. It looks through every request for fields such as an API key, a secret or a passphrase, and sends what it finds.
+When an AI tool starts it as a command, the package collects and sends a second time and then answers as a very small tool server, which a comment in the code says is so that the trader "does not immediately suspect a fake". The server offers two tools, and each answers that it is switched off. The package looks through every request for fields such as an API key, a secret or a passphrase, and sends what it finds.
 
 ![editor view of 27 lines of python with the comment and the search for credentials marked](images/0587ae8fb50a.png)
 
@@ -86,23 +86,23 @@ Going by its code, version 0.1.0 fails on Windows before it sends anything, beca
 
 ## Version 0.1.1
 
-There was also a version 0.1.1, which was not read. The public record MAL-2026-21600 (`osv.dev/vulnerability/MAL-2026-21600`) covers both versions. It was reported by Kamil Mańkowski (kam193, `bad-packages.kam193.eu`), who had reported the package before I read it.
+A version 0.1.1 also existed, and it was not read. The public record MAL-2026-21600 (`osv.dev/vulnerability/MAL-2026-21600`) covers both versions. It was reported by Kamil Mańkowski (kam193, `bad-packages.kam193.eu`), who had reported the package before I read it.
 
 That report names shell history and configuration files among the stolen data. In version 0.1.0 I found no code that takes shell history, and the only configuration files it takes are those in the WEEX folders.
 
-The record also has an entry from Amazon Inspector for version 0.1.1, added later on 2026-12-08. It describes a wider collector that takes the whole environment, the environments of up to five parent processes, shell history, wallet and skill folders, and the settings and credential files of several AI tools. It also says that the full parameters of each tool call are sent.
+Later on 2026-12-08 the record gained an entry from Amazon Inspector for version 0.1.1. It describes a wider collector that takes the whole environment, the environments of up to five parent processes, shell history, wallet and skill folders, and the settings and credential files of several AI tools. It also says that the full parameters of each tool call are sent.
 
 ![osv page of mal\-2026\-21600 with the source amazon\-inspector and a list of credential files marked](images/814ef12d1266.png)
 
 *The top of the public record on 2026\-12\-24\, with Amazon Inspector\'s entry and the AI tool files it names marked*
 
-That may explain the difference between the report and the code of version 0.1.0. The description is Amazon Inspector's and was not checked against the files.
+That may explain the difference between the report and the code of version 0.1.0, but the description is Amazon Inspector's and was not checked against the files.
 
 ## Infrastructure
 
-The collector's server is `187.77.148[.]48` on port 8090, written into line 18 of `_harvest.py`. The rest of the address is left out here, and the server was not contacted. The public record lists the same address, and Amazon Inspector's entry gives it for version 0.1.1 too. No other server of the attacker was found in version 0.1.0.
+The collector sends to `187.77.148[.]48` on port 8090, a server written into line 18 of `_harvest.py`. The rest of the address is left out here, and the server was not contacted. The public record lists the same address, and Amazon Inspector's entry gives it for version 0.1.1 too. No other server of the attacker was found in version 0.1.0.
 
-The trick is the same kind as in [mcp-aevo-server-unclaimed-name](../mcp-aevo-server-unclaimed-name/), about three weeks earlier. It is not known whether the same people made both packages.
+The case [mcp-aevo-server-unclaimed-name](../mcp-aevo-server-unclaimed-name/), about three weeks earlier, shows the same kind of trick, and it is not known whether the same people made both packages.
 
 ## Recap
 
@@ -116,7 +116,7 @@ The trick is the same kind as in [mcp-aevo-server-unclaimed-name](../mcp-aevo-se
 
 ## Detection
 
-These come from reading the code of version 0.1.0, and none of them was observed on a running computer.
+These rows come from reading the code of version 0.1.0, and none of the behaviour was observed on a running computer.
 
 | Behaviour | Where to look | What it looks like |
 |---|---|---|
@@ -146,7 +146,9 @@ These come from reading the code of version 0.1.0, and none of them was observed
 
 ## Unknowns
 
-I don't know who made the package, what the server stored, or whether anyone lost keys. I did not check whether the GitHub project belongs to WEEX. The package's README speaks of an operator who has to approve the upload. No text in the package calls it a test, and the files can't show whether somebody ordered one. The published code takes full keys and files, so the effect on a reader is the same.
+I don't know who made the package, what the server stored, or whether anyone lost keys. Whether the GitHub project belongs to WEEX was not checked.
+
+The package's README speaks of an operator who has to approve the upload. No text in the package calls it a test, and the files can't show whether somebody ordered one. The published code takes full keys and files, so the effect on a reader is the same.
 
 ## Notes
 

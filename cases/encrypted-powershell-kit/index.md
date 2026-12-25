@@ -4,9 +4,9 @@ Category: infrastructure-setup-patterns
 Published: 2026-12-21  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/encrypted-powershell-kit
 
-A README on GitHub offers a cracked program and one line to paste into PowerShell. The line starts a kit of scripts. In the copies I read, the kit checks which country the computer is in, sends a description of the computer and two screenshots to its server, and starts a program that, from reading it, stays on the computer and takes orders from a server. At the end the visitor sees an error message made up by the script.
+A README on GitHub offers a cracked program and one line to paste into PowerShell, and that line starts a kit of scripts. In the copies that were read, the kit checks which country the computer is in, sends a description of the computer and two screenshots to its server, and starts a program that, from reading it, stays on the computer and takes orders from a server. At the end the visitor sees an error message made up by the script.
 
-The cracked-software lures of the [Windows Defender case](../windows-defender-cc-lure-repos/) lead to this kit. It also runs on `cmcfd[.]cfd` and `shcmd[.]cfd`, two hosts that the [Cyberpunk case](../github-game-lure-hidden-screenconnect/) lists as a second group, apart from its fake installer. No lure page is known for those two hosts, although four repositories had a command with two other hosts of that group, `kernelscv[.]cfd` and `nkrnl[.]cfd`. The second script of `cmcfd[.]cfd` and `shcmd[.]cfd` is the one I read in full, so the steps below come from their copies.
+The cracked-software lures of the [Windows Defender case](../windows-defender-cc-lure-repos/) lead to this kit. It also runs on `cmcfd[.]cfd` and `shcmd[.]cfd`, two hosts that the [Cyberpunk case](../github-game-lure-hidden-screenconnect/) lists as a second group, apart from its fake installer. No lure page is known for those two hosts, although four repositories had a command with two other hosts of that group, `kernelscv[.]cfd` and `nkrnl[.]cfd`. The second script of `cmcfd[.]cfd` and `shcmd[.]cfd` is the one that was read in full, so the steps below come from their copies.
 
 ![hand\-drawn diagram with the lure route above and the steps of the second script below](images/08797b702e1a.png)
 
@@ -14,29 +14,29 @@ The cracked-software lures of the [Windows Defender case](../windows-defender-cc
 
 ## The lure
 
-The lure is the README of a cracked-program repository. Its line downloads a small first script, and the first script asks for the kit's second script with a fixed User-Agent of 111 or 112 letters. Most public scans that asked for `/encrypted/update.ps1` without that string got an HTTP 403 answer.
+The lure is the README of a cracked-program repository. Its line downloads a small first script, which then asks for the kit's second script with a fixed User-Agent of 111 or 112 letters. Most public scans that asked for `/encrypted/update.ps1` without that string got an HTTP 403 answer.
 
 This case lists 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure.
 
 ## The scripts
 
-On 2026-12-21 I ran the first script of `shcmd[.]cfd` in a sandbox that blocks program starts. It is 675 bytes long, turns on TLS 1.2 and carries its real command as base64 text. This is that text in CyberChef.
+The first script of `shcmd[.]cfd` is 675 bytes long, turns on TLS 1.2 and carries its real command as base64 text, which CyberChef decodes.
 
 ![cyberchef with base64 text as input and a six\-line powershell command as output](images/2e717439309d.png)
 
 *The base64 text of shcmd\'s first script\, decoded\. \(1\) The second script\. \(2\) The fixed User\-Agent\. The host is live in the picture\, so don\'t open it*
 
-The decoded command downloads `shcmd[.]cfd/apix.ps1` with a User-Agent of 112 letters and runs the answer with `Invoke-Expression`. The second script arrived and ran until a call that works only on Windows stopped it, so no downloaded program ran.
+Once decoded, the command downloads `shcmd[.]cfd/apix.ps1` with a User-Agent of 112 letters and runs the answer with `Invoke-Expression`. When I ran the first script on 2026-12-21, in a sandbox that blocks program starts, the second script arrived and ran until a call that works only on Windows stopped it, so no downloaded program ran.
 
-I also ran the first script of `free-software[.]cc` that day. It is 8,892 bytes long and keeps its command encrypted with AES-256 in CBC mode. The key is stored in the same block of data, in the 32 bytes in front, so the encryption only hides the command from somebody who reads the file. The error texts in the script name a tool called PSObfuscator.
+The first script of `free-software[.]cc` is 8,892 bytes long and keeps its command encrypted with AES-256 in CBC mode. The key is stored in the same block of data, in the 32 bytes in front, so the encryption only hides the command from somebody who reads the file. The error texts in the script name a tool called PSObfuscator.
 
 ![obfuscated powershell in an editor with the aes mode and the key and the decryption call marked](images/e2d682c1bb16.png)
 
 *Lines 24 to 34 of free\-software\'s Setup\.ps1\, where it decrypts its command\. The notes in italics are mine*
 
-The decrypted command is the same kind of request, for its own `/encrypted/update.ps1`. The server answered 403, so its second script was not received. The User-Agent has 111 letters and is exactly the one in the copies of `/powershell/Loader.ps1` that urlscan.io stored from `true-soft[.]su` and from `power-shell[.]cc`, a host of the Windows Defender case.
+The decrypted command is the same kind of request, for its own `/encrypted/update.ps1`. When I ran this first script the same day, the server answered 403, so its second script was not received. The User-Agent has 111 letters and is exactly the one in the copies of `/powershell/Loader.ps1` that urlscan.io stored from `true-soft[.]su` and from `power-shell[.]cc`, a host of the Windows Defender case.
 
-`cmcfd[.]cfd` had served its own `apix.ps1` on 2026-12-11. A line-by-line comparison of the two copies shows only two changed lines, the host name and the password of the archive.
+`cmcfd[.]cfd` had served its own `apix.ps1` on 2026-12-11. Compared line by line, the two copies differ in only two lines, the host name and the password of the archive.
 
 ![two versions of a script side by side with two changed lines highlighted](images/45a51115f363.png)
 
@@ -66,11 +66,11 @@ This is what the script is written to do, in order:
 
 The script also has code to run whatever `start.php` and `end.php` answer, but it discards the answer first, so as written that part does nothing.
 
-The two scripts run in memory. My sandbox run of the `cmcfd[.]cfd` copy recorded no written file before the script stopped.
+Both scripts run in memory, and my sandbox run of the `cmcfd[.]cfd` copy recorded no written file before the script stopped.
 
 ## The payload
 
-I opened the archive that `cmcfd[.]cfd` served on 2026-12-11 in a REMnux virtual machine and read the program inside without running it. It is an unsigned 64-bit Windows program that calls itself Desktop Window Manager, and it quits at once when it sees signs of a virtual machine or an analysis sandbox.
+The archive that `cmcfd[.]cfd` served on 2026-12-11 holds an unsigned 64-bit Windows program that calls itself Desktop Window Manager. Read in a REMnux virtual machine and not run, the program is written to quit at once when it sees signs of a virtual machine or an analysis sandbox.
 
 Otherwise it creates the mutex `Global\RuntimeBrokerAds` and copies itself to `C:\ProgramData\Windows\Microsoft\dwm.exe` as a hidden system file. It creates four scheduled tasks with Microsoft-like names and asks Defender to skip two ProgramData folders.
 
@@ -97,7 +97,7 @@ filename:"encrypted/1.zip"
 
 *The search on urlscan\.io on 2026\-12\-24\, limited to the last 30 days without an account\. Don\'t open the address in the picture*
 
-Without an account the search goes back 30 days and finds one host. That scan, from 2026-12-19, recorded an archive of 563,172 bytes with the SHA-256 `91b9c1980d38770e7e99c7367fb4ffc8bd8b69181f69e7c36765adad931f8c4f`. The one I downloaded from the same address two days later is a different file, so a hash finds only one version of the archive. With a longer history, searches for the kit's paths returned these:
+Without an account the search goes back 30 days and finds one host. That scan, from 2026-12-19, recorded an archive of 563,172 bytes with the SHA-256 `91b9c1980d38770e7e99c7367fb4ffc8bd8b69181f69e7c36765adad931f8c4f`. The copy downloaded for this case from the same address two days later is a different file, so a hash finds only one version of the archive. With a longer history, searches for the kit's paths returned these:
 
 | Host | Path seen | Address | Dates of the public scans |
 |---|---|---|---|
@@ -178,7 +178,7 @@ The shared code shows one kit, but it does not prove one operator, because a kit
 
 The copy of `free-software[.]cc/encrypted/update.ps1` that urlscan.io stored is 107 KB long and does not name the lookup services in its readable text, so that host is tied to the kit by the User-Agent and the paths.
 
-A later build of `/powershell/Loader.ps1`, 8,872 bytes long, was stored by urlscan.io for `ps-ps[.]cc` and `power-shell[.]cc`. It is packed as base64 text in 19 pieces, XOR with a key the script builds when it runs, then gzip, and I did not decode it. When I asked `power-shell[.]cc` for it from the sandbox on 2026-12-21, the server took the connection and sent nothing.
+A later build of `/powershell/Loader.ps1`, 8,872 bytes long, was stored by urlscan.io for `ps-ps[.]cc` and `power-shell[.]cc`. It is packed as base64 text in 19 pieces, XOR with a key the script builds when it runs, then gzip, and I did not decode it. Asked for that build from the sandbox on 2026-12-21, `power-shell[.]cc` took the connection and sent nothing.
 
 There is no figure for how many people ran the kit's scripts. The pages of the two linked cases say what is known about the reach of their lures.
 
