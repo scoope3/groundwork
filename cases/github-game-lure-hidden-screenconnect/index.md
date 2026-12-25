@@ -40,9 +40,9 @@ I ran the first script once in a sandbox that logs any attempt to start another 
 
 I read the second script without running it. It is more than 3,000 lines long. If it doesn't have administrator rights, it copies itself to a temporary folder and starts again, and it keeps asking after every refusal. Then it downloads an installer from another host, `sc[.]cmcfd[.]us`, and runs it without a window.
 
-Once its own client is installed, the script looks for other ScreenConnect clients and uninstalls them. It knows its own by a fixed code, `85bd2f1a18c85ac2`. A company's own support client would be removed too.
+Once its own client is installed, the script looks for other ScreenConnect clients and uninstalls them. It knows its own by a fixed code, `85bd2f1a18c85ac2`. A company's own support client could be removed too: the script spares only its own code and any code on a second list, and what fills that list was not established.
 
-Next it sets `SystemComponent` to 1 on its client's uninstall entry. Windows leaves entries with that value out of the list of installed programs, so somebody who looks there won't see it.
+It also sets `SystemComponent` to 1 on its client's uninstall entry. Windows leaves entries with that value out of the list of installed programs, so somebody who looks there won't see it.
 
 ![terminal output of three groups of script lines with the silent option\, the removal list and systemcomponent marked](images/5a5c8f7a74d0.png)
 
@@ -141,7 +141,7 @@ These rows come from reading the ScreenConnect scripts and the installer and don
 
 ## Unknowns
 
-I did not run the second script or the installer, and I did not contact the remote-control service, so the steps after the first script come from reading the code. For the second group the scripts and part of one program were read, and it is not known what either group did on any computer that ran the command. I don't know who runs these hosts or how many people ran the command. On 2026-12-24 the repository was still online and had no stars, forks or watchers, and GitHub shows page views only to people with write access.
+I did not run the second script or the installer, and I did not contact the remote-control service, so the steps after the first script come from reading the code. For the second group the scripts and part of one program were read, and it is not known what either group did on any computer that ran the command. I don't know who runs these hosts or how many people ran the command. When its counters were read on 2026-12-17, the repository had no stars, forks or watchers, and GitHub shows page views only to people with write access.
 
 ## Notes
 
