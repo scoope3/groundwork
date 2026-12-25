@@ -1,0 +1,1016 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-25",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "verify-security.cc",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/moviesfact52-byte/archura-network-optimizer",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/liaorenhui565-tech/moon-sweepers-vehicle-camera-settings-guide",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/vishuu96/phantom-blade-zero-trainer",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/subhhh/pia-connect",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vishvjeet555/helldivers-2-mod-menu-loader",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/almeidahemanuell-max/msvcr14x-runtime-library",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/syedmbsrashdi-dot/newfangled-elevate",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Khairil235/aion2-hidden-cube-radar",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/shaarba/rob-github",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/jm9924861-jpg/projectshades",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Jeremyw06/zarp-gta6",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hayricoder/flamingolauncher",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Voidenar/rob-run-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/racetteisaac67-boop/gta-6-density",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/bla4ze906-byte/abiotic-factor",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/dzghccgzrchvjb-afk/aimbaeshiro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/felipemarifelipe-del/007-first-light-helperaio",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/natenoftell660-coder/anime-crusaders-x-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mathismurat0-crypto/aniimo-helper-2026",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/tronick808-hash/adopt-me-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/kishor10-dev/aion-2-dps-meter-radar-hack",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/informservsnc/barotrauma-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mastariuwais-code/borderlands-2-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ddsfdd36-sys/buckshot-roulette-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/LFjeldstrom/build-a-bakery-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/pedro123-creator/crusader-kings-3-dna-gold-mod",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wowkakakaakakak/dark-and-darker-menu",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Luca3243/cyberpunk-night-city-helper-2026",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/tazobettas/dress-to-impress-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/raistardon804-sketch/dubai-rp-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Tauqeer5454/efootball-pitch-editor",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/teza-a/elden-ring-nightreign-helperaio",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/piet42058-blip/enshrouded-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/vendorpolandhelp-droid/f1-25-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/lahanluviz/emergency-hamburg-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Osamhko/final-fantasy-7-rebirth-pc-mod",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/cuiqianqian1117-commits/fish-it-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/omarkhalifa105-lab/forza-horizon-rpocket-6-hack",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/joaomiguel300410-cmd/forza-mod-menu",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/fear676745-oss/goida-dll-injector",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/holyscripty/github",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/xshxsui/grand-theft-auto-v-setup-guide",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gerafdd632-prog/half-punch-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/kingadan535-ux/grow-a-garden-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/yuuvstop1-bit/hero-osai-u23",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/khatibibenjamin5-prog/icarus-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/UNKNOWNkile/hunt-showdown-menu",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hakkimsherif-dotcom/jujutsu-shenanigans-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/isaacqiu79/jailbreak-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DGlightning/kahoot-tools",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/aouwdhawoudh/limbus-company-mod-menu-free-mod-menu-download",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ibrahimfaheem917-jpg/malummenu",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/malikahaadi123-jpg/marvel-rivals-cheat-aimbot-esp",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mmpithoyyib-cell/minecraft-license-official",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/anantthecreator17-ui/monster-hunter-cheat",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ayeahproject-star/nba-2k26-cheats",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/superniiniidev/moon-sweepers-lunar",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/paytowingo81-gif/novaswap",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/montazh-kauboya/one-tap-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Miuhome/palia-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Alanzera725/palworld-respocket-aio-soft",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Oskar1230/phasmohook-black",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/pano170392/pro-rsz",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/PRASH2005-project24/ragdoll-soccer-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/isaiahtodzia-cyber/quizlethacks",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/theunhingedpotato-sys/ready-or-not-trainer-and-mods",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Jose-Ze/repo-mod-helper-2026",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/marfcerl-gif/resp-minecraft-aio-soft",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/pattada28958/roblox-cursor-changer",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/yassin21267dc/roblox-game-copier",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/marmolesarnas/roblox-shaders",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/promise55-sys/roburbia-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mary-1059/slay-the-spire-2-td",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/namsu17/solo-leveling-arise-dodge-mod",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/munaaa641-art/squid-game-x-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/JeanCarlos966/steal-an-egg-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/geddamvishal608-bit/task-bar-hero-helper-light-version",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/sdsampedro-byte/stake-crash-multiplier-tracker",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Joeabisamra/untitled-boxing-game-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/rivaldisurya29/turbo-soccer-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/JunaidIqbal-collab/warframehelperaio",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/grazingdeath/voxel-wars-script",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/chandanmaurya7536-arch/rhino-3d",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Enzoboq/mathcad-prime",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/voidxsensii-png/nx-cad-maceven",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/haider9442/pt-studio",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Raythekitty/t-racks-6-max",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/sadly-creator/valhalla-vintageverb",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/lamdaomadang-web/vuescan-madelin",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/francybonsi08-hue/soundtoys-5-rabarin",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Glegen65/imazing-kanoron",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mahansao/lossless-scaling",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/cybergod111/silverfast-cedaron",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/janezek1234/nicelabel-cedelen",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Azgore/anydesk-mabalin",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Jamal20205/airdroid-prem-bemaren",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/loaihachani4-svg/copytrans-contacts",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/20arnav518/teamviewer-taveren",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/davidlemos1010/sublime-text-ranoven",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/781675937op-hub/rdm-team",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Maras3242/splashtop-remote-desalin",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/nthung31720-glitch/r-studio-recovery",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Aldo0704/aomei-partition-pro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Soumalya2320/hwinfo-pro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/yamenkoko23-cyber/aomei-backupper-pro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/jebaselvam2806-maker/easeus-recovery-fajaron",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Krishna1166/minitool-recovery-vebaron",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/nithishvsbec2023-a11y/3ds-max-mavelin",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hejae13-sudo/webstorm-dajaron",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gunav-max/reflect-x",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/KSaiRam26/acronis-trueimage-sajaren",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/atikahyay22/v-ray-ceven",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/essamalaa5500-hue/aida64-extreme",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/MrSerg22/hd-sentinel-pro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/neresadv/hd-tune-pro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mk-alger/autocad-sabelor",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/datngduc/pycharm-pro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Youngdasana/idea-ultimate",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/daria-arch/reaper-rajamir",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/panteroficialvzla-byte/revit-bavelin",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/LeooyundaYT/c4d-madaron",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/kunal23jids043-commits/fl-studio-betarin",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/qureshidish-cpu/sketchup-pro-jamar",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/tajiny3k/vs-pro-taralen",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/vipin2221/capture-one-cebaren",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/krishnasharmak123-afk/maya-tacelan",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/bielgsplayer/capcut-pro",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/dzoupperchitral-arch/fusion-cad-kadamir",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Drakenzxi/camtasia-dakamir",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/dragarskibojan/snagit-baceron",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/luisrex8/a-premiere-befaren",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hamedsaadaoui181-cmd/illustrator-rasalen",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Nyantasy/coreldraw-suite",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Andreselectronic27/a-afte-effects-damaven",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/carmann/a-audition-besalan",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/adityajunction82-collab/winrar-banorin-access",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/syno00/a-indesign-jabelen",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/stive0111/a-lightroom-classic",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gabrielaguirrecaviedes32-ops/soda-pdf-ranolor",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/budimaru/xy-plorer-manager",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/anzilnazeem470-svg/treesize-baralor",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/j05294392-tech/nitro-prem-belor",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_repo"
+   }
+  ]
+ }
+}

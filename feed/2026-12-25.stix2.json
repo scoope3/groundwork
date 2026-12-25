@@ -1,0 +1,2151 @@
+{
+ "type": "bundle",
+ "id": "bundle--65bcb994-be80-5b6a-a962-63cff053cbd5",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9d266235-efa4-5a67-a0fc-39f2a087b638",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "domain verify-security.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'verify-security.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d2a1f488-3ee2-55cb-9c58-320b5ccec9d7",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/moviesfact52-byte/archura-network-optimizer",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/moviesfact52-byte/archura-network-optimizer']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1e9557da-d4f1-5be9-8cf5-1a90813f76a7",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/liaorenhui565-tech/moon-sweepers-vehicle-camera-settings-guide",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/liaorenhui565-tech/moon-sweepers-vehicle-camera-settings-guide']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4557b625-7c6f-5c93-8465-310dfbcc95a3",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/vishuu96/phantom-blade-zero-trainer",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/vishuu96/phantom-blade-zero-trainer']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--21d6b16d-4760-5032-b556-787150eedf15",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/subhhh/pia-connect",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/subhhh/pia-connect']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8ec459c0-8cbd-5683-958a-8e9d024113b2",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Vishvjeet555/helldivers-2-mod-menu-loader",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vishvjeet555/helldivers-2-mod-menu-loader']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f8de4f4c-cab0-5a28-a5ed-986c56418256",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/almeidahemanuell-max/msvcr14x-runtime-library",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/almeidahemanuell-max/msvcr14x-runtime-library']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--03d16243-cecc-55ce-9401-e6767041636d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/syedmbsrashdi-dot/newfangled-elevate",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/syedmbsrashdi-dot/newfangled-elevate']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--95341a95-fc28-52af-95fb-4054e3b93568",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Khairil235/aion2-hidden-cube-radar",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Khairil235/aion2-hidden-cube-radar']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--250a3b4b-c5c9-55ce-9618-1202f7182627",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/shaarba/rob-github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/shaarba/rob-github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4a893d22-fc85-5ae5-bd03-cb5f7dab8eae",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/jm9924861-jpg/projectshades",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/jm9924861-jpg/projectshades']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--61099993-57f2-584e-b1b8-246fb88b78a4",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Jeremyw06/zarp-gta6",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Jeremyw06/zarp-gta6']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9c0e0038-59cb-58f4-a8dd-479c328c5a14",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/hayricoder/flamingolauncher",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/hayricoder/flamingolauncher']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7925382b-60c0-5e48-acf0-b81ec98af3b8",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Voidenar/rob-run-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Voidenar/rob-run-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--719e7286-34ab-53fd-a32c-18bbacc77214",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/racetteisaac67-boop/gta-6-density",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/racetteisaac67-boop/gta-6-density']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--89dbc2c9-cef9-5e8f-ac8e-deba721dc0a5",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/bla4ze906-byte/abiotic-factor",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/bla4ze906-byte/abiotic-factor']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--20d3dc91-7e0e-5e4d-a324-54fea14779e3",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/dzghccgzrchvjb-afk/aimbaeshiro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/dzghccgzrchvjb-afk/aimbaeshiro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--30b30a26-8083-59a4-8b9e-c46b1947fcc2",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/felipemarifelipe-del/007-first-light-helperaio",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/felipemarifelipe-del/007-first-light-helperaio']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--de851434-c933-54c2-8833-20be8e6904e7",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/natenoftell660-coder/anime-crusaders-x-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/natenoftell660-coder/anime-crusaders-x-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c3c72666-6f33-5622-8d26-800bbcef296a",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/mathismurat0-crypto/aniimo-helper-2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mathismurat0-crypto/aniimo-helper-2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8166ebe1-aba1-5d63-90fa-e7ea9ce56e46",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/tronick808-hash/adopt-me-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/tronick808-hash/adopt-me-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b28e8196-271d-5275-a931-18800bbb6ca7",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/kishor10-dev/aion-2-dps-meter-radar-hack",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/kishor10-dev/aion-2-dps-meter-radar-hack']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6782f9ba-a7ef-5de6-8b9e-8e46f4a6d34d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/informservsnc/barotrauma-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/informservsnc/barotrauma-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ad3cf3cd-8360-51f8-93c5-ebe611b76596",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/mastariuwais-code/borderlands-2-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mastariuwais-code/borderlands-2-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--22076d3f-b4ea-5957-b4c1-16a332d3ec37",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/ddsfdd36-sys/buckshot-roulette-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/ddsfdd36-sys/buckshot-roulette-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e76f4959-bc08-5708-8634-0f2fe94ada1f",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/LFjeldstrom/build-a-bakery-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/LFjeldstrom/build-a-bakery-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2288c86a-34c3-5d95-82e2-7bc4b9ec1dc6",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/pedro123-creator/crusader-kings-3-dna-gold-mod",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/pedro123-creator/crusader-kings-3-dna-gold-mod']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d94376f0-3455-5bbc-aec2-9bd0260a3b40",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/wowkakakaakakak/dark-and-darker-menu",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/wowkakakaakakak/dark-and-darker-menu']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f3620cf9-122b-542d-ac0e-81c28e70c54e",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Luca3243/cyberpunk-night-city-helper-2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Luca3243/cyberpunk-night-city-helper-2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--51f7b61d-8f1f-54ea-a7aa-3901dc52ba71",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/tazobettas/dress-to-impress-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/tazobettas/dress-to-impress-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3fdb40bf-b27e-5e0e-a381-f4e16b1cdc37",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/raistardon804-sketch/dubai-rp-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/raistardon804-sketch/dubai-rp-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--74190c6e-342c-5852-959e-afe494d34f0a",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Tauqeer5454/efootball-pitch-editor",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Tauqeer5454/efootball-pitch-editor']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--43d4b55c-2922-50d2-add4-8d9be9efb06d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/teza-a/elden-ring-nightreign-helperaio",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/teza-a/elden-ring-nightreign-helperaio']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0f088b7a-ea6d-54fe-a6b6-c2831138615d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/piet42058-blip/enshrouded-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/piet42058-blip/enshrouded-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--beada2b4-f05e-52be-96be-179f49dc1aae",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/vendorpolandhelp-droid/f1-25-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/vendorpolandhelp-droid/f1-25-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1670fd5b-5ca0-51e1-8794-eff7d515cf17",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/lahanluviz/emergency-hamburg-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/lahanluviz/emergency-hamburg-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1a45671b-c8df-5121-b414-c37bd0ba1652",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Osamhko/final-fantasy-7-rebirth-pc-mod",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Osamhko/final-fantasy-7-rebirth-pc-mod']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8846592b-d8fc-51a7-a0f5-b80665f305d0",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/cuiqianqian1117-commits/fish-it-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/cuiqianqian1117-commits/fish-it-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dfb09031-ecb5-5a6b-8d40-b2cdce34deed",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/omarkhalifa105-lab/forza-horizon-rpocket-6-hack",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/omarkhalifa105-lab/forza-horizon-rpocket-6-hack']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b7b9178e-975a-586a-bbe6-91a8d54c8a09",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/joaomiguel300410-cmd/forza-mod-menu",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/joaomiguel300410-cmd/forza-mod-menu']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4f106608-089b-5df1-b041-14839a8c29b5",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/fear676745-oss/goida-dll-injector",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/fear676745-oss/goida-dll-injector']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--91a9e9fa-8b08-5ad0-b997-2738d8d42018",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/holyscripty/github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/holyscripty/github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6b91dd5b-62b0-5b67-a3d4-8382887ae8dd",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/xshxsui/grand-theft-auto-v-setup-guide",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/xshxsui/grand-theft-auto-v-setup-guide']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--284dc496-1ffc-5266-8a40-9fd79aeec2e6",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/gerafdd632-prog/half-punch-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gerafdd632-prog/half-punch-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--230a709c-1d11-58ad-acce-09f1b07c4fda",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/kingadan535-ux/grow-a-garden-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/kingadan535-ux/grow-a-garden-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--99fbf196-746e-52c6-9ee5-a6c258456aa7",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/yuuvstop1-bit/hero-osai-u23",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/yuuvstop1-bit/hero-osai-u23']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--74fcb2cf-9bb6-5fb4-a645-234917e8c2f3",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/khatibibenjamin5-prog/icarus-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/khatibibenjamin5-prog/icarus-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9cf1d0fc-3097-5ffe-8924-2be98ff3ed0e",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/UNKNOWNkile/hunt-showdown-menu",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/UNKNOWNkile/hunt-showdown-menu']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e0fdee1c-e45c-599a-9fee-db20d15f7ffd",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/hakkimsherif-dotcom/jujutsu-shenanigans-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/hakkimsherif-dotcom/jujutsu-shenanigans-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4fdb8c21-8685-5ea9-82bc-a307256a5837",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/isaacqiu79/jailbreak-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/isaacqiu79/jailbreak-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8df6fc4a-badf-5b04-bf12-31c77dbf528b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/DGlightning/kahoot-tools",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/DGlightning/kahoot-tools']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3227e6d8-378e-5561-bc14-4cc6dc1c522b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/aouwdhawoudh/limbus-company-mod-menu-free-mod-menu-download",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/aouwdhawoudh/limbus-company-mod-menu-free-mod-menu-download']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--27c4e1b5-4a80-52f3-8305-c4e2aada34f0",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/ibrahimfaheem917-jpg/malummenu",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/ibrahimfaheem917-jpg/malummenu']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7947fce4-afe7-5481-b0c6-5d909218ed83",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/malikahaadi123-jpg/marvel-rivals-cheat-aimbot-esp",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/malikahaadi123-jpg/marvel-rivals-cheat-aimbot-esp']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d9e51d1d-606b-5125-a88c-d222ebd9c2d7",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/mmpithoyyib-cell/minecraft-license-official",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mmpithoyyib-cell/minecraft-license-official']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--54b789a5-d76d-53b6-9aea-eaa325b03a40",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/anantthecreator17-ui/monster-hunter-cheat",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/anantthecreator17-ui/monster-hunter-cheat']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2522cf2a-a92a-595d-862f-7e524e93d64c",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/ayeahproject-star/nba-2k26-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/ayeahproject-star/nba-2k26-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7520ef8c-d963-57c7-b79a-be9f7e293acb",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/superniiniidev/moon-sweepers-lunar",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/superniiniidev/moon-sweepers-lunar']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--29f15009-d44d-5450-8c67-b459f94f708b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/paytowingo81-gif/novaswap",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/paytowingo81-gif/novaswap']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a270fec7-6812-5315-a128-aadd9a4cb067",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/montazh-kauboya/one-tap-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/montazh-kauboya/one-tap-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--508bd718-3399-5cca-857b-fcad14fce242",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Miuhome/palia-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Miuhome/palia-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--04d49b4c-a56d-52f3-8a46-24e82f18c829",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Alanzera725/palworld-respocket-aio-soft",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Alanzera725/palworld-respocket-aio-soft']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--209ebe69-07e8-5879-907e-c20c8af09a9c",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Oskar1230/phasmohook-black",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Oskar1230/phasmohook-black']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9ec68607-fc6b-584f-bcfc-cce83d1e0c2b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/pano170392/pro-rsz",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/pano170392/pro-rsz']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b6037166-b815-5100-a64b-f34afb357128",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/PRASH2005-project24/ragdoll-soccer-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/PRASH2005-project24/ragdoll-soccer-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2e9d5374-31f8-53f5-8339-fd5a03c21d09",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/isaiahtodzia-cyber/quizlethacks",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/isaiahtodzia-cyber/quizlethacks']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4de85d61-9780-5874-9b35-4ee541d048ff",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/theunhingedpotato-sys/ready-or-not-trainer-and-mods",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/theunhingedpotato-sys/ready-or-not-trainer-and-mods']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b10d6ae9-d96f-5394-9efb-c6f3e091f50f",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Jose-Ze/repo-mod-helper-2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Jose-Ze/repo-mod-helper-2026']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4930c36b-4f12-5b5a-b187-42eb0d7f3022",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/marfcerl-gif/resp-minecraft-aio-soft",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/marfcerl-gif/resp-minecraft-aio-soft']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ad684ddf-df9a-5d7f-af3b-1a656753e794",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/pattada28958/roblox-cursor-changer",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/pattada28958/roblox-cursor-changer']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9c8335eb-df98-5d4b-919d-41593d7c4c63",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/yassin21267dc/roblox-game-copier",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/yassin21267dc/roblox-game-copier']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b5504799-1dca-5bf1-98a0-d413a422d91c",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/marmolesarnas/roblox-shaders",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/marmolesarnas/roblox-shaders']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--79ea75f7-88fa-5d6d-88d4-ba9d6cde6350",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/promise55-sys/roburbia-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/promise55-sys/roburbia-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--51e807d7-96c1-552f-b1f4-503f4339318a",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/mary-1059/slay-the-spire-2-td",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mary-1059/slay-the-spire-2-td']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--30598473-300b-5b78-bd1b-4dde6fdda130",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/namsu17/solo-leveling-arise-dodge-mod",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/namsu17/solo-leveling-arise-dodge-mod']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7e7ff763-4d83-5bc0-889e-0ac2378bbb48",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/munaaa641-art/squid-game-x-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/munaaa641-art/squid-game-x-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fb8fd5a9-87d4-5c50-9bdd-1eb44b940b17",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/JeanCarlos966/steal-an-egg-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/JeanCarlos966/steal-an-egg-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c6a55ecb-0332-5ed2-9544-e25ee30c0f9b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/geddamvishal608-bit/task-bar-hero-helper-light-version",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/geddamvishal608-bit/task-bar-hero-helper-light-version']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dd70c522-3fb8-5d33-8525-5b1899ce1c56",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/sdsampedro-byte/stake-crash-multiplier-tracker",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/sdsampedro-byte/stake-crash-multiplier-tracker']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b0f01858-3f76-57cb-9289-80de562996ac",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Joeabisamra/untitled-boxing-game-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Joeabisamra/untitled-boxing-game-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--895d3e19-878f-5e5a-85af-7bca6a337658",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/rivaldisurya29/turbo-soccer-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/rivaldisurya29/turbo-soccer-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7e8d80d5-0eb1-54a2-a471-9627ed528171",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/JunaidIqbal-collab/warframehelperaio",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/JunaidIqbal-collab/warframehelperaio']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4c71138d-f628-54ea-b636-f4217b6aeeaf",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/grazingdeath/voxel-wars-script",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/grazingdeath/voxel-wars-script']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0721ebb6-7485-5b6f-93f7-8648d413033a",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/chandanmaurya7536-arch/rhino-3d",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/chandanmaurya7536-arch/rhino-3d']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dd01056d-99e1-5e4a-9fe1-5467603ca595",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Enzoboq/mathcad-prime",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Enzoboq/mathcad-prime']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e1455d59-fb8b-50d8-a323-7061ef63153d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/voidxsensii-png/nx-cad-maceven",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/voidxsensii-png/nx-cad-maceven']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--363ff2a9-6b6c-5012-bcc8-b2916fdcf6a4",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/haider9442/pt-studio",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/haider9442/pt-studio']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b630a62e-2f56-53d9-a806-f63da2dc74cd",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Raythekitty/t-racks-6-max",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Raythekitty/t-racks-6-max']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--aac7feca-9b1b-53b4-8def-46b540434de9",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/sadly-creator/valhalla-vintageverb",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/sadly-creator/valhalla-vintageverb']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6b398b9c-4307-5c40-8ac6-a3b72f976bbc",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/lamdaomadang-web/vuescan-madelin",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/lamdaomadang-web/vuescan-madelin']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8f403ef2-094a-5c23-9156-9e9de7025d9a",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/francybonsi08-hue/soundtoys-5-rabarin",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/francybonsi08-hue/soundtoys-5-rabarin']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b7c19ffd-eb19-5945-8efe-8a4f7b1e2349",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Glegen65/imazing-kanoron",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Glegen65/imazing-kanoron']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3777d152-71f5-5168-8ad9-8c6ee202521b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/mahansao/lossless-scaling",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mahansao/lossless-scaling']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0ebe86bd-c807-5edc-a4bc-43e514ed0061",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/cybergod111/silverfast-cedaron",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/cybergod111/silverfast-cedaron']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--926969d3-e0b4-5f3c-b4c4-95d6ed242e8a",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/janezek1234/nicelabel-cedelen",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/janezek1234/nicelabel-cedelen']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1043ae3b-49d1-5aad-9b45-300abbd0b644",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Azgore/anydesk-mabalin",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Azgore/anydesk-mabalin']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dd7d3e45-d322-521c-841e-9fcb52b76122",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Jamal20205/airdroid-prem-bemaren",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Jamal20205/airdroid-prem-bemaren']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--85e4dd24-a0eb-5103-b5e1-1eef082d2c0f",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/loaihachani4-svg/copytrans-contacts",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/loaihachani4-svg/copytrans-contacts']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--46ed74b0-3d94-5a54-bc47-892930de1a0b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/20arnav518/teamviewer-taveren",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/20arnav518/teamviewer-taveren']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c0915cbd-95e0-5b35-b992-9d9a94a517c2",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/davidlemos1010/sublime-text-ranoven",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/davidlemos1010/sublime-text-ranoven']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bd5275a8-9b5b-5043-a56b-995aff53792c",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/781675937op-hub/rdm-team",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/781675937op-hub/rdm-team']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--21860ac6-1055-5ac2-993c-c16dab8c53f4",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Maras3242/splashtop-remote-desalin",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Maras3242/splashtop-remote-desalin']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0014cc2c-5b6c-59f3-85b0-54fd8bda56a1",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/nthung31720-glitch/r-studio-recovery",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/nthung31720-glitch/r-studio-recovery']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--09fee246-507b-5249-a57c-e6494cdad02d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Aldo0704/aomei-partition-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Aldo0704/aomei-partition-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--70dbba7c-4c3e-5a94-977e-d399033857ad",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Soumalya2320/hwinfo-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Soumalya2320/hwinfo-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b4fc089e-c2d4-5fad-aaab-d74a44ad45be",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/yamenkoko23-cyber/aomei-backupper-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/yamenkoko23-cyber/aomei-backupper-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--09a5a03c-e1c2-5e98-95be-91cc4f66c0cf",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/jebaselvam2806-maker/easeus-recovery-fajaron",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/jebaselvam2806-maker/easeus-recovery-fajaron']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8cda1128-252e-551e-a5b1-d7cb27f879c3",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Krishna1166/minitool-recovery-vebaron",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Krishna1166/minitool-recovery-vebaron']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f3df3594-d297-5ba1-912b-470031ea42a3",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/nithishvsbec2023-a11y/3ds-max-mavelin",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/nithishvsbec2023-a11y/3ds-max-mavelin']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--62e7b049-e785-5656-b9a5-79f7315c9533",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/hejae13-sudo/webstorm-dajaron",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/hejae13-sudo/webstorm-dajaron']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3e0ee818-2387-56e6-a454-0cec6d65b625",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/gunav-max/reflect-x",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gunav-max/reflect-x']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--abe863ff-c573-5370-b16d-56d4657f5744",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/KSaiRam26/acronis-trueimage-sajaren",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/KSaiRam26/acronis-trueimage-sajaren']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3d19ceb2-4c6f-5598-bacb-e21a8b89f0f5",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/atikahyay22/v-ray-ceven",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/atikahyay22/v-ray-ceven']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--18760703-9e5e-50ba-9a49-16ceca90a7bc",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/essamalaa5500-hue/aida64-extreme",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/essamalaa5500-hue/aida64-extreme']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e6e047ca-ea4a-56e2-98ab-cb9de36d2b0e",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/MrSerg22/hd-sentinel-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/MrSerg22/hd-sentinel-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--abfdf16a-d7c5-571b-8842-43a18601ddc5",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/neresadv/hd-tune-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/neresadv/hd-tune-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7fb8793f-8d74-5028-86b6-f373a672fbb2",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/mk-alger/autocad-sabelor",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mk-alger/autocad-sabelor']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8688d1f7-bb09-5c62-bd4d-b7751d4e0d55",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/datngduc/pycharm-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/datngduc/pycharm-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--38182259-4f3f-5024-a856-c8fae35db027",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Youngdasana/idea-ultimate",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Youngdasana/idea-ultimate']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--703ebdeb-088a-5130-8ed6-37afddfb696f",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/daria-arch/reaper-rajamir",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/daria-arch/reaper-rajamir']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4540af0e-bc13-53b7-bf9c-3882c28041e7",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/panteroficialvzla-byte/revit-bavelin",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/panteroficialvzla-byte/revit-bavelin']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e6eb49f1-20a1-56a1-81d4-45626e3c1e81",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/LeooyundaYT/c4d-madaron",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/LeooyundaYT/c4d-madaron']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--596d8ff1-f7e3-59fa-86c5-8e279b72254c",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/kunal23jids043-commits/fl-studio-betarin",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/kunal23jids043-commits/fl-studio-betarin']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--12087e35-7379-510a-8db5-04e22362ca80",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/qureshidish-cpu/sketchup-pro-jamar",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/qureshidish-cpu/sketchup-pro-jamar']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--78ee8991-2364-522d-a486-1d43fe5299de",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/tajiny3k/vs-pro-taralen",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/tajiny3k/vs-pro-taralen']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--932f6edc-615f-566b-81ab-07eb47502bcc",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/vipin2221/capture-one-cebaren",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/vipin2221/capture-one-cebaren']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--70633ac4-fe90-58ab-857b-fff099733492",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/krishnasharmak123-afk/maya-tacelan",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/krishnasharmak123-afk/maya-tacelan']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a591b4d4-66cd-5538-9c11-472d078f590b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/bielgsplayer/capcut-pro",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/bielgsplayer/capcut-pro']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--591a0c9d-e45d-5f40-932d-cc16c303e331",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/dzoupperchitral-arch/fusion-cad-kadamir",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/dzoupperchitral-arch/fusion-cad-kadamir']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--db8c0608-eeb2-502f-bd6b-89dc6e57906d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Drakenzxi/camtasia-dakamir",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Drakenzxi/camtasia-dakamir']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0234aed3-1b63-5751-94b7-1e0fe661a23d",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/dragarskibojan/snagit-baceron",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/dragarskibojan/snagit-baceron']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d4966172-899e-59ea-b9c5-ac59674adbcf",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/luisrex8/a-premiere-befaren",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/luisrex8/a-premiere-befaren']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2c46b0a6-def9-5104-888e-cee771333d37",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/hamedsaadaoui181-cmd/illustrator-rasalen",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/hamedsaadaoui181-cmd/illustrator-rasalen']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cc481c48-bd15-5e77-8c03-7688e509f6ff",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Nyantasy/coreldraw-suite",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Nyantasy/coreldraw-suite']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a08acf3c-b1e6-51cc-8780-ff51b6822d8b",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/Andreselectronic27/a-afte-effects-damaven",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Andreselectronic27/a-afte-effects-damaven']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b051f0bb-465a-503d-9757-567f751531f8",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/carmann/a-audition-besalan",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/carmann/a-audition-besalan']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--10d5c253-8161-531d-85cf-b92d7fb0d852",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/adityajunction82-collab/winrar-banorin-access",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/adityajunction82-collab/winrar-banorin-access']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e62996f9-56a6-5d9a-8004-25f837275120",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/syno00/a-indesign-jabelen",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/syno00/a-indesign-jabelen']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a602195b-8e7c-5785-a1ba-e3c9f639d8a8",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/stive0111/a-lightroom-classic",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/stive0111/a-lightroom-classic']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e0d5e183-0aea-5e84-84c6-f1e4ddcf71fc",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/gabrielaguirrecaviedes32-ops/soda-pdf-ranolor",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gabrielaguirrecaviedes32-ops/soda-pdf-ranolor']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0c9c0d4b-6e60-5056-a6a0-6e5a08cefe88",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/budimaru/xy-plorer-manager",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/budimaru/xy-plorer-manager']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--877fc9e6-f887-5e38-8474-2a67a0c97332",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/anzilnazeem470-svg/treesize-baralor",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/anzilnazeem470-svg/treesize-baralor']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bcd4e101-9687-5aee-a66f-ea27c26a2d84",
+   "created": "2026-12-25T00:00:00.000Z",
+   "modified": "2026-12-25T00:00:00.000Z",
+   "name": "url https://github.com/j05294392-tech/nitro-prem-belor",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-25T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/j05294392-tech/nitro-prem-belor']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}

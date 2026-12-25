@@ -224,7 +224,7 @@ This case is separate from [windows-defender-cc-lure-repos](../windows-defender-
 
 ## Indicators
 
-You can find all 3790 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 3933 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -240,9 +240,10 @@ You can find all 3790 indicators for this case in [indicators.csv](indicators.cs
 | `verify-unlock[.]cc` | domain | lure page download host |
 | `bot-protect[.]cc` | domain | lure page download host |
 | `verify-node[.]cc` | domain | lure page download host |
+| `verify-security[.]cc` | domain | lure page download host |
 | `kweokdqlwpldpqldpqldq[.]com` | domain | host with the same page |
 | `196.251.107[.]171` | IP address | host with the same page |
 | `owqkoqoqoqoqoqqoqoo[.]info` | domain | host with the same page |
 | `wdqoqwdkoqdw[.]info` | domain | host with the same page |
 
-The 3764 lure repositories are listed only in [indicators.csv](indicators.csv). 10 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
+The 3906 lure repositories are listed only in [indicators.csv](indicators.csv). 10 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
