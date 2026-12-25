@@ -48,7 +48,7 @@ For a lure repository, `linked_to` can hold the delivery host recorded for it in
 
 For an email address it holds the address of the lure repository whose commits carry it, matched by the repository id on record for that row (described under the status words below), and only when that repository is itself a row of the same file. Several repositories are joined with ` | `, and in every other case the cell is empty and the sentence says nothing about a link. A dead-drop value that decrypts to an IP address or to anything else that is not a host name gives no link. A row that carries two evidence types that could each hold a link has no link at all, except an email address, which keeps its repositories.
 
-When a linked host is taken back, the link and its sentence leave the rows that named it at the next publication. When a lure repository is taken back, its link leaves the email address row at the next publication, and when it was the last published repository on record for that address, the address leaves the list with it. The daily files of earlier days and the history of this git repository are not rewritten, so they still hold the address.
+When a linked host is taken back, the link and its sentence leave the rows that named it at the next publication. When a lure repository is taken back, its link leaves the email address row at the next publication, and when it was the last published repository on record for that address, the address leaves the list with it. The daily files of earlier days are not rewritten, so they still hold the address.
 
 | Evidence type | role | description | details keys |
 | --- | --- | --- | --- |
