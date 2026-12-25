@@ -1,12 +1,12 @@
 # Method
 
-This page explains what the published columns mean and how far each kind of evidence reaches.
+What the columns in the published files mean, and how much each kind of evidence can show.
 
 ## Publishing
 
-I accept hosts, servers and packages by hand, but some repository rows that lead to an accepted host are published without my looking at each one, and I don't attribute anything to anybody automatically.
+Hosts, servers and packages are reviewed one by one before they go in. Some repositories that lead to an accepted host are published automatically, so not every repository row had its own review. Nothing is attributed to an operator automatically.
 
-I decide when a case is first published, and cases that turned out to be noise never appear here.
+The first publication of a case is a manual decision. Cases that turned out to be noise are left out.
 
 ## Evidence scope
 
@@ -16,9 +16,7 @@ I decide when a case is first published, and cases that turned out to be noise n
 | kit | two things run the same software or kit, which does not by itself mean the same operator |
 | context | the claim is more plausible, but on its own links nothing |
 
-The case page names the specific signals behind each row only as far as judging it requires, and it gives no recipe.
-
-I never attribute anything to an operator on kit or context evidence alone.
+The case page shows enough of the signals behind a row to judge it. Kit or context evidence alone is not enough to tie anything to an operator.
 
 ## Case pages
 
@@ -39,12 +37,12 @@ Each case directory holds `indicators.csv`, the full current list of what is pub
 | role | A fixed name for what the indicator does in the case, taken from the table below for each evidence type. |
 | description | A fixed sentence for each evidence type, taken from the table below and never from text an attacker wrote. |
 | linked_to | The host name of another indicator in the same file that this one points at, or for an email address the lure repositories whose commits carry it, filled only as described below. |
-| recorded | The day the earliest observation behind the row was written into my store, as a UTC day. |
+| recorded | The day the earliest observation behind the row was recorded, as a UTC day. |
 | details | A short list of `key=value` pairs separated by semicolons, with only the keys listed below. |
 | source | One or more fixed words for the kind of material the indicator was read from, as listed under "Source" below, or empty. |
 | source_detail | A short list of `key=value` pairs about a read of the repository's README, with only the keys listed under "Source" below. |
 
-`recorded` is the day an observation was written into the store, and it is not a sighting. Many rows can share one day, because they were written together.
+`recorded` is not a sighting. Many rows can share one day, because they were recorded together.
 
 For a lure repository, `linked_to` can hold the delivery host recorded for it in the evidence. When the repository's README names no host, it can hold the lure page download host that a link in the README or in the notes of a release leads to, directly or through a web page. For a dead-drop page it can hold the command-and-control host that the page's encrypted value decrypts to. For a lure repository or a dead-drop page the cell only ever holds a host name, and it is filled only when that host is itself a row of the same file with the matching evidence type.
 
@@ -85,7 +83,7 @@ A row with two or more evidence types joins their roles with ` | ` and joins the
 | registered | The day the delivery host's domain was registered, as recorded with the evidence. |
 | registrar | The short name of the domain's registrar, as recorded with the evidence. |
 | port | The port number in the server address that was read from the sample, from 1 to 65535. |
-| contacted_by_me | This key reads `no`, and it appears only when the evidence says I never contacted the host. |
+| contacted_by_me | This key reads `no`, and it appears only when the evidence says the host was never contacted. |
 | reported | The day the third-party publication reported the host, as recorded with the evidence. |
 | chain | The name of the blockchain that holds the contract or the wallet, in lower case. |
 | created | The day the dead-drop contract was created on its chain, as recorded with the evidence. |
@@ -93,7 +91,7 @@ A row with two or more evidence types joins their roles with ` | ` and joins the
 | public_record | The number of the package's entry in the public OSV database of malicious packages, such as `MAL-2026-1`. |
 | first_release | The day the first version of the package was uploaded to its registry, as recorded with the evidence. |
 
-If several evidence rows of one type give the same key, the value comes from the row written latest. The one exception is `contacted_by_me`, and it is printed only when every evidence row of the host that records it, of any type, says the host was never contacted. A key whose stored value does not have its expected shape is left out of the row. Days are printed as `YYYY-MM-DD` exactly as they were stored. A stored day without a time carries no time zone, and a stored time gives its day only when that time is written in UTC. Only a lure repository row can carry a status, and nothing in these columns shows whether the other indicators are still online, which is not checked regularly. I never publish paths, file names, account numbers or the way an indicator was found in these columns.
+If several evidence rows of one type give the same key, the value comes from the row written latest. The one exception is `contacted_by_me`, and it is printed only when every evidence row of the host that records it, of any type, says the host was never contacted. A key whose stored value does not have its expected shape is left out of the row. Days are printed as `YYYY-MM-DD` exactly as they were stored. A stored day without a time carries no time zone, and a stored time gives its day only when that time is written in UTC. Only a lure repository row can carry a status, and nothing in these columns shows whether the other indicators are still online, which is not checked regularly. Paths, file names and account numbers are left out of these columns.
 
 ### Repository status
 
@@ -101,11 +99,11 @@ A lure repository row can end its `details` with two more keys, `status` and `st
 
 | status | Meaning |
 | --- | --- |
-| up | The address answered with the repository id I have on record, under the same owner and name, ignoring letter case. |
-| moved | The repository id I have on record answered under another owner or name, and the new name is not published. |
+| up | The address answered with the repository id on record, under the same owner and name, ignoring letter case. |
+| moved | The repository id on record answered under another owner or name, and the new name is not published. |
 | replaced | The address answered with a different repository id from the one on record, or with a repository created after the row was recorded. |
 | not_found | GitHub answered "not found", and a later check confirmed it. |
-| unverified | The address answers with a repository created on or before the row was recorded, but I have no id on record to confirm it is the same one. |
+| unverified | The address answers with a repository created on or before the row was recorded, but there is no id on record to confirm it is the same one. |
 
 `status_since` is the UTC day on which the current status was established, and the change itself can be older. For `not_found` it is the day of the check that confirmed it. A row with no `status` has not been given one yet.
 
@@ -121,10 +119,10 @@ A status describes the address and says nothing about what the repository holds 
 | --- | --- |
 | readme command | The indicator is a repository recorded with the delivery host its README named, or a host that lure repository READMEs named as the download place. |
 | lure page | The host was read from a web page that a lure repository links to, or from where the repository's link led when it was opened. On a lure repository row, `linked_to` names that host. |
-| script read | A script that I retrieved and read named paths on this host. |
+| script read | A retrieved script names paths on this host. |
 | sandbox run | The next-stage host was seen on the wire during a run in a sandbox. |
 | scan record | The host was seen in public scan records (urlscan.io), either serving the path its row describes or holding the same main document as hosts of the case; no file was retrieved from it here for that row. The row rests on those records alone, also where the case page describes a later download from the host. |
-| static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. For a package it means that I read the package's code. |
+| static analysis | The value was taken from the analysis of a sample, such as an address recovered by decryption or read in its decoded configuration, or a page or contract that the sample reads. For a package it means that the package's code was read. |
 | chain record | The value comes from public blockchain records, such as the deployer of a contract. |
 | commit record | The address was read from the author field of a commit in a lure repository. |
 | third-party report | The value was reported in another researcher's publication and was not verified here. |
@@ -133,11 +131,11 @@ For a lure repository, `source_detail` can hold `readme_sha256` and `readme_read
 
 ## Checks
 
-Some of the pages and files in a case were opened in an isolated environment that records what they do, and others were only read. The records stay private, and I don't publish their hashes at present.
+Some pages and files were opened in an isolated sandbox that records what they do, and others were only read. The recordings are not published.
 
 ## Corrections
 
-I correct mistakes in place. A retracted indicator leaves `rolling-30d.csv` at the next publication, and the case's `indicators.csv` as long as the case still has other indicators. If I withdraw every indicator of a case, I take its page down by hand. The day files (CSV, STIX, MISP) are a dated record of first publication. After their own day I normally leave them alone, but some corrections and the layout change have rewritten earlier day files. Check an old day file, and anything read from the STIX or MISP files, against `rolling-30d.csv` or the case's `indicators.csv`.
+Mistakes are corrected in place. A retracted indicator leaves `rolling-30d.csv` at the next publication, and the case's `indicators.csv` as long as the case still has other indicators. When every indicator of a case is withdrawn, its page comes down too. The day files (CSV, STIX, MISP) are a dated record of first publication. They normally stay as they are after their own day, but some corrections and the layout change have rewritten earlier day files. Check an old day file, and anything read from the STIX or MISP files, against `rolling-30d.csv` or the case's `indicators.csv`.
 
 ## Feed columns
 
@@ -151,7 +149,7 @@ The day CSV files and `rolling-30d.csv` share the seven columns below, and each 
 | category | The research category that the case belongs to, as named on the case page. |
 | case | The name of the case directory under `cases/` that holds the write-up. |
 | evidence_types | The evidence types behind the row, separated by semicolons when there are several. |
-| first_seen | The earliest time my store holds for the entity, in UTC. For a lure repository that is the time I first recorded it. For some other sources it is the first-seen time the source itself reported. |
+| first_seen | The earliest time on record for the entity, in UTC. For a lure repository that is the time it was first recorded. For some other sources it is the first-seen time the source itself reported. |
 
 A day CSV file adds `role`, `linked_to` and `source`, with the meanings given under "Indicator columns". A row first published on or after 2026-11-26 keeps the three cells of the last publication made on its own day, and later publications leave them as they are. `rolling-30d.csv` adds `role`, `description`, `linked_to`, `source` and `details`, and it is rebuilt at every publication, so its cells show each row as it is now. The feed files never carry `status` or `status_since`, and the current status of a repository is in the case's `indicators.csv`. File-hash rows in the feed files have the added cells empty, and the case's `files.csv` describes each file. The STIX and MISP day files are unchanged by these columns, except that an email address carries its `description` sentence there. In the STIX file an email address does not have the `malicious-activity` label, because it may belong to the victim of a taken-over account. A host whose only evidence is a page match or a server name decoded from a program carries its `description` sentence in the STIX and MISP files too, has no `malicious-activity` label, and is not marked for detection in MISP.
 
@@ -163,7 +161,7 @@ A case directory can hold `files.csv`, with one row for each file whose hash is 
 
 | Column | Meaning |
 | --- | --- |
-| sha256 | The SHA-256 of the file as I recorded it for the case. |
+| sha256 | The SHA-256 of the file. |
 | kind | A fixed word for what the file is, one of loader script, archive, installer, stealer build or macOS binary, or empty when no fixed word is recorded. The case page shows it under "What it is", with "info-stealer program" for stealer build and "macOS program" for macOS binary. |
 | delivered_by | The host recorded as serving the file, filled only when that host is a delivery host or next-stage host row of the same case. |
 | source | How the file was obtained, one of sandbox run, retrieved script or static analysis (taken out of another file without running it), or empty when no fixed word is recorded. |

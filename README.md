@@ -10,7 +10,7 @@ Six of the nine cases start at a bait repository on GitHub, and two start with p
 
 This is how the first three cases are built, though not every lure could be followed through all four layers.
 
-| Layer | What is in place | What I publish about it |
+| Layer | What is in place | What is published about it |
 | --- | --- | --- |
 | 1. The bait | A GitHub repository that appears to offer something people search for | The repositories, some commit author addresses, and screenshots of the lure pages |
 | 2. The route | A command to paste, a web page or two, or a share link that passes through ordinary services | Delivery and download hosts, one fake download site, and screenshots of some pages in between |
@@ -79,17 +79,17 @@ This small PowerShell kit is what the paste command of some cracked-program page
 * `cases/` has one directory per published case, with the write-up, a table of its indicators, and `indicators.csv` with every indicator and the scope and evidence type of each row. E-mail addresses, and lure repositories when a case has more than 50, are listed only in `indicators.csv`.
 * `METHOD.md` explains what the columns and feed files mean, and how far each kind of evidence reaches.
 
-The tools I use to find this are private and not in this repository.
+The hunting tools are private and not in this repository.
 
 ## Evidence
 
 Every row of a case's `indicators.csv` names its evidence types and their scope, and the scope says what the row can prove. Operator means that two things are tied through something a person controls, such as a host or a key, without saying who that person is. Kit shows only that two things run the same software, and context supports a claim without linking anything.
 
-I decide by hand when a case is first published, and rows can be added to it after that. I add hosts, servers, packages and most repositories by hand, but some repository rows that lead to an accepted host are published without my looking at each one first.
+The first publication of a case is a manual decision, and rows can be added to it after that. Hosts, servers, packages and most repositories are reviewed one by one. Some repositories that lead to an accepted host are published automatically, without a review of each one.
 
 No row in this repository attributes anything to a person or group. A repository row that leads to a host of the case has operator scope, which shows only where the repository leads and not who owns the account.
 
-The indicators come only from cases I have decided to publish. Some pages and files were checked in a sandbox, while many repository rows rest on the text of the README alone. I keep the analysis records privately and do not publish their hashes at present.
+The indicators come only from published cases. Some pages and files were checked in a sandbox, while many repository rows rest on the text of the README alone. The analysis records are not published.
 
 ## The feed
 
