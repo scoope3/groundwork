@@ -222,10 +222,23 @@ This case is separate from [windows-defender-cc-lure-repos](../windows-defender-
 
 You can find all 3790 indicators for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| lure repository | 3764 |
-| lure repository owner address (may belong to a victim) | 10 |
-| lure page download host | 8 |
-| host with the same page | 4 |
-| stealer command-and-control host | 4 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `lewokodwqko[.]icu` | domain | stealer command-and-control host |
+| `shopguoerve[.]pro` | domain | stealer command-and-control host |
+| `dfsjfisafosdikfos[.]info` | domain | stealer command-and-control host |
+| `isosissisisossfiof[.]com` | domain | stealer command-and-control host |
+| `activation-suite[.]xyz` | domain | lure page download host |
+| `unlock-tool[.]cc` | domain | lure page download host |
+| `activation-gateway[.]com` | domain | lure page download host |
+| `activation-gateway[.]cc` | domain | lure page download host |
+| `toolset17[.]tools` | domain | lure page download host |
+| `verify-unlock[.]cc` | domain | lure page download host |
+| `bot-protect[.]cc` | domain | lure page download host |
+| `verify-node[.]cc` | domain | lure page download host |
+| `kweokdqlwpldpqldpqldq[.]com` | domain | host with the same page |
+| `196.251.107[.]171` | IP address | host with the same page |
+| `owqkoqoqoqoqoqqoqoo[.]info` | domain | host with the same page |
+| `wdqoqwdkoqdw[.]info` | domain | host with the same page |
+
+The 3764 lure repositories are listed only in [indicators.csv](indicators.csv). 10 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.

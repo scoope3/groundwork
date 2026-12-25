@@ -218,25 +218,72 @@ Only two of the builds were compared with each other. The other two closely matc
 
 You can find all 65 indicators for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| lure repository | 35 |
-| lure repository owner address (may belong to a victim) | 13 |
-| dead-drop page | 4 |
-| dead-drop smart contract | 4 |
-| lure page download host | 4 |
-| stealer command-and-control host | 4 |
-| fake download page site | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `scheduler[.]aquacircle[.]work` | domain | stealer command-and-control host |
+| `audit0[.]maxpark82[.]wiki` | domain | stealer command-and-control host |
+| `lookup9[.]garden-commons[.]today` | domain | stealer command-and-control host |
+| `relay[.]lightsquare[.]website` | domain | stealer command-and-control host |
+| `uzbvidt[.]club` | domain | lure page download host |
+| `square-lab-8f4d[.]giedriusjanonis376[.]workers[.]dev` | domain | lure page download host |
+| `frost92[.]b-cdn[.]net` | domain | lure page download host |
+| `mine-mods[.]b-cdn[.]net` | domain | lure page download host |
+| `alpharhymemound[.]github[.]io` | domain | fake download page site |
+| `hxxps://telegra[.]ph/Record-garden-review-grove-11-29` | URL | dead-drop page |
+| `hxxps://telegra[.]ph/Field-willow-coast-memo-12-04` | URL | dead-drop page |
+| `hxxps://telegra[.]ph/Ridge-brief-11-18` | URL | dead-drop page |
+| `hxxps://telegra[.]ph/Trail-fresh-spring-ledger-12-06` | URL | dead-drop page |
+| `0x137f88633b9498BDe2c9f59f8Ce4F8dC1275e391` | contract address | dead-drop smart contract |
+| `0x89F8d2B0E64A2A74E811332E39C2D9A371c975A3` | contract address | dead-drop smart contract |
+| `0x40f45eAd6aD29074187916266acD2b2BD5Bf1d31` | contract address | dead-drop smart contract |
+| `0xe01AcD31dc4191E21a28b31BC08392892F56F703` | contract address | dead-drop smart contract |
+| `ehayes-9967/guitar-pro-desktop` | GitHub repository | lure repository |
+| `albert5828/keyshot-desktop` | GitHub repository | lure repository |
+| `SparkLocustMinaret/serif-affinity-designer-2026` | GitHub repository | lure repository |
+| `chaseboyd-17/gptlabs` | GitHub repository | lure repository |
+| `terry-holmes71/devlabs` | GitHub repository | lure repository |
+| `violetsanchez88/nlslabs` | GitHub repository | lure repository |
+| `BlendEgretJudge/PClabs` | GitHub repository | lure repository |
+| `SwordsmanMinaret/paragon-hard-disk-manager2026build` | GitHub repository | lure repository |
+| `WinnerGeomancer26/revo-uninstaller-LatestPro2026` | GitHub repository | lure repository |
+| `fueloutpostcraft/stellar-data-recovery2026build` | GitHub repository | lure repository |
+| `GasBeauticianExalt/canva-AI-2026-for-windows` | GitHub repository | lure repository |
+| `caroldixon39/davinclabs` | GitHub repository | lure repository |
+| `hazelbryant785/umbrellalabs` | GitHub repository | lure repository |
+| `payton-ward43/premierlabs` | GitHub repository | lure repository |
+| `feelingfirespeed/easeus-data-recovery-wizard-2026Build` | GitHub repository | lure repository |
+| `Layergloquay/neverlabs` | GitHub repository | lure repository |
+| `DitchProviderSnap/adbelabs` | GitHub repository | lure repository |
+| `torushorsepulse/Autodesk-Revit-2027-AI` | GitHub repository | lure repository |
+| `WatchmanTunnel/uTorrentLatestFastest` | GitHub repository | lure repository |
+| `devilcricketswitch84/davinci-resolve-studio21-ai` | GitHub repository | lure repository |
+| `UpperWolfRemain17/Ai-illustrator-2026` | GitHub repository | lure repository |
+| `PulverizeWhaleSense/capcut-ai-pc-full-version` | GitHub repository | lure repository |
+| `BrookLegislator/adobe-illustrator-full-version` | GitHub repository | lure repository |
+| `kylerobertson165/caplabs` | GitHub repository | lure repository |
+| `Trianglechahearth/auslogics-boostspeed2026` | GitHub repository | lure repository |
+| `PearlMizukage/topaz-video-enhancement-2026` | GitHub repository | lure repository |
+| `BreakArcherRuin/jenny-mod-java-edition` | GitHub repository | lure repository |
+| `VarnishSailmaker/jenny-mod-minecraft` | GitHub repository | lure repository |
+| `FuchsiaLarva/jenny-mod-legacy-archive` | GitHub repository | lure repository |
+| `Lacquereutreasure/PClabs` | GitHub repository | lure repository |
+| `GpuPremierOrder/russlabr` | GitHub repository | lure repository |
+| `clawwhaleannihilate/kmslabs` | GitHub repository | lure repository |
+| `Destroyerterbarn/PClabs` | GitHub repository | lure repository |
+| `KindStylistString/jenny-mod-official-download` | GitHub repository | lure repository |
+| `rapidsshapefill/jenny-mod-forge-hub` | GitHub repository | lure repository |
+
+13 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
 
 ## Files
 
-| SHA-256 |
-| --- |
-| `a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f` |
-| `3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d` |
-| `2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8` |
-| `fe12fb5a80e9d678f999c2b207800b617ac6a1296fca8f8b145e4d7f455e561b` |
-| `150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722` |
-| `5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399` |
-| `cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd` |
-| `f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa` |
+| SHA-256 | What it is |
+| --- | --- |
+| `a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f` | installer |
+| `3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d` | info-stealer program |
+| `2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8` | installer |
+| `fe12fb5a80e9d678f999c2b207800b617ac6a1296fca8f8b145e4d7f455e561b` | info-stealer program |
+| `150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722` | installer |
+| `5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399` | info-stealer program |
+| `cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd` | installer |
+| `f10bc0e287db09c25e61479cd230da7fea36ca61e8f32effce966c13e0fef7aa` | info-stealer program |

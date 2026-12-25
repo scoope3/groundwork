@@ -147,7 +147,7 @@ I did not run the second script or the installer, and I did not contact the remo
 
 - Each host is listed by its role, and in the ScreenConnect attack the README command names the delivery host, the second script names the installer download host and the installer's settings name the remote-access server.
 - The other hosts belong to the second group described under Infrastructure. Where their rows say first-stage script or next stage, they mean the scripts and archives described there.
-- The address `2.26.150[.]12` has a row of its own because a public scan of it holds the same page as hosts in that group.
+- The address `2.26.150[.]12` has a row of its own because a public scan of it holds the same page as hosts in that group. The match alone does not show that it delivered anything.
 - Four of the listed files come from the ScreenConnect attack. They are the first script, the second script both as downloaded and as written to disk in the sandbox, and the installer. On a real Windows computer the hash of the script on disk may differ.
 - The file whose hash begins with `80404bc8` is the first script of `shcmd[.]cfd`, a host of the second group.
 - The installer had the same hash in both downloads, but the server may build a new one for each download, so a different hash does not rule it out.
@@ -156,23 +156,36 @@ I did not run the second script or the installer, and I did not contact the remo
 
 You can find all 21 indicators for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| lure repository | 7 |
-| next-stage archive host | 6 |
-| next-stage host | 3 |
-| command-and-control host | 1 |
-| delivery host | 1 |
-| host with the same page | 1 |
-| installer download host | 1 |
-| remote-access server | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `moooooooooooops[.]cv` | domain | command-and-control host |
+| `relay[.]cmcfd[.]us` | domain | remote-access server |
+| `cmcfd[.]stream` | domain | delivery host |
+| `sc[.]cmcfd[.]us` | domain | installer download host |
+| `cmcfd[.]cfd` | domain | next-stage host |
+| `shcmd[.]cfd` | domain | next-stage host |
+| `csrwin[.]cfd` | domain | next-stage host |
+| `gitrm[.]sbs` | domain | next-stage archive host |
+| `gitview[.]sbs` | domain | next-stage archive host |
+| `viewgit[.]sbs` | domain | next-stage archive host |
+| `gitsl[.]xyz` | domain | next-stage archive host |
+| `kernelscv[.]cfd` | domain | next-stage archive host |
+| `nkrnl[.]cfd` | domain | next-stage archive host |
+| `2.26.150[.]12` | IP address | host with the same page |
+| `Cyberpunk-2077s/.github` | GitHub repository | lure repository |
+| `Grand-Theft-Auto-V-pc/.github` | GitHub repository | lure repository |
+| `Grand-Theft-Auto-VI-6/.github` | GitHub repository | lure repository |
+| `KhanComplete/kickb-software` | GitHub repository | lure repository |
+| `TalonLaborerRace/meteorclient` | GitHub repository | lure repository |
+| `Stratumuodolmen/valorant-hacks` | GitHub repository | lure repository |
+| `jerrykerol416/GTA6-Ported` | GitHub repository | lure repository |
 
 ## Files
 
-| SHA-256 |
-| --- |
-| `80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c` |
-| `b0bfdd4e4152c5a8ff46263e4fe3ef81bf4b1365471693fb53050e2d80e231c7` |
-| `a2a8d42b3f18418c394af1e777bc346d324841b0b6daa5580085877a49ce5ab2` |
-| `fe316d6dc918504afa5062c08a32dfd91a0518b3ef4b5d90d3f028810858addd` |
-| `80404bc84994f772361ae12cc6344491080e43e3a89d5185d19174b808df81c1` |
+| SHA-256 | What it is |
+| --- | --- |
+| `80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c` | loader script |
+| `b0bfdd4e4152c5a8ff46263e4fe3ef81bf4b1365471693fb53050e2d80e231c7` | loader script |
+| `a2a8d42b3f18418c394af1e777bc346d324841b0b6daa5580085877a49ce5ab2` | loader script |
+| `fe316d6dc918504afa5062c08a32dfd91a0518b3ef4b5d90d3f028810858addd` | installer |
+| `80404bc84994f772361ae12cc6344491080e43e3a89d5185d19174b808df81c1` | loader script |

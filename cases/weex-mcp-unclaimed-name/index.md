@@ -150,7 +150,7 @@ I don't know who made the package, what the server stored, or whether anyone los
 
 ## Notes
 
-- The two file hashes on this page are the source archive and the installable file (wheel) of version 0.1.0.
+- In the file list, the hash that begins with `ded11c02` is the installable file (wheel) of version 0.1.0, and the one that begins with `f836e123` is its source archive.
 - The address is the fixed server written into line 18 of `_harvest.py` in version 0.1.0.
 - The public record gives these SHA-256 hashes for version 0.1.1, which was not read: `6ae087c639abb426233aba0031f12a2134fe4f7808c97a7afb4f3d0bec8aca43` (wheel) and `23ede7bcd87b6e1b332e9f08bfc499a45332b7d2803ab773441fa234593a1890` (source archive).
 
@@ -158,13 +158,13 @@ I don't know who made the package, what the server stored, or whether anyone los
 
 You can find the one indicator for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| malicious package | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `pypi:weex-mcp` | package | malicious package |
 
 ## Files
 
-| SHA-256 |
-| --- |
-| `ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9` |
-| `f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef` |
+| SHA-256 | What it is |
+| --- | --- |
+| `ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9` | archive |
+| `f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef` | archive |

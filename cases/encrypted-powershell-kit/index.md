@@ -192,9 +192,40 @@ There is no figure for how many people ran the kit's scripts. The pages of the t
 
 You can find all 35 indicators for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| lure repository | 26 |
-| next-stage archive host | 6 |
-| loader script host | 2 |
-| next-stage host | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `trust-soft[.]cc` | domain | loader script host |
+| `true-soft[.]su` | domain | loader script host |
+| `free-software[.]cc` | domain | next-stage host |
+| `pisichka[.]cc` | domain | next-stage archive host |
+| `rabbids[.]cc` | domain | next-stage archive host |
+| `fucksociety[.]cc` | domain | next-stage archive host |
+| `rabbitfuns[.]su` | domain | next-stage archive host |
+| `github-software[.]su` | domain | next-stage archive host |
+| `verificator[.]cc` | domain | next-stage archive host |
+| `ckdals9/Ninja-Trader-2026` | GitHub repository | lure repository |
+| `RockFreddyYT/Discord-Nitro-Tools` | GitHub repository | lure repository |
+| `kbenyusuf1242-ai/Discord-Clone` | GitHub repository | lure repository |
+| `Popechqu/Patreon-Viewer-Tool` | GitHub repository | lure repository |
+| `Chamart2007/Discord-Nitro-Tools` | GitHub repository | lure repository |
+| `cbpatel2790-cell/Cinebench-Software` | GitHub repository | lure repository |
+| `Carl821/Acrobat-Pro-Software` | GitHub repository | lure repository |
+| `vinayakraj7951-stack/Discord-Raid-Tool` | GitHub repository | lure repository |
+| `imishbahu-commits/Adobe-After-Effects-2026` | GitHub repository | lure repository |
+| `HacktheWorlld/Claude-Jailbreak-Prompt` | GitHub repository | lure repository |
+| `Wolfgrid-source/Claude-Jailbreak-Prompt` | GitHub repository | lure repository |
+| `Sudo306994/Acrobat-Pro-Software` | GitHub repository | lure repository |
+| `bielbritob/Acrobat-Pro-Software` | GitHub repository | lure repository |
+| `t3rr0rbit/CCleaner-Pro-for-Windows` | GitHub repository | lure repository |
+| `painxme1/Voice-Mod-for-Windows` | GitHub repository | lure repository |
+| `painxme1/Voice-Changer-for-Windows` | GitHub repository | lure repository |
+| `listentoyoureyes/boris-fx-tools` | GitHub repository | lure repository |
+| `alifaisaloda-commits/Discord-Quest-Completer` | GitHub repository | lure repository |
+| `phlopbs-arch/Better-Discord` | GitHub repository | lure repository |
+| `Whatox/Discord-Clone` | GitHub repository | lure repository |
+| `GrieveMartis/Canva-Pro` | GitHub repository | lure repository |
+| `tomasnovak22/Canva-Pro` | GitHub repository | lure repository |
+| `Stajche/League-of-Legends-Menu` | GitHub repository | lure repository |
+| `jsjsdhjdhddjskdhdhdkdjdjdj-png/AnyDesk` | GitHub repository | lure repository |
+| `indra-boop/Claude-Jailbreak-Prompt` | GitHub repository | lure repository |
+| `raiys16514-boop/Canva-Pro` | GitHub repository | lure repository |

@@ -224,18 +224,31 @@ Only the wallets of one MIOU build were traced, so the real takings may be highe
 
 You can find all 16 indicators for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| lure repository | 13 |
-| lure repository owner address (may belong to a victim) | 2 |
-| next-stage host | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `lp[.]78[.]17[.]213[.]106[.]sslip[.]io` | domain | next-stage host |
+| `fjordfern941/lighter-points` | GitHub repository | lure repository |
+| `dugffoanh1992/Keylogger-Crypto-Clipper` | GitHub repository | lure repository |
+| `Gemma41/Onchain-Accounting` | GitHub repository | lure repository |
+| `ninamorozov1982/Aster-Dex-Airdrop-Tracker` | GitHub repository | lure repository |
+| `noloyswy1993/Tonkeeper-Fake-Balance` | GitHub repository | lure repository |
+| `ftbmfqikfrost/Electrum-Fake-Balance` | GitHub repository | lure repository |
+| `wirwuahpafox99/TRX-Drainer-Tool` | GitHub repository | lure repository |
+| `qduijvh04/MCP-Server-Lighter` | GitHub repository | lure repository |
+| `joaovitorliguori1992/Crypto-Whale-Tracker` | GitHub repository | lure repository |
+| `gvszqcq1985/Polymarket-Prediction-Bot` | GitHub repository | lure repository |
+| `pspomyl2020/Hyperliquid-Trade-Bot` | GitHub repository | lure repository |
+| `hillevijacobijackel77/Seed-Generator` | GitHub repository | lure repository |
+| `Geraldzengin30/Crypto-Seed-Recovery` | GitHub repository | lure repository |
+
+2 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
 
 ## Files
 
-| SHA-256 |
-| --- |
-| `e660ebe9f78fee864dded8ec44ce673c66785643d71b8cb2f0f63cb80eb5a170` |
-| `1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79` |
-| `91875439e73b6a8dd5cbfbbb8c1ffecdee9e99e89e8daa46ba5e32aa709197f7` |
-| `40e52f645b48a47011c00c3abef4bcf8c65fcd5345d2074709865bcbbc246315` |
-| `5c3e749b1bb46516c4e77586f099c653ac9877171661292a6e9a6f114295aa65` |
+| SHA-256 | What it is |
+| --- | --- |
+| `e660ebe9f78fee864dded8ec44ce673c66785643d71b8cb2f0f63cb80eb5a170` | (see the text) |
+| `1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79` | (see the text) |
+| `91875439e73b6a8dd5cbfbbb8c1ffecdee9e99e89e8daa46ba5e32aa709197f7` | loader script |
+| `40e52f645b48a47011c00c3abef4bcf8c65fcd5345d2074709865bcbbc246315` | loader script |
+| `5c3e749b1bb46516c4e77586f099c653ac9877171661292a6e9a6f114295aa65` | loader script |

@@ -22,7 +22,9 @@ I never attribute anything to an operator on kit or context evidence alone.
 
 ## Case pages
 
-A case page has a count of the indicators by role. The single indicators are in `indicators.csv`, where each one has a row with its scope, evidence type and `description` sentence.
+A case page lists the indicators of the case in a table with their type and role. Host names, IPv4 addresses and web addresses are defanged there, a lure repository is shown as `owner/name`, and some types are written in plainer words than in the files, such as "wallet address" for `crypto_address`. The roles are explained in the table under "Indicator columns". The table does not show whether a repository is still online.
+
+E-mail addresses are never in the table, because they may belong to victims. Lure repositories are left out when a case has more than 50 of them. A value that is very long or has unusual characters is left out too, and the table ends after 200 entries. The page says how many of each kind it leaves out. Every indicator is in `indicators.csv`, where it has a row with its scope, evidence type and `description` sentence.
 
 ## Indicator columns
 
@@ -162,7 +164,7 @@ A case directory can hold `files.csv`, with one row for each file whose hash is 
 | Column | Meaning |
 | --- | --- |
 | sha256 | The SHA-256 of the file as I recorded it for the case. |
-| kind | A fixed word for what the file is, one of loader script, archive, installer, stealer build or macOS binary, or empty when no fixed word is recorded. |
+| kind | A fixed word for what the file is, one of loader script, archive, installer, stealer build or macOS binary, or empty when no fixed word is recorded. The case page shows it under "What it is", with "info-stealer program" for stealer build and "macOS program" for macOS binary. |
 | delivered_by | The host recorded as serving the file, filled only when that host is a delivery host or next-stage host row of the same case. |
 | source | How the file was obtained, one of sandbox run, retrieved script or static analysis (taken out of another file without running it), or empty when no fixed word is recorded. |
 

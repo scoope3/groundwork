@@ -277,29 +277,45 @@ The loader's comments are in Russian, and that is not reliable evidence of who w
 
 You can find all 949 indicators for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| lure repository | 599 |
-| lure commit author address (may belong to a victim) | 226 |
-| lure repository owner address (may belong to a victim) | 91 |
-| delivery host | 13 |
-| lure commit author address (may belong to a victim) \| lure repository owner address (may belong to a victim) | 7 |
-| host with the same page | 4 |
-| dead-drop page | 2 |
-| dead-drop smart contract | 2 |
-| stealer command-and-control host | 2 |
-| command-and-control host (third-party report) | 1 |
-| contract deployer wallet | 1 |
-| delivery host \| next-stage host | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `meta3[.]grovestack[.]one` | domain | stealer command-and-control host |
+| `log[.]travelvault[.]today` | domain | stealer command-and-control host |
+| `scheduler[.]echoform32[.]club` | domain | command-and-control host (third-party report) |
+| `windows-defender[.]cc` | domain | delivery host |
+| `monolit[.]sbs` | domain | delivery host |
+| `devtools8[.]lol` | domain | delivery host |
+| `power-shell[.]cc` | domain | delivery host |
+| `powershell[.]lat` | domain | delivery host |
+| `ps-ps[.]cc` | domain | delivery host |
+| `git-software[.]cc` | domain | delivery host |
+| `quickrun31[.]cc` | domain | delivery host |
+| `appget29[.]tools` | domain | delivery host |
+| `pkgsetup[.]cc` | domain | delivery host |
+| `pkgload2[.]tools` | domain | delivery host |
+| `fastpkg64[.]cc` | domain | delivery host |
+| `bloodcheats[.]biz` | domain | delivery host |
+| `toolget2[.]lol` | domain | delivery host \| next-stage host |
+| `appkit69[.]lol` | domain | host with the same page |
+| `192.162.199[.]246` | IP address | host with the same page |
+| `192.162.199[.]249` | IP address | host with the same page |
+| `trust-soft[.]cc` | domain | host with the same page |
+| `hxxps://telegra[.]ph/Clear-ridge-11-10` | URL | dead-drop page |
+| `hxxps://telegra[.]ph/Canvas-grove-11-19` | URL | dead-drop page |
+| `0x1ee6A331881102B84d2DebdD5eefd2E591a65f14` | contract address | dead-drop smart contract |
+| `0x45a7B8fAec623508bd68be535Cc7618f283ddB48` | contract address | dead-drop smart contract |
+| `0x8bAddf058D11005360900a0542484eE446F2d494` | wallet address | contract deployer wallet |
+
+The 599 lure repositories are listed only in [indicators.csv](indicators.csv). 324 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
 
 ## Files
 
-| SHA-256 |
-| --- |
-| `fbaeb724f58c6c90c38e1af9333b265dabe6e6f78509b47a21da9f9db0db23ec` |
-| `75cae8dc8680c83a30588f24bfb2902071396117b8fd48a982f8ab8d031ecc9d` |
-| `df3a3973900153a363e21385ca3394addac8d52c7547827dc334ebff75ee451b` |
-| `9f293cda819b74342bb598291010ee02a96af71eb2dabc7ab4c94edea21afa9c` |
-| `9974033ff14688dba81c1e48a8cf0d4237815ea4c185c8a09fe584812457b576` |
-| `8a826a8d766d2fe7b0106e9435f319d8db02178a93a74cbdfa43c9094bf0c334` |
-| `eef29c3207e463e789555d227c0aae4013cd0d457f80c157b7eb59dcce89ba6f` |
+| SHA-256 | What it is |
+| --- | --- |
+| `fbaeb724f58c6c90c38e1af9333b265dabe6e6f78509b47a21da9f9db0db23ec` | loader script |
+| `75cae8dc8680c83a30588f24bfb2902071396117b8fd48a982f8ab8d031ecc9d` | loader script |
+| `df3a3973900153a363e21385ca3394addac8d52c7547827dc334ebff75ee451b` | archive |
+| `9f293cda819b74342bb598291010ee02a96af71eb2dabc7ab4c94edea21afa9c` | info-stealer program |
+| `9974033ff14688dba81c1e48a8cf0d4237815ea4c185c8a09fe584812457b576` | info-stealer program |
+| `8a826a8d766d2fe7b0106e9435f319d8db02178a93a74cbdfa43c9094bf0c334` | archive |
+| `eef29c3207e463e789555d227c0aae4013cd0d457f80c157b7eb59dcce89ba6f` | macOS program |

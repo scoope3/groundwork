@@ -76,7 +76,7 @@ This small PowerShell kit is what the paste command of some cracked-program page
 ## Contents
 
 * `feed/` has the IOC feed, and each day with something new has its own set of files with what was first published that day (CSV, STIX-style JSON, MISP JSON). There is also a rolling 30-day CSV of what is published now. Every CSV row and every MISP attribute names its case and the evidence types behind it.
-* `cases/` has one directory per published case, with the write-up, a count of its indicators by role, and `indicators.csv` with the scope and evidence type of each row.
+* `cases/` has one directory per published case, with the write-up, a table of its indicators, and `indicators.csv` with every indicator and the scope and evidence type of each row. E-mail addresses, and lure repositories when a case has more than 50, are listed only in `indicators.csv`.
 * `METHOD.md` explains what the columns and feed files mean, and how far each kind of evidence reaches.
 
 The tools I use to find this are private and not in this repository.

@@ -135,20 +135,20 @@ Only version 0.2.0.post4 was read, so it is not known whether the remote command
 ## Notes
 
 - I read the code on the night of 2026-11-16, before the public OSV entry of 2026-11-17 and separately from Amazon Inspector and kam193. This page does not claim to be the first to notice the package. The timeline is in UTC, where my notes were saved on 2026-11-17.
-- The two file hashes on this page are the source archive and the wheel of version 0.2.0.post4.
+- In the file list, the hash that begins with `8428843d` is the installable file (wheel) of version 0.2.0.post4, and the one that begins with `3bcb4c43` is its source archive.
 - OSV lists six versions, 0.2.0, 0.2.0.post1 to 0.2.0.post4 and 0.2.0.post6.
 
 ## Indicators
 
 You can find the one indicator for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| malicious package | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `pypi:mcp-aevo-server` | package | malicious package |
 
 ## Files
 
-| SHA-256 |
-| --- |
-| `8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc` |
-| `3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6` |
+| SHA-256 | What it is |
+| --- | --- |
+| `8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc` | archive |
+| `3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6` | archive |

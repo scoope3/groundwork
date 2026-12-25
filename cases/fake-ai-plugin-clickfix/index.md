@@ -232,8 +232,16 @@ The landing pages and the loader hosts were loaded in a sandbox, where the Windo
 
 You can find all 11 indicators for this case in [indicators.csv](indicators.csv).
 
-| Role | Count |
-| --- | --- |
-| loader script host | 7 |
-| fake plugin page host | 3 |
-| decoded server name | 1 |
+| Indicator | Type | Role |
+| --- | --- | --- |
+| `tech-nano-plugins[.]net` | domain | decoded server name |
+| `dev-gitools[.]pro` | domain | loader script host |
+| `supportpromo[.]shop` | domain | loader script host |
+| `plugin-tool[.]pro` | domain | loader script host |
+| `appload19[.]tools` | domain | loader script host |
+| `getpkg0[.]tools` | domain | loader script host |
+| `devtool[.]ruball[.]cl` | domain | loader script host |
+| `installs78[.]tools` | domain | loader script host |
+| `my-pluginshare[.]net` | domain | fake plugin page host |
+| `plugin-share[.]net` | domain | fake plugin page host |
+| `share-plugins[.]com` | domain | fake plugin page host |
