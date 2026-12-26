@@ -1,0 +1,1170 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-26",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "activation-full.cc",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host;lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "activation-pro.cc",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host;lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "activation-tunel.xyz",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "byte13.activation-tunel.xyz",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "orion.activation-tunel.xyz",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "stack.activation-tunel.xyz",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "win.activation-tunel.xyz",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "chilymove.net",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host;lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "gerhodd.com",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host;third_party_c2"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "delta89.gerhodd.com",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "prime.gerhodd.com",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "prime87.gerhodd.com",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "solar.gerhodd.com",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "vega.gerhodd.com",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "win.gerhodd.com",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "hidread.net",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host;lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "key-gateway.cc",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host;lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "license-gateway.cc",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host;lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "release-activator.xyz",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "unlock-tools.org",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/71chili/logseq-novara-knowledge-vault",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/A188-ux/warframe-solvian",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/AnjaliShaw12/darktable-merlorin",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Atharv919697/skill-forge",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Divyanshu1969/filmora-license-short-video-studio",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Ecleanhue/terraria-coop-free-boss-rush",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Evans-Lusungu/supabase-guide-first-app-backend",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Liligeometry/valorant-falan",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/MoonXd2/cookdiary",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Redostart/valheim-server-startup-remedy",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Samywilsonh/autodesk-cfd-desktop",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/SwagatikaD/freecad-orvorin",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Teja2260/pc-inspector-file-recovery",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/apollen27983/torch-forge",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/bientoel-ctrl/substance-3d-painter-tacelan",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/burakalakesh/silver-rpg-archive",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/enrickvv/valheim-coop-ledelan",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/king68-hub/warzone-aimbot-esp-tracker",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/kirtiiii14-oss/dlss-swap",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mahirajmeri10-lab/Mistfall-Sovereign-Protocol",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/malihaafzal927droid/wardogs-assistent-cheat",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mdfaisalamanullah/r-e-p-o-bepinex-host-mod-menu-nodemar",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mindspaceapp/team-fortress-2-kalelan",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mobilelegendsak47-sketch/xeno-bootstrapper-v1-60-direct-desktop-tabalan",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ndvuuuu/antfs-wire-go",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/nicorodx/xeno-roblox-desktop-enhancer",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/openartem2000-dev/windows-activation-automation",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/peradmagroup/HitFilm-VFX-Workflow-Guide",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/seinz100754-eng/vt-warden",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/shelot2004/Ear-Training-Companion",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/suryaprakashreddy9696/deadlock-aimbot-esp",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/towojma123/Xara-Designer-Pro-Vector-Suite",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/usa4400/cookdiary",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/vccodemaster8835/learning-play-framework",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/yukifitia-ui/youtube-userscript-focus-mode",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/AccountantCupola/bandwidth-monitor-windows",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/AmberVeteran/intel-xtu-utility-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Beatduremedy64/tweakbit-pcspeedup-optimizer-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Blizzardphikey24/pc-analyzer-kit-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/BrakemanPersist/font-cache-rebuild-windows-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/CentralBusinessBlaze/memreduct-hub-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ComptrollerVitalize/advanced-systemcare-2026-pc-utility",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ComptrollerVitalize/hdd-health-monitor-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/CorporateBarrow/uefi-boot-repair-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DamInvestigatorClip/roblox-optimizer-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DelugeStaffControl/startup-manager-windows-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DestroyerComply8/registry-health-scanner-utility-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/DimCoxswainFlash/tweaking-com-windows-repair-setup-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Drizzleenbearing/ai-optimizer-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Echovidesignate/roblox-boost-tuner-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ExteriorBull/windows-repair-toolbox-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/FlintCobraCool/network-latency-fixer-windows",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Fogbinrotation/intel-xtu-utility-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/FutureSenseiTackle/outbyte-pc-repair-windows-11-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Gleamgrigame/disk-health-checker-windows",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Harmonicerpop/pe-import-analyzer-desk-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/InertiaDonorMound/auslogics-boostspeed-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Layerpistable79/reimage-repair-windows-11-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/LibraryLeechFlash/latencymon-toolkit-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Libraryclishack/clipboard-history-manager-windows-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/MergeTrailPanel/system-cache-cleaner-panel-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Moatbetweenimplode/windows-repair-toolbox-installer-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/NightingaleHonor/macrium-reflect-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/NoonGeomancer/windows-performance-booster-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Outeriareproduce/reimage-repair-toolkit",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Partzyatypify/clipboard-manager-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/PassWatchman/nova-game-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/PebblePixelSoul8/task-manager-alternative-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/PheasantAdze/throttlestop-forge-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/SenseiExecutive/windows-boot-optimizer-console-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Stalkerbeyondstrait/directx-repair-tool-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/SteamFurnish/macrium-reflect-windows-11-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/StellarBison/restoro-windows-11-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/StoneCookHost/windows-store-reset-tool-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/SwordsmanOutlet/pc-optimizer-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/TeamPathSupervise/onedrive-disable-tool-windows-11",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ToothBailiffFreeze/razer-cortex-toolkit",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Toothoverabide/parkcontrol-console-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Townbetweenchannel/raw-input-buffer-tool-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/WarlordEmancipate/restoro-setup",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/adrian-ward1987/coolmuster-android-sync-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ampsaviorbuild/process-lasso-workbench-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/andrewhuber63/southern-mudding-vvl22-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/baeckerwill1964/code-editor-apex-web",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/bakerjordan58/telegroup-sync-weaver-v2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/bastianschneider93/apex-task-update-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/brandonb871/refract-update-loader",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/brandonjames568/modish-ui-menu-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/carlor4/owlin-script-hub-windows",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/cedrichughes419/blano-adobe-stock-csv-generator",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/chaserpenguinsteal/pe-import-analyzer-windows-module-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/clutchcoralsocket/hosts-file-manager-windows",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/colletjason/cobra-fivem-loading-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/cvogel1982/canvas-eksamensplanlegger-tool",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/danielbaecker75/rivals-script-hub-windows",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/davidedwards44/call-of-duty-script-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/drivemythpattern/process-lasso-workbench-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/drivemythpattern/yu-ai-agent",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/dylan-greenxwb4244/ark-recode-script-utility",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ebaecker/canvas-storm-web-app",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/eedwards85/costeo-adobe-licensing-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/emilhill2000/windows-game-script-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/erikjung2/camera-snapper-preset-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ethan-westqcqg8728/artlandy-resin-tools",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ethanedwards69/canvas-v3-local-first-app",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/evan-colepnrj877/calcsnaps-calculator-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/evanmiller862/instagram-automation-toolkit",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/fischermax931/canvas-cradle-v2-website",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/fross393/davinci-helper-win-2961",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gbaker1957/canvas-mastery-gradebook-bridge",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hanneshoffmann88/consultinghub-win-4825",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hannesschwarz23/grow-a-garden-script-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/hunterpuffinamplify/tweakbit-pc-speed-up-toolkit-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/junglouis984/flappy-pipeline-studio-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/larsk1955/restaurant-tycoon-script-vd53",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/leon-cole86/archonyx-exploit-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/leowestojnz7069/anti-msme-calculator-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/lparker59/bonney-watson-quote-tool",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/marcb1982/apex-mmc-tax-script-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/martin-ross45/ff-mod-menu-script-exec",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mason-krueger1957/cs2-market-skin-radar",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mason-wood889/counterstrike2majorhud-win-6185",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/masonh67/privacy-image-guard-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/matt-klein1978/exchange-rate-compare-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/mattcollet79/case-opener-win-4332",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/milan-moore205/hangman-country-search-script",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/nmueller79/cinematic-flow-video-exec",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/noah-hughes77/coolmuster-heic-converter-2-3-14-win-9033",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/noah-price94/cyberpunk-fivem-hud-script-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/philipp-vogel1981/emergence-audio-flute-textures",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/polishwizardcollar/reimage-repair-download-2026-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/rafaeljung71/ash4d-local-ai-agent-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/schmidtsven78/calendar-planning-tool",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/schneiderben25/starknet-zk-anticheat-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/schwarzben63/canvas-studio-web-app",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/seanr68/apex-rust-esp-script-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/svenschmidt51/deadlock-internal-script-executor",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/theoberger01/cs2-skins-market-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/u91166nopqr/adobe-prototype-design-hub",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wyrmdriverrecoup/advanced-system-care-installer-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wyrmdriverrecoup/iolo-system-mechanic-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wyrmdriverrecoup/iolo-system-mechanic-setup-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wyrmdriverrecoup/iolo-system-mechanic-windows-11-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wyrmdriverrecoup/razer-cortex-download-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/wyrmdriverrecoup/space-sniffer-setup-suite-2026",
+    "to_ids": true,
+    "comment": "case fake-integrity-scan-pages; lure_repo"
+   }
+  ]
+ }
+}
