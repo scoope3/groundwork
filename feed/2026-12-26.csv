@@ -1,5 +1,5 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
-2026-12-26T17:10:55Z,domain,activation-full.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host;lure_page_host,2026-12-26T04:57:55Z,loader script host | lure page download host,,lure page
+2026-12-26T17:10:55Z,domain,activation-full.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host;lure_page_host,2026-12-22T02:31:21Z,loader script host | lure page download host,,lure page
 2026-12-26T17:10:55Z,domain,activation-pro.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host;lure_page_host,2026-12-26T04:57:55Z,loader script host | lure page download host,,lure page
 2026-12-26T17:10:55Z,domain,activation-tunel.xyz,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-26T04:57:55Z,lure page download host,,lure page
 2026-12-26T17:10:55Z,domain,byte13.activation-tunel.xyz,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-26T04:57:55Z,lure page download host,,lure page
