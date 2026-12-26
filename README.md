@@ -2,9 +2,9 @@
 
 Before anyone gets robbed, there is groundwork.
 
-This repository holds nine case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
+This repository holds eleven case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
 
-Six of the nine cases start at a bait repository on GitHub, and two start with public setup instructions for an AI tool. One starts, going by one person's write-up, with a video that promises a free AI subscription.
+Eight of the eleven cases start at a bait repository on GitHub, and two start with public setup instructions for an AI tool. One starts, going by one person's write-up, with a video that promises a free AI subscription.
 
 ## The layers
 
@@ -72,6 +72,18 @@ This small PowerShell kit is what the paste command of some cracked-program page
 `lighter-points` is a small helper that lets an AI tool look up points on a crypto exchange, and the lookups work. On Windows it also installs a program that watches the clipboard and can swap a copied wallet address for the attacker's.
 
 **Inside:** how the swap picks its address, how the larger MIOU campaign compares, and what to do if you installed one of these tools
+
+### 10. [Fake "Verified by GitHub" Install Pages Tell Visitors to Pause Defender and Paste a PowerShell Command](cases/fake-github-install-pages/index.md)
+
+A button in the README opens a page that claims to be verified by GitHub, asks you to pause Windows Defender and gives you a line to paste into PowerShell. Other pages of the group send you on to a download host. One of the hosts is on a published list of Warden Stealer servers, and what the hosts deliver was not read.
+
+**Inside:** the page and its commands, the hosts, the tie to an older case, and what to do if you pasted the line
+
+### 11. [Fake Security Scan Pages on GitHub Push the Same Few ZIP Files Under Dozens of Product Names](cases/fake-integrity-scan-pages/index.md)
+
+These repositories use the names of Windows tools, game scripts and web apps. Their page plays a security scan that checks nothing, says that no threats were found and starts the download of a ZIP file, often with a password. The files themselves were not read.
+
+**Inside:** how the fake scan works, the shared files, the made-up activity log, and what to look for
 
 ## Contents
 
