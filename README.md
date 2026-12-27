@@ -2,9 +2,9 @@
 
 Before anyone gets robbed, there is groundwork.
 
-This repository holds eleven case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
+This repository holds twelve case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, some have Sigma rules, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
 
-Eight of the eleven cases start at a bait repository on GitHub, and two start with public setup instructions for an AI tool. One starts, going by one person's write-up, with a video that promises a free AI subscription.
+Eight of the twelve cases start at a bait repository on GitHub, and two start with public setup instructions for an AI tool. One starts with a stranger's comment under a GitHub issue, and one, going by one person's write-up, with a video that promises a free AI subscription.
 
 ## The layers
 
@@ -84,6 +84,12 @@ A button in the README opens a page that claims to be verified by GitHub, asks y
 These repositories use the names of Windows tools, game scripts and web apps. Their page plays a security scan that checks nothing, says that no threats were found and starts the download of a ZIP file, often with a password. The files themselves were not read.
 
 **Inside:** how the fake scan works, the shared files, the made-up activity log, and what to look for
+
+### 12. [Fake Fixes in GitHub Issues: One PowerShell Command, Ten Hosts in Three Weeks](cases/fake-fixes-github-issues/index.md)
+
+Somebody reports an error in a GitHub project, and a stranger answers with a line to paste into PowerShell that is said to clear it. The line fetches a script, and the script downloads a program and starts it. What the program does was not read.
+
+**Inside:** the comments and the accounts, how the script changed, the hosts and servers, and what to do if you pasted the line
 
 ## Contents
 

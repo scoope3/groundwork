@@ -24,6 +24,10 @@ A case page lists the indicators of the case in a table with their type and role
 
 E-mail addresses are never in the table, because they may belong to victims. Lure repositories are left out when a case has more than 50 of them. A value that is very long or has unusual characters is left out too, and the table ends after 200 entries. The page says how many of each kind it leaves out. Every indicator is in `indicators.csv`, where it has a row with its scope, evidence type and `description` sentence.
 
+## Detection rules
+
+The Detection section of a case page lists artifacts by log, event ID, field and value, and some pages also carry Sigma rules. The rows and the rules are made from commands, scripts and program code that were read for the case. Some rows also rest on sandbox runs, on public records or on reports by other researchers, who are credited on the page. A rule that looks for text in a command or a script is matched against those collected texts, and a rule for another log, such as the registry, rests on the code alone. Every rule is then run over ordinary scripts and over events recorded on ordinary Windows computers, to see what it hits there by mistake. None of these steps shows that a rule fires during a real attack, so a rule keeps the status experimental until it is proven on recorded events of the behaviour it describes.
+
 ## Indicator columns
 
 Each case directory holds `indicators.csv`, the full current list of what is published for that case. The first four columns name the indicator and the evidence behind it. The next six describe the indicator, and they come only from accepted evidence of that case, except the repository status that `details` can end with. A row with no accepted evidence of a type listed below has those six cells empty. The last column, `source_detail`, is about the repository's README and is described under "Source".
