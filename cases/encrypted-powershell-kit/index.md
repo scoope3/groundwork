@@ -190,7 +190,7 @@ There is no figure for how many people ran the kit's scripts. The pages of the t
 
 ## Indicators
 
-You can find all 36 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 37 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -230,3 +230,4 @@ You can find all 36 indicators for this case in [indicators.csv](indicators.csv)
 | `jsjsdhjdhddjskdhdhdkdjdjdj-png/AnyDesk` | GitHub repository | lure repository |
 | `indra-boop/Claude-Jailbreak-Prompt` | GitHub repository | lure repository |
 | `raiys16514-boop/Canva-Pro` | GitHub repository | lure repository |
+| `Apparitioniupersist/GTA-VI-PC-PORT` | GitHub repository | lure repository |

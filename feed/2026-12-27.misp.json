@@ -116,11 +116,25 @@
     "comment": "case github-lure-page-hops; lure_repo"
    },
    {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/RogueJouninTower/gta-6-density",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; lure_repo"
+   },
+   {
     "type": "domain",
     "category": "Network activity",
     "value": "gta-6-port.cc",
     "to_ids": true,
     "comment": "case encrypted-powershell-kit; loader_script_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Apparitioniupersist/GTA-VI-PC-PORT",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; lure_repo"
    },
    {
     "type": "domain",
@@ -338,6 +352,153 @@
     "value": "file-loader.cc",
     "to_ids": true,
     "comment": "case fake-github-install-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "wincache.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "winsys.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "syscore.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "syslab.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "syslog.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "sfcscan.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "logsys.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "scannow.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "wininit.sbs",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "syscache.cfd",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; loader_script_host"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "135.126.63.96",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; next_stage_host"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "144.31.221.128",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; next_stage_host"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "31.56.189.194",
+    "to_ids": true,
+    "comment": "case fake-fixes-github-issues; next_stage_host"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "541c841c5a3ad6ce200cd162393bbcaace1d42fdc8515e0d68925561a912c188",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "87a8f41a3488b5e7108b3a8513b73b7f25155c78c1b1b944172f3b89d822a188",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "df502311bc045c7266a6cb28e595627b4e9f773930c4ea3284768a99239d56a8",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "68c53d8572f0bf8a751a82af87c4ff71a6bb47e46b600542969fabe261886d43",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "5b14c1bdfd234918bba0c02b9decd529dde0b178a78298103dab144ca6072ffa",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "182f651374f5c609215a604878c5b75d38984f8a6f0b9e19b831dfe9ff21c40f",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "35832610f255d8cf2000e2fb25da2a210e8c63e1482faf67ac501c67f4092c66",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "c1b3b968355edc4521e0d3fa82be1f65a495b556ec73a897999f1fe172facb49",
+    "to_ids": false,
+    "comment": "case fake-fixes-github-issues; file_hash"
    }
   ]
  }

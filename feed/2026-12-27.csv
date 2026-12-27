@@ -14,7 +14,9 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-12-27T03:39:48Z,url,https://github.com/bilaldev23/piggy-mod-menu,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
 2026-12-27T03:39:48Z,url,https://github.com/gaurang1512/youtube-seo-generator,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
 2026-12-27T03:39:48Z,url,https://github.com/tiwariutkarsh985-source/steam-community-market-scraper,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
+2026-12-27T15:42:31Z,url,https://github.com/RogueJouninTower/gta-6-density,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_repo,2026-12-27T15:39:55Z,lure repository,,readme command
 2026-12-27T10:38:13Z,domain,gta-6-port.cc,infrastructure-setup-patterns,encrypted-powershell-kit,loader_script_host,2026-12-27T10:33:54Z,loader script host,,
+2026-12-27T15:42:31Z,url,https://github.com/Apparitioniupersist/GTA-VI-PC-PORT,infrastructure-setup-patterns,encrypted-powershell-kit,lure_repo,2026-12-27T15:39:55Z,lure repository,,readme command
 2026-12-27T03:39:48Z,domain,cdn.gateway-activation.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
 2026-12-27T03:39:48Z,domain,tunnel-release.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
 2026-12-27T03:39:48Z,domain,tunnel-gateway.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
@@ -46,3 +48,24 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-12-27T03:39:48Z,domain,release-activation.cc,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
 2026-12-27T03:39:48Z,domain,private-installer.cc,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
 2026-12-27T03:39:48Z,domain,file-loader.cc,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T15:42:31Z,domain,wincache.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-07T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,winsys.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-08T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,syscore.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-09T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,syslab.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-10T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,syslog.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-18T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,sfcscan.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-19T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,logsys.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-22T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,scannow.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-24T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,wininit.sbs,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-25T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,domain,syscache.cfd,infrastructure-setup-patterns,fake-fixes-github-issues,loader_script_host,2026-12-26T00:00:00Z,loader script host,,
+2026-12-27T15:42:31Z,ip,135.126.63.96,infrastructure-setup-patterns,fake-fixes-github-issues,next_stage_host,2026-12-19T00:00:00Z,next-stage host,,script read
+2026-12-27T15:42:31Z,ip,144.31.221.128,infrastructure-setup-patterns,fake-fixes-github-issues,next_stage_host,2026-12-22T00:00:00Z,next-stage host,,script read
+2026-12-27T15:42:31Z,ip,31.56.189.194,infrastructure-setup-patterns,fake-fixes-github-issues,next_stage_host,2026-12-25T00:00:00Z,next-stage host,,script read
+2026-12-27T15:42:31Z,sha256,541c841c5a3ad6ce200cd162393bbcaace1d42fdc8515e0d68925561a912c188,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,
+2026-12-27T15:42:31Z,sha256,87a8f41a3488b5e7108b3a8513b73b7f25155c78c1b1b944172f3b89d822a188,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,
+2026-12-27T15:42:31Z,sha256,df502311bc045c7266a6cb28e595627b4e9f773930c4ea3284768a99239d56a8,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,
+2026-12-27T15:42:31Z,sha256,68c53d8572f0bf8a751a82af87c4ff71a6bb47e46b600542969fabe261886d43,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,
+2026-12-27T15:42:31Z,sha256,5b14c1bdfd234918bba0c02b9decd529dde0b178a78298103dab144ca6072ffa,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,
+2026-12-27T15:42:31Z,sha256,182f651374f5c609215a604878c5b75d38984f8a6f0b9e19b831dfe9ff21c40f,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,
+2026-12-27T15:42:31Z,sha256,35832610f255d8cf2000e2fb25da2a210e8c63e1482faf67ac501c67f4092c66,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,
+2026-12-27T15:42:31Z,sha256,c1b3b968355edc4521e0d3fa82be1f65a495b556ec73a897999f1fe172facb49,infrastructure-setup-patterns,fake-fixes-github-issues,file_hash,,,,

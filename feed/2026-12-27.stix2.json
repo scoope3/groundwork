@@ -230,6 +230,21 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--5c087e31-23d8-555c-bf12-89098a9fd2b2",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/RogueJouninTower/gta-6-density",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/RogueJouninTower/gta-6-density']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--4f212848-9039-5572-a78c-a95c41145bae",
    "created": "2026-12-27T00:00:00.000Z",
    "modified": "2026-12-27T00:00:00.000Z",
@@ -237,6 +252,21 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-27T00:00:00.000Z",
    "pattern": "[domain-name:value = 'gta-6-port.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0c214c9f-3f49-5ea0-a7d0-4b9a7004fb12",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/Apparitioniupersist/GTA-VI-PC-PORT",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Apparitioniupersist/GTA-VI-PC-PORT']",
    "labels": [
     "malicious-activity",
     "infrastructure-setup-patterns"
@@ -702,6 +732,321 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-27T00:00:00.000Z",
    "pattern": "[domain-name:value = 'file-loader.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--75f17b67-ff33-5383-8a56-629ab74188c0",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain wincache.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'wincache.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--96348a5d-4884-5412-b0c7-2b2c201f7590",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain winsys.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'winsys.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d48ffdd4-b267-54f7-86e8-917d01a66b67",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain syscore.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'syscore.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--17a149c3-7e57-570b-a3d0-2d426fd88ad2",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain syslab.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'syslab.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dbde35ce-053b-52d3-be29-54747dca8846",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain syslog.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'syslog.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--448584a3-1fa3-5fe4-b3f7-c9f4ae39e9a2",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain sfcscan.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'sfcscan.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--52279b1d-cafb-563b-abbd-0d0bcdd75665",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain logsys.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'logsys.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--78da5aba-7dc2-5b6a-b750-31339fc3db05",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain scannow.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'scannow.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--72f9d3b4-6cfb-5e3a-987f-32c20358f79b",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain wininit.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'wininit.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--83ede886-35e7-54e9-8710-b89664c028ff",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain syscache.cfd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'syscache.cfd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--85dbcb8c-7996-50bd-b407-ca8fb8f95da7",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "ip 135.126.63.96",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[ipv4-addr:value = '135.126.63.96']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a988e683-51c8-55e0-92d2-3f9c64a50ad1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "ip 144.31.221.128",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[ipv4-addr:value = '144.31.221.128']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--56c0be52-f8e3-5128-b41a-ed1d15cf4f49",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "ip 31.56.189.194",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[ipv4-addr:value = '31.56.189.194']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e9e46357-76ce-51b1-989b-3305ac67956a",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 541c841c5a3ad6ce200cd162393bbcaace1d42fdc8515e0d68925561a912c188",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '541c841c5a3ad6ce200cd162393bbcaace1d42fdc8515e0d68925561a912c188']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--aebdd054-c684-5296-a161-6e5d0c7b2580",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 87a8f41a3488b5e7108b3a8513b73b7f25155c78c1b1b944172f3b89d822a188",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '87a8f41a3488b5e7108b3a8513b73b7f25155c78c1b1b944172f3b89d822a188']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--60502d2e-9694-540e-86f2-320bef37d5c1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 df502311bc045c7266a6cb28e595627b4e9f773930c4ea3284768a99239d56a8",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'df502311bc045c7266a6cb28e595627b4e9f773930c4ea3284768a99239d56a8']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e0aec059-adda-52ae-b27d-eed76c4625c9",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 68c53d8572f0bf8a751a82af87c4ff71a6bb47e46b600542969fabe261886d43",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '68c53d8572f0bf8a751a82af87c4ff71a6bb47e46b600542969fabe261886d43']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--536f569e-e6ff-5cc2-9ddf-07b81ad8d710",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 5b14c1bdfd234918bba0c02b9decd529dde0b178a78298103dab144ca6072ffa",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '5b14c1bdfd234918bba0c02b9decd529dde0b178a78298103dab144ca6072ffa']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1f5b5efe-a1a6-5e83-a274-4772f2b8128b",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 182f651374f5c609215a604878c5b75d38984f8a6f0b9e19b831dfe9ff21c40f",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '182f651374f5c609215a604878c5b75d38984f8a6f0b9e19b831dfe9ff21c40f']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e3d3d93c-4183-5ff9-b7e6-bba6f327a0bf",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 35832610f255d8cf2000e2fb25da2a210e8c63e1482faf67ac501c67f4092c66",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '35832610f255d8cf2000e2fb25da2a210e8c63e1482faf67ac501c67f4092c66']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b3e4de46-1971-5bc1-b8b3-9c39c66dfc3d",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 c1b3b968355edc4521e0d3fa82be1f65a495b556ec73a897999f1fe172facb49",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'c1b3b968355edc4521e0d3fa82be1f65a495b556ec73a897999f1fe172facb49']",
    "labels": [
     "malicious-activity",
     "infrastructure-setup-patterns"

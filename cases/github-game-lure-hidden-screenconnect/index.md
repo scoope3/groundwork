@@ -154,7 +154,7 @@ The second script and the installer were not run and the remote-control service 
 
 ## Indicators
 
-You can find all 21 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 22 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -179,6 +179,7 @@ You can find all 21 indicators for this case in [indicators.csv](indicators.csv)
 | `TalonLaborerRace/meteorclient` | GitHub repository | lure repository |
 | `Stratumuodolmen/valorant-hacks` | GitHub repository | lure repository |
 | `jerrykerol416/GTA6-Ported` | GitHub repository | lure repository |
+| `RogueJouninTower/gta-6-density` | GitHub repository | lure repository |
 
 ## Files
 
