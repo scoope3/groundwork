@@ -1,0 +1,47 @@
+published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-27T03:39:48Z,url,https://github.com/Atharv919697/Atharv-2,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/burakalakesh/index.html,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/burakalakesh/NexusClick,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/mahirajmeri10-lab/demo-project2,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/mahirajmeri10-lab/WDT-II-Project,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/malihaafzal927droid/Online-Learning,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,bot-protect.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/malihaafzal927droid/update-online-learning-,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,bot-protect.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/peradmagroup/sukabumiberliterasi,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/shelot2004/josil2-repository,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/shelot2004/nono5-repository,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/Mamajijiutr/Mamajijiutr.github.io,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/Mihoskvs/Mihoskvs.github.io,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
+2026-12-27T03:39:48Z,url,https://github.com/bilaldev23/piggy-mod-menu,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
+2026-12-27T03:39:48Z,url,https://github.com/gaurang1512/youtube-seo-generator,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
+2026-12-27T03:39:48Z,url,https://github.com/tiwariutkarsh985-source/steam-community-market-scraper,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
+2026-12-27T03:39:48Z,domain,cdn.gateway-activation.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-release.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-gateway.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,file-loader.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-gateway.cfd,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-22T02:31:45Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-release.lol,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,activation-gate.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-activation.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,activator-tunnel.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-release.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-latest.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,activation-full.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,release-activation.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,license-gateway.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-enable.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,keyhole-tunnel.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,gwtunnel.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnelfiles.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,pwload.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,key-release.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-pw.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-silent.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,tunnel-exec.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
+2026-12-27T03:39:48Z,domain,activator-release.xyz,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T03:39:48Z,domain,giafroge.biz,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T03:39:48Z,domain,unlocktool.click,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T03:39:48Z,domain,pandoramods.top,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T03:39:48Z,domain,sunnyscript.top,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T03:39:48Z,domain,release-activation.cc,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T03:39:48Z,domain,private-installer.cc,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,
+2026-12-27T03:39:48Z,domain,file-loader.cc,infrastructure-setup-patterns,fake-github-install-pages,lure_page_host,2026-12-27T03:39:48Z,lure page download host,,

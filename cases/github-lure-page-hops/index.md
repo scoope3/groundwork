@@ -224,7 +224,7 @@ This case is separate from [windows-defender-cc-lure-repos](../windows-defender-
 
 ## Indicators
 
-You can find all 4287 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 4302 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -247,4 +247,4 @@ You can find all 4287 indicators for this case in [indicators.csv](indicators.cs
 | `owqkoqoqoqoqoqqoqoo[.]info` | domain | host with the same page |
 | `wdqoqwdkoqdw[.]info` | domain | host with the same page |
 
-The 4259 lure repositories are listed only in [indicators.csv](indicators.csv). 10 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
+The 4274 lure repositories are listed only in [indicators.csv](indicators.csv). 10 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.

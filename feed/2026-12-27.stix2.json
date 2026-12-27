@@ -1,0 +1,696 @@
+{
+ "type": "bundle",
+ "id": "bundle--fbb3dcd1-7eec-5255-8c25-942c2da84c56",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0a3b75cd-b732-53f1-924c-1e716a2ea2f8",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/Atharv919697/Atharv-2",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Atharv919697/Atharv-2']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d0e74880-2aa4-5ee8-811f-2697708497da",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/burakalakesh/index.html",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/burakalakesh/index.html']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a10e7d6f-f86a-54c7-ad44-aaa790aa5a69",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/burakalakesh/NexusClick",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/burakalakesh/NexusClick']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--85075601-f2d6-5a2c-9c55-cd487972ae5e",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/mahirajmeri10-lab/demo-project2",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mahirajmeri10-lab/demo-project2']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a72b2f21-aa8e-5792-92d8-086d71d681a0",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/mahirajmeri10-lab/WDT-II-Project",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/mahirajmeri10-lab/WDT-II-Project']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--03932f04-f97f-534b-8ebd-79358278c237",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/malihaafzal927droid/Online-Learning",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/malihaafzal927droid/Online-Learning']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6bc6373b-5e84-5361-b7d8-665cb59a746b",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/malihaafzal927droid/update-online-learning-",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/malihaafzal927droid/update-online-learning-']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4e1906bc-556f-501e-998a-f6cb6fad5fcc",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/peradmagroup/sukabumiberliterasi",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/peradmagroup/sukabumiberliterasi']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0236f09f-f85e-5bac-a77d-cf9aa34b1f4b",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/shelot2004/josil2-repository",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/shelot2004/josil2-repository']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--27749c27-fdff-5358-bbe6-57fb641593fc",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/shelot2004/nono5-repository",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/shelot2004/nono5-repository']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--313042ab-a54e-5651-bb38-1d376fdd7b21",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/Mamajijiutr/Mamajijiutr.github.io",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Mamajijiutr/Mamajijiutr.github.io']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8019be83-83c9-5342-8b91-4e9d0409458f",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/Mihoskvs/Mihoskvs.github.io",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Mihoskvs/Mihoskvs.github.io']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--499d1c0f-6a4c-5d80-b6fa-f5736a231c8d",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/bilaldev23/piggy-mod-menu",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/bilaldev23/piggy-mod-menu']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--44d522c3-1431-5054-8935-14ee5861e7a9",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/gaurang1512/youtube-seo-generator",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gaurang1512/youtube-seo-generator']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--057a43e3-6370-511d-ad69-f4230dce65cb",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/tiwariutkarsh985-source/steam-community-market-scraper",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/tiwariutkarsh985-source/steam-community-market-scraper']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fd784bc5-2e32-53cd-b3da-9794d23d3309",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain cdn.gateway-activation.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'cdn.gateway-activation.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1f335f8e-80bc-515f-b491-b8e91c43c6a8",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-release.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-release.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fc8b2220-3678-53a5-bffe-757955cdf8d1",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-gateway.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-gateway.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a85dc355-5d86-5333-9d96-6e12adb2f3e3",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain file-loader.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'file-loader.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--48ac11ec-7d9b-51ae-84c8-c5aa1fc4a3d9",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-gateway.cfd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-gateway.cfd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--13df43ca-edde-5014-a077-626d906943a5",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-release.lol",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-release.lol']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--97906226-be7e-5f76-a005-3197df937e98",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain activation-gate.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'activation-gate.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7e17ed49-1fb7-5498-b1dc-254ede3bdf11",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-activation.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-activation.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7b044e1c-2e3c-53fa-90e4-b098fccd880a",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain activator-tunnel.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'activator-tunnel.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c4acfe68-bf0e-5baf-ba8e-f1004fa90ad2",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-release.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-release.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a6fcc8a2-7beb-5131-b911-17f00a4d71fc",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-latest.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-latest.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2f33e956-a21e-586f-85b1-fc49c70cd636",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain activation-full.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'activation-full.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c3e9c911-7ac0-5b97-bd80-d35c598cecdd",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain release-activation.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'release-activation.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--91cd4fac-81f2-5bbe-9a59-ee48923f41fd",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain license-gateway.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'license-gateway.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8bbd599e-64a0-5f23-b17b-dc7c7677b8d3",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-enable.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-enable.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7707880d-048e-5570-a3db-eb281bdaa63b",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain keyhole-tunnel.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'keyhole-tunnel.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--68313cec-c135-5c44-a19d-e5dc458c347a",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain gwtunnel.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'gwtunnel.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3dc81d64-3fb4-5cfc-a1ef-6d1c93cb4dc5",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnelfiles.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnelfiles.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dcda6676-f032-5078-90b6-885f1a552784",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain pwload.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'pwload.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dc888c86-c091-5634-b9a0-f7d8ebcc9306",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain key-release.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'key-release.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8247f40d-0e87-5ce3-984c-38440ef33c53",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-pw.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-pw.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0dc26489-dd3e-57ad-bbc5-f01abe4fff9b",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-silent.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-silent.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b6c7edca-9023-5bd9-8df2-e327014d81ca",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain tunnel-exec.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-exec.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--98db52e2-601a-5beb-8a7f-f7579b59ac50",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain activator-release.xyz",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'activator-release.xyz']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--30e491aa-b789-5c86-8b11-7782198be9b5",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain giafroge.biz",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'giafroge.biz']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5fa47c5e-a57b-5989-8a72-b563da5fa069",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain unlocktool.click",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'unlocktool.click']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f9eb4ba3-d7cb-505b-bddb-f90a887e805f",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain pandoramods.top",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'pandoramods.top']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--28c6b9ad-fa49-58d4-ac21-b495669e5c16",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain sunnyscript.top",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'sunnyscript.top']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--18d5dfa5-30b9-50cc-a865-096d2a3b05b6",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain release-activation.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'release-activation.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3de348bc-fa87-5ea2-9656-945dc1b91854",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain private-installer.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'private-installer.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ac59fe2d-ce18-5bb0-a557-cf21ce044c71",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "domain file-loader.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'file-loader.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}

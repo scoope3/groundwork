@@ -134,7 +134,7 @@ The list is not complete. It holds the pages that could be decoded, and the host
 
 ## Indicators
 
-You can find all 55 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 88 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -158,6 +158,39 @@ You can find all 55 indicators for this case in [indicators.csv](indicators.csv)
 | `win[.]gerhodd[.]com` | domain | lure page download host |
 | `release-activator[.]xyz` | domain | lure page download host |
 | `unlock-tools[.]org` | domain | lure page download host |
+| `activator-release[.]xyz` | domain | lure page download host |
+| `giafroge[.]biz` | domain | lure page download host |
+| `unlocktool[.]click` | domain | lure page download host |
+| `pandoramods[.]top` | domain | lure page download host |
+| `sunnyscript[.]top` | domain | lure page download host |
+| `release-activation[.]cc` | domain | lure page download host |
+| `private-installer[.]cc` | domain | lure page download host |
+| `file-loader[.]cc` | domain | lure page download host |
+| `activation-suite[.]xyz` | domain | lure page download host |
+| `unlock-tool[.]cc` | domain | lure page download host |
+| `cdn[.]gateway-activation[.]cc` | domain | loader script host |
+| `tunnel-release[.]sbs` | domain | loader script host |
+| `tunnel-gateway[.]sbs` | domain | loader script host |
+| `file-loader[.]sbs` | domain | loader script host |
+| `tunnel-gateway[.]cfd` | domain | loader script host |
+| `tunnel-release[.]lol` | domain | loader script host |
+| `activation-gate[.]sbs` | domain | loader script host |
+| `tunnel-activation[.]cc` | domain | loader script host |
+| `activator-tunnel[.]cc` | domain | loader script host |
+| `tunnel-release[.]cc` | domain | loader script host |
+| `tunnel-latest[.]cc` | domain | loader script host |
+| `activation-full[.]sbs` | domain | loader script host |
+| `release-activation[.]sbs` | domain | loader script host |
+| `license-gateway[.]sbs` | domain | loader script host |
+| `tunnel-enable[.]sbs` | domain | loader script host |
+| `keyhole-tunnel[.]sbs` | domain | loader script host |
+| `gwtunnel[.]sbs` | domain | loader script host |
+| `tunnelfiles[.]sbs` | domain | loader script host |
+| `pwload[.]sbs` | domain | loader script host |
+| `key-release[.]sbs` | domain | loader script host |
+| `tunnel-pw[.]sbs` | domain | loader script host |
+| `tunnel-silent[.]sbs` | domain | loader script host |
+| `tunnel-exec[.]sbs` | domain | loader script host |
 | `71chili/logseq-novara-knowledge-vault` | GitHub repository | lure repository |
 | `A188-ux/warframe-solvian` | GitHub repository | lure repository |
 | `AnjaliShaw12/darktable-merlorin` | GitHub repository | lure repository |
