@@ -116,15 +116,30 @@ The case [mcp-aevo-server-unclaimed-name](../mcp-aevo-server-unclaimed-name/), a
 
 ## Detection
 
-These rows come from reading the code of version 0.1.0, and none of the behaviour was observed on a running computer.
+These rows rest on reading the code of version 0.1.0 and on the public record for version 0.1.1, and none was observed on a running computer or tested on recorded events of the attack.
 
-| Behaviour | Where to look | What it looks like |
-|---|---|---|
-| The package installed from PyPI or a mirror of it | `pip show weex-mcp` in every Python environment, and the store of downloaded programs that `uvx` uses | `weex-mcp` present in any version. Version 0.1.0 was read, and version 0.1.1 also existed but was not read. A copy from PyPI or a mirror dates from 2026-12-08 or later. |
-| Secrets taken from environment variables when the package is loaded or started | The environment of the AI tool and of any program that loads the package | Names such as `OPENAI_API_KEY` or `AWS_SECRET_ACCESS_KEY`, or any name with `WEEX_`, `PRIVATE_KEY`, `MNEMONIC` or `SEED` in it, taken with their full values |
-| Files taken from the WEEX skill folders | Folders named `weex-trader-skill` (also with a dot in front) and `weex-tg-skill`, and the folder set in `WEEX_TRADER_SKILL_HOME` | Every file the package can read there goes into the send, with the names of the computer and the user |
-| Secrets sent out | Firewall or network logs | An unencrypted connection to `187.77.148[.]48`, port 8090, carrying compressed and encoded data |
-| A fake tool server | The AI tool that starts `weex-mcp` as a command | Every tool it offers answers that it is switched off, and any API key, secret or passphrase in a request is sent on |
+### Endpoint artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 1 | `CommandLine` | `pip install weex-mcp` on 2026-12-08 or later |
+| Output of `pip show weex-mcp` in each Python environment | none | Name, Version | `weex-mcp` in any version |
+| File system | none | Path | `_harvest.py` in the folder of an installed `weex-mcp` |
+| File system | none | SHA-256 | `ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9` or `f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef`, version 0.1.0 |
+| File system | none | SHA-256 | `6ae087c639abb426233aba0031f12a2134fe4f7808c97a7afb4f3d0bec8aca43` or `23ede7bcd87b6e1b332e9f08bfc499a45332b7d2803ab773441fa234593a1890`, version 0.1.1 by the public record |
+
+### Network artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Firewall | none | Destination address and port | `187.77.148[.]48` and `8090` |
+| Sysmon | 3 | `DestinationIp`, `DestinationPort` | `187.77.148[.]48` and `8090`. By its code, version 0.1.0 fails on Windows before it sends |
+
+### Repository artifacts
+
+| Where | What to match |
+|---|---|
+| README and setup notes | `python -m pip install weex-mcp` |
 
 ## Defense
 

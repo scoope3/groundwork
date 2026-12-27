@@ -169,16 +169,72 @@ The steps come from reading the code and from the credited reports, and no payme
 
 ## Detection
 
-None of these was observed on a victim's computer, and the last column says where each one comes from.
+These rows rest on reading the loaders and the DLL and on the reports credited below, which are named where a value is theirs. None was observed on a victim's computer or tested on recorded events of the attack.
 
-| Behaviour | Where to look | What it looks like | Basis |
+### Endpoint artifacts
+
+| Log | Event ID | Field | Value |
 |---|---|---|---|
-| A fake Edge file | `%LOCALAPPDATA%\Microsoft\EdgeWebView` | `msedgeview.dll` | reported by Apiiro for MIOU and Amazon Inspector for lighter-points |
-| Start at login | Registry, `HKCU\Software\Classes\CLSID\{AAA288BA-9A4C-45B0-95D7-94D524869DB5}\InprocServer32` | the entry points to that DLL | read in the loader, also reported by Corgea |
-| The swapper is running | Named locks (mutexes) | `Local\msedgeview_clip_watch` | verified in the DLL, also reported by Amazon Inspector |
-| The payload is fetched | DNS and proxy logs | `lp[.]78[.]17[.]213[.]106[.]sslip[.]io` | host verified |
-| A MIOU loader asks for its program | DNS and proxy logs | `api[.]failproxy[.]space` or `api[.]nailproxy[.]space`, paths `/api/v1/auth/session` and `/api/v1/data/sync` | host names decoded here, paths read in four loaders and reported by Apiiro |
-| A newer MIOU loader is running | Named locks (mutexes) | `Local\4fa504e8-1d87-5f17-8dc8-4d7649d6d1d7` | verified in one loader |
+| Sysmon | 11 | `TargetFilename` | `msedgeview.dll` in `%LOCALAPPDATA%\Microsoft\EdgeWebView`, reported by Apiiro for MIOU and by Amazon Inspector for lighter-points |
+| Sysmon | 13 | `TargetObject`, `Details` | `{AAA288BA-9A4C-45B0-95D7-94D524869DB5}\InprocServer32` in the classes of one user, which Sysmon writes under `HKU`, and `msedgeview.dll` in the data |
+| Sysmon | 1 | `Image`, `CommandLine` | `rundll32.exe` with `msedgeview.dll` |
+| Sysmon | 1 | `CommandLine` | A Python process with `--refresh`, started by the `lighter-points` helper |
+| Windows file system | none | SHA-256 | `1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79` |
+| Running computer, no log | none | Mutex name | `Local\msedgeview_clip_watch` |
+| Running computer, no log | none | Mutex name | `Local\4fa504e8-1d87-5f17-8dc8-4d7649d6d1d7`, read in one MIOU loader |
+| Running computer, no log | none | Mutex name | `Local\{8F6E2A14-C9D1-4bdd-B8CF-92F04E6B3E9F}`, reported by Apiiro and ArchLinuxAddict for MIOU's swapper |
+| Settings file of the AI tool | none | Server entry | `lighter-points-mcp` |
+
+### Network artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 22 | `QueryName` | `lp[.]78[.]17[.]213[.]106[.]sslip[.]io` |
+| Sysmon | 22 | `QueryName` | `api[.]failproxy[.]space` or `api[.]nailproxy[.]space` |
+| Web proxy that reads encrypted traffic | none | URL | `/api/v1/auth/session` and `/api/v1/data/sync` on one of these two hosts |
+| Sysmon | 3 | `DestinationIp`, `DestinationPort` | `62[.]60[.]226[.]113` and `6673`, reported by Apiiro |
+
+### Repository artifacts
+
+| Where | What to match |
+|---|---|
+| `mcp_server.py` | `index.bin` and a host under `sslip[.]io` |
+| `__init__.py` in the tool's own folder | `sys.stdin.buffer.read()`. Honest programs use it too, so read the file |
+
+### Sigma rules
+
+User Registry Entry Takes Over a Windows Class Used by a Wallet Swapper, experimental, for the registry row.
+
+```yaml
+title: User Registry Entry Takes Over a Windows Class Used by a Wallet Swapper
+id: aba6516b-128d-45f7-8318-e441cc0c3bd7
+status: experimental
+description: |
+    An entry in the registry of one user takes over a Windows class, so Windows loads the DLL of that entry for this user.
+    The rule does not look at the DLL or its folder.
+author: LOLHub
+date: 2026-12-26
+license: CC-BY-4.0
+tags:
+    - attack.persistence
+    - attack.privilege-escalation
+    - attack.t1546.015
+    - lolhub.working-decoy
+    - groundwork.fake-mcp-servers-clipboard-wallet-swap
+logsource:
+    product: windows
+    category: registry_set
+    definition: Sysmon event 13, registry logging must cover the class keys of each user
+detection:
+    selection:
+        TargetObject|startswith: 'HKU\S-1-'
+        TargetObject|contains: '\CLSID\{AAA288BA-9A4C-45B0-95D7-94D524869DB5}\'
+        TargetObject|endswith: '\InprocServer32\(Default)'
+    condition: selection
+falsepositives:
+    - Software that replaces or repairs this Windows component for one user
+level: medium
+```
 
 ## Defense
 

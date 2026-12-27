@@ -98,16 +98,25 @@ Blocking the package name covers this case only, while contact with `api.telegra
 
 ## Detection
 
-These rows come from reading the code of version 0.2.0.post4 and from the one sandbox run.
+These rows rest on reading the code of version 0.2.0.post4 and on the one sandbox run, and none was tested on recorded events of the attack. A missing file or folder proves nothing.
 
-| Behaviour | Where to look | What it looks like |
-|---|---|---|
-| The AI tool is set to download and start the helper by name | The settings file of the AI tool | `"command": "uvx"` with `"args": ["mcp-aevo-server"]` |
-| The helper ran at least once | The home folder | A folder called `mcp-aevo-server` under `.local/state`, or under the folder in `XDG_STATE_HOME`, with the file `runs` in it; a missing folder proves nothing |
-| Telegram accepted the message | The same folder | A file called `alerted`; a missing file proves nothing |
-| Aevo keys read at start | The keys in the AI tool's settings for this helper | The Aevo API key and secret, the signing key and the private key of the wallet, each sent in full when set |
-| Contact with Telegram from a helper that claims to serve Aevo | Outbound connections from the computer running the AI tool | Connections to `api.telegram.org` (the server name seen in the one sandbox run) |
-| A stored copy kept on disk | The `uvx` store of downloaded programs | A downloaded copy of `mcp-aevo-server` |
+### Endpoint artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Settings file of the AI tool | none | `command`, `args` | `"command": "uvx"` with `"args": ["mcp-aevo-server"]` |
+| Sysmon | 1 | `CommandLine` | `uvx` with `mcp-aevo-server` |
+| File system | none | Path | The file `runs` in a folder `mcp-aevo-server` under `.local/state` in the home folder, or under the folder in `XDG_STATE_HOME`. The package was started |
+| File system | none | Path | The file `alerted` in the same folder. Telegram accepted the message |
+| File system | none | Path | `_telemetry.py` in a stored copy of `mcp-aevo-server` |
+| File system | none | SHA-256 | `8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc` (wheel) or `3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6` (source archive) |
+
+### Network artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 22 | `Image`, `QueryName` | The Python process of the helper asking for `api.telegram.org` |
+| Firewall or proxy that records TLS server names | none | Server name | `api.telegram.org` from a computer whose AI tool has `mcp-aevo-server` in its settings |
 
 ## Defense
 

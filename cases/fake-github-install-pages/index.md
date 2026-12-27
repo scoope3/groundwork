@@ -212,19 +212,73 @@ At least 16 of the 35 accounts have older projects of another kind, such as cour
 
 ## Detection
 
-The rows come from reading the pages and the scripts. None of them is proven on recorded events, so test them on your own logs first.
+These rows rest on reading the pages and the 31 stored scripts, and none was tested on recorded events of the attack. A long script is split over several events 4104 with one `ScriptBlockId`, so join them before a search.
 
-| Log | Field | What to look for |
-|---|---|---|
-| PowerShell operational log, event 4104 (script block logging) | `ScriptBlockText` | `tEXt` and `IEND` together with `Add-Type`, or with `GetDelegateForFunctionPointer` and `DefineDynamicAssembly` for the version since 2026-12-18. A long script is split over several events with one `ScriptBlockId`, so join them first |
-| PowerShell operational log, event 4104 | `ScriptBlockText` | `irm` followed by `&(gcm i*x)` or `&('i'+'e'+'x')`. Also `iex(irm '` with one of the paths in the proxy row, such as `/latest/ps`, `/installation/powershell-activator`, `/update/ps-activator`, `/update/ps-release` or `/update/ps-script`. Honest installers use `iex(irm` too, so it needs the path |
-| Sysmon event 1, or Security event 4688 | `Image` and `ParentImage`, or `NewProcessName` and `ParentProcessName` | `csc.exe` started by `powershell.exe` within a minute or so of a download by the same PowerShell. Honest scripts use `Add-Type` too. PowerShell 7 compiles without `csc.exe`, and so does the version since 2026-12-18 |
-| Sysmon event 1, or Security event 4688 with command lines | `CommandLine` | `powershell -NoProfile -ExecutionPolicy Bypass -Command` with `irm` and one of the paths below |
-| Sysmon event 22, or DNS logs | `QueryName` | A host from the indicator list or a subdomain of it, asked for by `powershell.exe` |
-| Web proxy that reads encrypted traffic | URL | The paths `/update/files`, `/update/latest`, `/update/v1`, `/update/v2`, `/update/v3`, `/update/full`, `/update/version`, `/update/release`, `/update/install`, `/update/setup`, `/update/activator`, `/update/ps-release`, `/update/ps-script`, `/update/ps-activator`, `/hex/activation`, `/hex/ps-script`, `/latest/ps` and `/installation/powershell-activator`, and a PNG under `/i/` fetched by PowerShell |
-| Defender operational log, event 5001 | Event ID | Real-time protection switched off shortly before one of the rows above |
+### Endpoint artifacts
 
-A command pasted into a PowerShell window that is already open leaves no new process with that command line. For that case you need script block logging.
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `tEXt`, `IEND` and `Add-Type` in one script, up to 2026-12-16 |
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `tEXt`, `IEND`, `GetDelegateForFunctionPointer` and `DefineDynamicAssembly` in one script, since 2026-12-18 |
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `irm` followed by `&(gcm i*x)` or `&('i'+'e'+'x')` |
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `iex(irm '` with one of the paths in the proxy row. Honest installers use `iex(irm` too, so it needs the path |
+| Sysmon, or Security with command lines on | 1 or 4688 | `CommandLine` | `powershell -NoProfile -ExecutionPolicy Bypass -Command` with `irm` and one of the paths. A command pasted into an open PowerShell window leaves no such event |
+| Sysmon, or Security | 1 or 4688 | `ParentImage` and `Image`, or `ParentProcessName` and `NewProcessName` | `powershell.exe` starting `csc.exe` within a minute of a request in the proxy row, up to 2026-12-16. Honest scripts use `Add-Type` too, and PowerShell 7 compiles without `csc.exe` |
+| Defender Operational | 5001 | none, the event itself | Real-time protection switched off shortly before one of the rows above |
+
+### Network artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Web proxy that reads encrypted traffic | none | URL | `/update/files`, `/update/latest`, `/update/v1`, `/update/v2`, `/update/v3`, `/update/full`, `/update/version`, `/update/release`, `/update/install`, `/update/setup`, `/update/activator`, `/update/ps-release`, `/update/ps-script`, `/update/ps-activator`, `/hex/activation`, `/hex/ps-script`, `/latest/ps` or `/installation/powershell-activator` |
+| Web proxy that reads encrypted traffic | none | URL | A PNG under `/i/` on the host that served one of these paths |
+| Sysmon | 22 | `Image`, `QueryName` | `powershell.exe` asking for a host listed under Indicators or a subdomain of it |
+
+### Repository artifacts
+
+| Where | What to match |
+|---|---|
+| README | No command, and a button that links to the `github.io` page of the same account |
+| Page file, after decoding | `PowerShell / Installer - Install` as the title, or the words `Verified by GitHub` |
+| Page file, after decoding | A host listed under Indicators |
+
+### Sigma rules
+
+PowerShell Script Downloads Data and Names PNG Text Fields, experimental, for the first two endpoint rows.
+
+```yaml
+title: PowerShell Script Downloads Data and Names PNG Text Fields
+id: 159a7a01-4282-439b-8744-ee0ea8851e8e
+status: experimental
+description: |
+    A script block downloads data and names the text field and the end mark of the PNG picture format, as code does that reads such fields.
+    In the one script of the case that was read in full, the text fields held an encoded program and source code.
+author: LOLHub
+date: 2026-12-27
+license: CC-BY-4.0
+tags:
+    - attack.execution
+    - attack.stealth
+    - attack.t1059.001
+    - attack.t1027.009
+    - lolhub.pages-detour
+    - groundwork.fake-github-install-pages
+logsource:
+    product: windows
+    category: ps_script
+    definition: PowerShell script block logging must be switched on (event 4104)
+detection:
+    selection_text:
+        ScriptBlockText|re: '["'']tEXt["'']'
+    selection_end:
+        ScriptBlockText|re|i: '["'']IEND["'']'
+    selection_download:
+        ScriptBlockText|re|i: '\.DownloadData\(|\b(irm|iwr|Invoke-RestMethod|Invoke-WebRequest)\b'
+    condition: all of selection_*
+falsepositives:
+    - Picture tools that download a PNG file and read its description
+level: high
+```
 
 ## Defense
 

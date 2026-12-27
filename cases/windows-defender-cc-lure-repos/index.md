@@ -6,7 +6,7 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/windows-defender
 
 A GitHub page seems to offer a free copy of paid software and asks visitors to paste one line into PowerShell. On the devtools8[.]lol chain, the one followed most closely here, that line starts a loader script, which downloads an archive and an unpacker, and in the sandbox a program from the archive started about six seconds after the loader. Going by a static read of its code, I take that program to be an information stealer built to take browser logins and cookies, wallet data, password-manager data and the folders where developers keep keys and passwords.
 
-About 600 lure repositories are in the indicator file, and between them their commands name about a dozen hosts. The drawing shows the devtools8[.]lol chain, and the program of one other chain, quickrun31[.]cc, was also read. For six of the hosts, windows-defender[.]cc among them, the script was never retrieved for this case, so what those lures deliver was not verified. Public scans do hold copies of the script for two of them, power-shell[.]cc and ps-ps[.]cc (see Links).
+About 600 lure repositories are in the indicator file, and between them their commands name about a dozen hosts. The drawing shows the devtools8[.]lol chain, and the program of one other chain, quickrun31[.]cc, was also read. Four more hosts, windows-defender[.]cc among them, handed out the first script of the [encrypted PowerShell kit](../encrypted-powershell-kit/), which was read from copies in public scans. Public scans hold the loader scripts of powershell[.]lat and fastpkg64[.]cc as well, but their archives were not read, so what those lures deliver was not verified.
 
 ![hand\-drawn diagram from a github readme to the visitor\'s computer and two servers and then dashed lines to three places that hide the server address](images/0ad10a8cc030.png)
 
@@ -139,33 +139,34 @@ The table leaves out the unpacker on purpose. It is reported to be a genuine, st
 | monolit[.]sbs | The loader was never run in a Windows sandbox, and in a Linux sandbox it stopped at its own check for Windows 10 or later. An earlier read of its body, not re-checked since, says it takes its archive from a file-sharing link and its unpacker from a GitHub release on another machine-made account. The archive password reads as powershell[.]lat with one letter dropped and XX in place of the dot |
 | pkgload2[.]tools | The script was retrieved once and is written to download an archive from the same host. The archive was not retrieved, so what it installs is not known |
 | appget29[.]tools | Appears only as the second, macOS command in at least five quickrun31[.]cc lures. Three lures with this command are from 2026-11-17. In a public macOS sandbox the file profiled the machine and showed a fake "System Settings" password prompt |
-| ps-ps[.]cc, git-software[.]cc, windows-defender[.]cc, powershell[.]lat | Scripts never retrieved. The names did not resolve on 2026-11-20 |
-| power-shell[.]cc | Script never retrieved. On 2026-11-20 the command went to Triage and the host returned nothing |
-| fastpkg64[.]cc | Named in the command of a README created on 2026-11-26. Nothing was retrieved |
+| ps-ps[.]cc, power-shell[.]cc | Public scans recorded the loader of trust-soft[.]cc on ps-ps[.]cc from 2026-10-05 to 2026-10-21 and on power-shell[.]cc on 2026-10-19, and the page about the [encrypted PowerShell kit](../encrypted-powershell-kit/) describes the script it fetches. Later that month both had a loader with ten layers of encryption, which asks power-shell[.]cc for the second script. A public scan that asked for that script on 2026-10-24 got a 403. On 2026-11-20 power-shell[.]cc returned nothing to Triage, and ps-ps[.]cc did not resolve |
+| git-software[.]cc, windows-defender[.]cc | Public scans hold the first script of the same kit for both, from 2026-11-01 and from 2026-11-09. Each asks its own host for a second script, which refused the public scans with a 403. The names did not resolve on 2026-11-20, but on 2026-12-24 windows-defender[.]cc answered again |
+| powershell[.]lat | A public scan of 2026-11-10 holds the script. Its archive was not read. The name did not resolve on 2026-11-20 |
+| fastpkg64[.]cc | Named in the command of a README created on 2026-11-26. A public scan of 2026-11-30 holds the script. Its archive was not read |
 | bloodcheats[.]biz | Linked by four READMEs on 2026-12-01, outside a command. Its front page is a storefront for game cheats with Download buttons. No archive or program file was requested while it loaded, and none was retrieved |
 
-Others had written up these lures earlier. The researcher Zero-winter described fake cracked-software repositories with bought stars on 2026-09-04, and from 2026-10-05 a daily trending-repository scanner (wenxiu216/github-scout) printed lure READMEs from this campaign. Zero-winter reports a different chain for an earlier host with the same script path as ps-ps[.]cc and power-shell[.]cc, and HiLleywyn/ward reports one for git-software[.]cc.
+Others had written up these lures earlier. The researcher Zero-winter described fake cracked-software repositories with bought stars on 2026-09-04, and from 2026-10-05 a daily trending-repository scanner (wenxiu216/github-scout) printed lure READMEs from this campaign. Zero-winter's post also describes the encrypted PowerShell kit on github-software[.]su, an earlier host with the same script path as ps-ps[.]cc and power-shell[.]cc. HiLleywyn/ward reports a different chain for git-software[.]cc.
 
 ## Infrastructure
 
 ### Hosts
 
-The counts are as of 2026-11-30, and some of the counted repositories are not in `indicators.csv`. The earliest date is the first commit where it is known and the last push otherwise. The online column counts only repositories whose status is known, and the last column gives the day a copy of the loader script was retrieved, or was fetched in a Triage run.
+The counts are as of 2026-11-30, and some of the counted repositories are not in `indicators.csv`. The earliest date is the first commit where it is known and the last push otherwise. The online column counts only repositories whose status is known, and the last column gives the day a copy of the loader script was retrieved, was fetched in a Triage run or was first stored by a public scan.
 
 | Host | Registered | Registrar | Repos | Earliest | Last known online | Loader |
 |---|---|---|---|---|---|---|
-| ps-ps[.]cc | 2026-09-28 | NiceNIC | 206 | 2026-10-01 | 203 of 206 | no |
+| ps-ps[.]cc | 2026-09-28 | NiceNIC | 206 | 2026-10-01 | 203 of 206 | in a public scan, 2026-10-05 |
 | monolit[.]sbs | 2026-11-11 | Hosting Concepts | 139 | 2026-10-30 | 76 of 136 | 2026-11-18 |
 | quickrun31[.]cc | 2026-11-10 | Dynadot | 35 | 2026-11-12 | 0 of 35 | in Triage, 2026-11-20 |
-| power-shell[.]cc | 2026-10-14 | NiceNIC | 34 | 2026-10-18 | 34 of 34 | no |
-| windows-defender[.]cc | 2026-11-04 | NiceNIC | 23 | 2026-11-08 | 7 of 23 | no |
+| power-shell[.]cc | 2026-10-14 | NiceNIC | 34 | 2026-10-18 | 34 of 34 | in a public scan, 2026-10-19 |
+| windows-defender[.]cc | 2026-11-04 | NiceNIC | 23 | 2026-11-08 | 7 of 23 | in a public scan, 2026-11-09 |
 | pkgload2[.]tools | 2026-11-22 | Dynadot | 3 | not known | not known | 2026-11-26 |
-| fastpkg64[.]cc | 2026-11-25 | Dynadot | 3 | not known | not known | no |
+| fastpkg64[.]cc | 2026-11-25 | Dynadot | 3 | not known | not known | in a public scan, 2026-11-30 |
 | devtools8[.]lol | 2026-10-10 | Dynadot | 1 | 2026-11-06 | 1 of 1 | 2026-11-18 |
-| powershell[.]lat | 2026-10-26 | NameSilo | 1 | 2026-11-01 | 1 of 1 | no |
-| git-software[.]cc | 2026-10-28 | NiceNIC | 1 | 2026-11-04 | 1 of 1 | no |
+| powershell[.]lat | 2026-10-26 | NameSilo | 1 | 2026-11-01 | 1 of 1 | in a public scan, 2026-11-10 |
+| git-software[.]cc | 2026-10-28 | NiceNIC | 1 | 2026-11-04 | 1 of 1 | in a public scan, 2026-11-01 |
 | pkgsetup[.]cc | 2026-11-18 | Dynadot | 1 | 2026-11-21 | 0 of 1 | 2026-11-26 |
-| toolget2[.]lol | 2026-11-02 | Dynadot | 1 | 2026-11-03 | 1 of 1 | no |
+| toolget2[.]lol | 2026-11-02 | Dynadot | 1 | 2026-11-03 | 1 of 1 | in a public scan, 2026-11-04, not read |
 | appget29[.]tools | 2026-11-15 | Dynadot | 0 | not known | not known | in Triage, 2026-11-20 |
 
 The toolget2[.]lol repository already gave GitHub's 404 page on 2026-11-30, and its last recorded status is older than that. pkgload2[.]tools also appears as the macOS command in lures for pkgsetup[.]cc. For the two .tools names the public registration service gave no record on 2026-12-11.
@@ -180,12 +181,12 @@ Nameservers, addresses and public scans on urlscan.io link many of these hosts, 
 
 *Links found between hosts\. A link does not prove one owner\, and the boxes show only the links described in the text*
 
-- **spicas[.]top nameservers.** On 2026-12-22 ps-ps[.]cc, git-software[.]cc and windows-defender[.]cc shared coral[.]spicas[.]top and harbor[.]spicas[.]top. A host in [encrypted-powershell-kit](../encrypted-powershell-kit/) used them too, and whether they belong to a provider or to the actor is not known. Public scans from November show all three hosts on 109.238.86[.]133, an address other sites may use too.
-- **Same loader script.** A public scan of 2026-09-21 recorded a loader script on trust-soft[.]cc that is the same, byte for byte, as on power-shell[.]cc and ps-ps[.]cc. The case [encrypted-powershell-kit](../encrypted-powershell-kit/) describes the scripts trust-soft[.]cc served.
+- **spicas[.]top nameservers.** On 2026-12-22 ps-ps[.]cc, git-software[.]cc and windows-defender[.]cc shared coral[.]spicas[.]top and harbor[.]spicas[.]top. A host in [encrypted-powershell-kit](../encrypted-powershell-kit/) used them too, and whether they belong to a provider or to the actor is not known. Public scans from November show all three hosts on 109.238.86[.]133, an address that dozens of other sites used too. On 2026-12-24 windows-defender[.]cc answered from 85.193.69[.]72 and 185.7.214[.]205, where hosts of the same kit stood in December.
+- **Same loader script.** A public scan of 2026-09-21 recorded a loader script on trust-soft[.]cc that is the same, byte for byte, as on ps-ps[.]cc from 2026-10-05 and on power-shell[.]cc on 2026-10-19. It asks trust-soft[.]cc for the next script, which the case [encrypted-powershell-kit](../encrypted-powershell-kit/) describes.
 - **Cloudflare nameservers.** The pair adaline[.]ns[.]cloudflare[.]com and drake[.]ns[.]cloudflare[.]com serves devtools8[.]lol, toolget2[.]lol, quickrun31[.]cc, pkgsetup[.]cc and fastpkg64[.]cc, and also the two stealer servers. appget29[.]tools used the pair on 2026-11-20.
 - **Same web page.** Public scans recorded the same main document, byte for byte, on appget29[.]tools, fastpkg64[.]cc, pkgload2[.]tools and quickrun31[.]cc, and also on appkit69[.]lol, 192.162.199[.]246 and 192.162.199[.]249, though the match alone does not show that the last three delivered anything. The document was also recorded on appload19[.]tools, a host of [fake-ai-plugin-clickfix](../fake-ai-plugin-clickfix/), and 192.162.199[.]249 also carried the page of pkgsetup[.]cc.
 
-Eight of the fourteen names, the thirteen in the table and bloodcheats[.]biz, still answered with an address on 2026-12-11. power-shell[.]cc was on 196.251.107[.]72 and bloodcheats[.]biz on 45.128.234[.]8, addresses that other sites may use too. By 2026-12-22 pkgsetup[.]cc, quickrun31[.]cc and powershell[.]lat were on hold at their registrars.
+Eight of the fourteen names, the thirteen in the table and bloodcheats[.]biz, still answered with an address on 2026-12-11. power-shell[.]cc was on 196.251.107[.]72, where public scans show only hosts of this case and of the encrypted PowerShell kit, and bloodcheats[.]biz on 45.128.234[.]8, an address that other sites may use too. By 2026-12-22 pkgsetup[.]cc, quickrun31[.]cc and powershell[.]lat were on hold at their registrars.
 
 ### Wallet
 
@@ -225,25 +226,118 @@ The sandbox runs started with the loader script and showed steps 3 and 4, while 
 
 ## Detection
 
-These rows come from the README text, the public Triage runs and the static reading of the stealer's code. The stealer itself was never observed taking anything.
+These rows rest on the README commands, public scans, the public Triage runs and the static reading of the two stealer builds, and none was tested on recorded events of the attack. Values marked "from the code" were not seen in a run, and addresses are defanged, so take the brackets out before a search.
 
-| Behaviour | Where to look | What it looks like |
-|---|---|---|
-| A README that asks you to paste a PowerShell command | GitHub repositories that offer paid software for free | One of the forms under The command, with the alias found by a lookup, the command spelled out, or the host name split in two |
-| A README that asks you to lower your protection | The README's troubleshooting section | A request to pause real-time antivirus protection and run the setup again, and on windows-defender[.]cc lures a request for an administrator terminal |
-| Two downloads straight after the loader runs | Process starts and web proxy logs | In the devtools8[.]lol run, curl fetching a password-protected archive and an unpacker from toolget2[.]lol, and in the quickrun31[.]cc and pkgsetup[.]cc runs an archive and an unpacker fetched from the host itself |
-| An archive opened with a password | Folders under `%LOCALAPPDATA%` | In the devtools8[.]lol run, the unpacker, reported to be a stock UnRAR build, writing the archive's contents to a folder there |
-| A short-lived program from the archive | Process starts | In the devtools8[.]lol run it started about 6.3 seconds in and exited at about 10.1 seconds with no network traffic, and in the quickrun31[.]cc and pkgsetup[.]cc runs it started svchost.exe |
-| A server lookup outside the program | DNS and proxy logs | A request for a specific telegra[.]ph page or a call to a specific Polygon contract, as read from the code |
-| A connection to the stealer's server | Firewall and DNS logs | `meta3[.]grovestack[.]one:443` or `log[.]travelvault[.]today:443`, as decrypted from the two builds; neither server was contacted and no run showed a connection |
-| Access to developer keys and passwords | The folders and files `.ssh`, `.aws`, `.kube` and `.env` | Files where developers keep keys and passwords, which the stealer's code is built to take |
-| A fake password prompt on a Mac | The screen after running the macOS command from a lure | A "System Settings" password prompt from the file served by appget29[.]tools, seen in a public macOS sandbox |
+### Endpoint artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `irm` with its answer piped into `&(gcm i*x)`, or `&(gal ie*)` in front of `(irm` |
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `irm` with a host joined from quoted pieces, such as `("monolit" + "[.]sbs")` |
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `irm` with `/powershell/Loader.ps1`, `/updater/Fix.ps1`, `/updater/KB5062087.ps1`, `/ps/Setup.ps1` or `/ps/Update.ps1`. The first path also comes with a plain `iex` or `Invoke-Expression` |
+| Sysmon | 1 | `ParentImage`, `Image`, `CommandLine` | `powershell.exe` starting `curl.exe` with `-o` and a file in `\AppData\Local\Temp\SetupCache954\` |
+| Sysmon | 11 | `TargetFilename` | `67q65idtq.rar` and `qx036q.exe` in `\AppData\Local\Temp\SetupCache954\` |
+| Sysmon | 1 | `Image`, `CommandLine` | `qx036q.exe`, the unpacker, with `x -y -idq -p` and a `.rar` file |
+| Sysmon | 1 | `Image` | `\AppData\Local\SetupCache954\bh3xm14ke1.exe` |
+| Sysmon | 1 | `ParentImage`, `Image` | `pt12owjk2s.exe` starting `svchost.exe` |
+| Sysmon, set to record SHA-256 | 1 | `Hashes` | `9f293cda819b74342bb598291010ee02a96af71eb2dabc7ab4c94edea21afa9c` or `9974033ff14688dba81c1e48a8cf0d4237815ea4c185c8a09fe584812457b576` |
+| Defender Operational | 5001 | none, the event itself | Real-time protection switched off shortly before one of the rows above |
+| macOS file system | none | SHA-256 | `eef29c3207e463e789555d227c0aae4013cd0d457f80c157b7eb59dcce89ba6f` |
+
+### Network artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 22 | `Image`, `QueryName` | `powershell.exe` or `curl.exe` asking for a delivery host listed under Indicators |
+| Sysmon | 22 | `QueryName` | `meta3[.]grovestack[.]one` or `log[.]travelvault[.]today`, from the code |
+| Web proxy that reads encrypted traffic | none | URL | `telegra[.]ph/Clear-ridge-11-10` or `telegra[.]ph/Canvas-grove-11-19`, from the code |
+| Web proxy that reads encrypted traffic | none | Request body | `0x1ee6A331881102B84d2DebdD5eefd2E591a65f14` or `0x45a7B8fAec623508bd68be535Cc7618f283ddB48` in any letter case, from the code |
+
+### Repository artifacts
+
+| Where | What to match |
+|---|---|
+| README | `irm` together with `&(gcm i*x)`, `&(gal ie*)` or a host in two quoted pieces |
+| README | Labels for distribution type, platform, file size and "mirror sync" beside a PowerShell command |
+| README | A request to pause real-time protection and run the setup again |
+
+### Sigma rules
+
+Downloaded Text Run Through a Wildcard Command Lookup, experimental, for the first endpoint row.
+
+```yaml
+title: Downloaded Text Run Through a Wildcard Command Lookup
+id: f79eb162-a46a-4c94-bb1b-785414cf26b8
+status: experimental
+description: |
+    A script block downloads with the REST download command of PowerShell and runs a command that it finds with a wildcard.
+    The wildcard can give the command that runs text, so the name of that command never appears.
+author: LOLHub
+date: 2026-12-26
+license: CC-BY-4.0
+tags:
+    - attack.execution
+    - attack.stealth
+    - attack.t1059.001
+    - attack.t1204.004
+    - attack.t1027.010
+    - lolhub.readme-paste-trap
+    - groundwork.windows-defender-cc-lure-repos
+    - groundwork.fake-ai-plugin-clickfix
+logsource:
+    product: windows
+    category: ps_script
+    definition: PowerShell script block logging must be switched on (event 4104)
+detection:
+    selection_lookup:
+        ScriptBlockText|re|i: '&\s*\(\s*(gcm|gal|Get-Command|Get-Alias)\s+(-[a-z]+\s+)?["'']?(i[nvokexprs-]*)?[*?][invokexprs*?-]*["'']?[\s)]'
+    selection_piped:
+        ScriptBlockText|re|i: '\b(irm|Invoke-RestMethod)\b[^;\r\n]*\|\s*&\s*\('
+    selection_first:
+        ScriptBlockText|re|i: '&\s*\([^)\r\n]*\)[^;|\r\n]*\b(irm|Invoke-RestMethod)\b'
+    condition: selection_lookup and (selection_piped or selection_first)
+falsepositives:
+    - Training, test and hunting scripts that hold this trick as text
+level: medium
+```
+
+PowerShell Download From an Address Glued From Quoted Pieces, experimental, for the second endpoint row.
+
+```yaml
+title: PowerShell Download From an Address Glued From Quoted Pieces
+id: 410d6b61-7d51-457b-b70a-98a752989c91
+status: experimental
+description: |
+    The address given to the REST download command is written as quoted pieces joined with a plus sign, so the host never appears as one string.
+    An opening piece that holds a variable is left out.
+author: LOLHub
+date: 2026-12-26
+license: CC-BY-4.0
+tags:
+    - attack.execution
+    - attack.stealth
+    - attack.t1059.001
+    - attack.t1027
+    - lolhub.readme-paste-trap
+    - groundwork.windows-defender-cc-lure-repos
+logsource:
+    product: windows
+    category: ps_script
+    definition: PowerShell script block logging must be switched on (event 4104)
+detection:
+    selection:
+        ScriptBlockText|re|i: '\b(irm|Invoke-RestMethod)\b\s*(-Uri\s+)?\(?\s*["''][^"''$\r\n]*["'']\s*\+\s*["'']'
+    condition: selection
+falsepositives:
+    - Scripts that join a fixed base address and a fixed path
+level: medium
+```
 
 ## Defense
 
 **If you ran the command on Windows**
 
-- Take the computer off the network, and assume that browser logins and cookies, wallet data, password-manager data and the contents of `.ssh`, `.aws`, `.kube` and `.env` may have been taken. The programs read from the devtools8[.]lol and quickrun31[.]cc chains were built to take them, and what most of the other hosts deliver was not verified.
+- Take the computer off the network, and assume that browser logins and cookies, wallet data, password-manager data and the contents of `.ssh`, `.aws`, `.kube` and `.env` may have been taken. The programs read from the devtools8[.]lol and quickrun31[.]cc chains were built to take them, and what most of the other hosts deliver was not verified. For ps-ps[.]cc, power-shell[.]cc, git-software[.]cc and windows-defender[.]cc see also the page about the [encrypted PowerShell kit](../encrypted-powershell-kit/).
 - From a different device that you trust, change the passwords saved in the browser and the password manager, and sign out every other session.
 - Move any funds held in a wallet on that computer to a new wallet set up on a clean device.
 - Replace every key and password kept in the `.ssh`, `.aws`, `.kube` and `.env` folders and files on that computer.
@@ -255,7 +349,7 @@ These rows come from the README text, the public Triage runs and the static read
 
 **For defenders**
 
-- Search DNS, proxy and firewall logs for the hosts in the indicator list, including the delivery hosts whose scripts were never retrieved. A connection to a host with the role "host with the same page" does not by itself show that a computer was infected.
+- Search DNS, proxy and firewall logs for the hosts in the indicator list, including the delivery hosts whose downloads were not read. A connection to a host with the role "host with the same page" does not by itself show that a computer was infected.
 - Block the two telegra[.]ph pages and watch for calls to the two Polygon contracts, and leave the services themselves open.
 - Do not read a quiet sandbox run or a normal exit code as a clean result, because the program checks for analysis machines and, if the static reading is right, exits with code 0 when a check makes it quit.
 - Report the repositories in the `lure_repo` rows to GitHub, and tell users that a README asking them to paste a PowerShell command and pause their antivirus is a warning sign.
@@ -321,3 +415,9 @@ The 599 lure repositories are listed only in [indicators.csv](indicators.csv). 3
 | `9974033ff14688dba81c1e48a8cf0d4237815ea4c185c8a09fe584812457b576` | info-stealer program |
 | `8a826a8d766d2fe7b0106e9435f319d8db02178a93a74cbdfa43c9094bf0c334` | archive |
 | `eef29c3207e463e789555d227c0aae4013cd0d457f80c157b7eb59dcce89ba6f` | macOS program |
+| `7bc6e086ef46bf96d8badefc7905be41f1bd17ad14b5bc117d0bae55c1c3b368` | loader script |
+| `ece811d41f71e1bd20791cc5a228adb5d04b905d1307cb27608b80dfce1befcb` | loader script |
+| `366a763fcd6980a1954d05c0625306ff1db57d0902376961efbc0c4e2b0c0d80` | loader script |
+| `0d13e956cd34db3481e7998ae91efffb75be7c7288061532358c977599ec1c92` | loader script |
+| `d23249e920c854fe164984758b301a382de651fae41d3ec72cebe94e617dccf5` | loader script |
+| `2b193f35339749b450708d93cead7c9721932663594afb10cd7e03029e2220c4` | loader script |

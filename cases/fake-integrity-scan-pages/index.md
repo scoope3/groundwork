@@ -141,17 +141,33 @@ The case covers 110 repositories. GitHub Pages was switched on for 109 of them o
 
 ## Detection
 
-These rows come from the README, page and log files and from the two hashes. None was tested on a running computer.
+These rows rest on the README, page and log files and on the hashes of two ZIP files that were not opened. None was tested on a running computer or on recorded events of the attack.
 
-| Where to look | What to look for |
+### Endpoint artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 11 | `TargetFilename` | `Loader_v3.5.zip`, `TurboTool_4.5.4_Setup.exe.zip` or `SuperLicense_9.3.8_Setup.exe.zip` |
+| Sysmon | 15 | `TargetFilename`, `Contents` | One of these names, with a `github[.]io` page after `ReferrerUrl` |
+| Windows file system | none | SHA-256 | `9fab5672e812e60a43f4eb5908f05f39fbde1b6ad86a0fed40202ce0fed993a5` or `1b210e8eb796602a3cd9ba32c2a294d540c98600a448080fad3937a63a4d36c9` |
+
+### Network artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Web proxy that reads encrypted traffic | none | URL | `/releases/download/2026/Loader_v3.5.zip` |
+| Web proxy that reads encrypted traffic | none | URL | `/releases/download/v1.0.0/TurboTool_4.5.4_Setup.exe.zip` |
+| Web proxy that reads encrypted traffic | none | URL | `/user-attachments/files/30827792/SuperLicense_9.3.8_Setup.exe.zip` |
+| Web proxy that reads encrypted traffic | none | URL | `u[.]pone[.]rs/okuydmly.zip` |
+| Web proxy that reads encrypted traffic | none | URL | `limewire[.]com/d/1AMQU`. The part after `#` is never sent |
+
+### Repository artifacts
+
+| Where | What to match |
 |---|---|
-| Web proxy | A request to one of the addresses under Indicators. For LimeWire search for `/d/1AMQU`, because the part after `#` is never sent |
-| Web proxy | A visit to a `github[.]io` page followed within about 15 seconds by a ZIP download from a GitHub release with the tag `2026` |
-| File system | `Loader_v3.5.zip`, `TurboTool_4.5.4_Setup.exe.zip` or `SuperLicense_9.3.8_Setup.exe.zip` in a Downloads folder, and a program started from it |
-| File system | The mark of the web on such a file, whose `ReferrerUrl` can name the `github[.]io` page |
-| File system | A file with one of the two SHA-256 values under Indicators |
-| GitHub repositories | A file `.github/update-log` with lines that match `run=[0-9]+ n=[0-9]+` |
-| GitHub Pages files | A scan page that says "0 threats found" or "All checks passed" and sets its download address in a variable named `downloadUrl` |
+| `.github/update-log` | Lines that match `run=[0-9]+ n=[0-9]+` |
+| Page file, after decoding | `0 threats found` or `All checks passed`, with the download address in `downloadUrl` |
+| Page file, after decoding | `Password: 2026` above a download button |
 
 ## Defense
 

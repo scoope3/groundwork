@@ -171,19 +171,38 @@ The ZIP files change often and the servers can be replaced, so look for the beha
 
 ## Detection
 
-These rows come from the loaded pages and the files that were read, and only one installer was started, in a sandbox without a network.
+These rows rest on the pages, the installers that were read and one sandbox run of the route 3 installer without a network, and none was tested on recorded events of the attack. Values marked "from the code" were not seen in that run.
 
-| Behaviour | Where to look | What it looks like |
-|---|---|---|
-| A repository for a paid desktop program that sends you elsewhere | GitHub README and release notes | No command to paste, only a link in the README or in the notes of a release that leads off GitHub |
-| A download that hops through ordinary services | Proxy and DNS logs | Visits to `uzbvidt[.]club`, a `telegra.ph` page or a Cloudflare Worker address that end in a large ZIP file, on GitLab for two of the routes, or visits to `alpharhymemound[.]github[.]io` download pages |
-| Node.js brought along by an installer | Files written by the MSI installer, process start records | An MSI from a downloaded ZIP that unpacks Node.js under `%LOCALAPPDATA%` and runs scripts that hand the stealer to a loader in memory, with no stealer program file saved |
-| An installer that gives up on a virtual machine | Sandbox and analysis runs, process start records | Going by its code, the route 3 installer closes when it seems to be on a virtual machine. In the sandbox a program under the temporary folder started `cmd.exe /c powershell.exe -NoProfile -EncodedCommand` for this check, and again to check for administrator rights. Why it closed there is not known |
-| Repeated requests for administrator rights | The user's screen | Prompts from the route 3 installer that keep coming back until the user says yes |
-| An attempted Microsoft Defender exclusion | Microsoft Defender exclusion list | The route 3 installer tries to exclude a folder under `%LOCALAPPDATA%`, the programs in it, and its own program |
-| A hidden program started from inside the installer | Process start records | A program unlocked from encrypted data in the route 3 installer and started without a window |
-| A false error at the end of the install | The user's screen | An error message from the route 3 installer, shown even if an earlier step failed |
-| A lookup of the stealer's server | Network and DNS logs | Reads of a `telegra.ph` page or of a smart contract on Polygon that hold the server address in encrypted form |
+### Endpoint artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 11 | `TargetFilename` | `InstaIler.msi`, with a capital I where the first l should be |
+| Sysmon | 1 | `Product`, `Image` | `Node.js` started from a folder under `%LOCALAPPDATA%` during an MSI installation, from the code. The Product value is inferred from the genuine program, because the unpacked file was not looked at. Developers can have Node.js there too |
+| Sysmon | 1 | `ParentImage`, `Image` | `Setup.exe` starting `dtaozk.exe` under `\AppData\Local\Temp\` |
+| Sysmon | 1 | `ParentImage`, `CommandLine` | `dtaozk.exe` starting `cmd.exe /c powershell.exe -NoProfile -EncodedCommand` |
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `Start-Process -FilePath 'cmd.exe' -ArgumentList '/c'` with `RunAs`, again after each refusal, from the code |
+| PowerShell Operational, script block logging on | 4104 | `ScriptBlockText` | `Add-MpPreference` with `-ExclusionPath` or `-ExclusionProcess` and a folder under `%LOCALAPPDATA%`, from the code |
+| Defender Operational | 5007 | `New Value` | A new exclusion for a folder under `%LOCALAPPDATA%`, for the programs in it or for the installer's own program, from the code |
+| Sysmon, set to record SHA-256 | 1 | `Hashes` | `150ed22367b93eabbd7df46725a22fa13e092b2e3ef9293bf6388fb1d50d7722`, which is `Setup.exe`, or `5bb13b08497a8a6ed51c722d187ab0973cdada447a7e0e7fba761e817ee9d399`, the hidden program it starts, from the code |
+| Windows file system | none | SHA-256 | `a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f`, `2fe2fd238845cdd208038ac55bbcd814391595e88bcb255d9b1d7b0d29e69fc8` or `cc03c61df98fd62e62cb3c168a7b5885c729691b2ccad8c035384f1b07de53cd`, the three MSI installers |
+
+### Network artifacts
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 22 | `QueryName` | `uzbvidt[.]club`, `alpharhymemound[.]github[.]io` or the `workers[.]dev` host listed under Indicators |
+| Sysmon | 22 | `QueryName` | A stealer server listed under Indicators, from the code |
+| Web proxy that reads encrypted traffic | none | URL | `telegra.ph` with `Ridge-brief-11-18`, `Record-garden-review-grove-11-29`, `Field-willow-coast-memo-12-04` or `Trail-fresh-spring-ledger-12-06`, from the code |
+| Web proxy that reads encrypted traffic | none | Request body | A contract address listed under Indicators, in any letter case, from the code |
+
+### Repository artifacts
+
+| Where | What to match |
+|---|---|
+| README, About and release notes | No command, and a link to `share.google`, `uzbvidt[.]club`, `telegra.ph` or `workers[.]dev` in an offer of a paid desktop program |
+| Topics | A tag that ends in `setup-failed-fix` |
+| Commit titles | `keepalive update` from an automated job |
 
 ## Defense
 

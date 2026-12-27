@@ -1,4 +1,10 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-27T20:38:03Z,sha256,7bc6e086ef46bf96d8badefc7905be41f1bd17ad14b5bc117d0bae55c1c3b368,infrastructure-setup-patterns,windows-defender-cc-lure-repos,file_hash,,,,
+2026-12-27T20:38:03Z,sha256,ece811d41f71e1bd20791cc5a228adb5d04b905d1307cb27608b80dfce1befcb,infrastructure-setup-patterns,windows-defender-cc-lure-repos,file_hash,,,,
+2026-12-27T20:38:03Z,sha256,366a763fcd6980a1954d05c0625306ff1db57d0902376961efbc0c4e2b0c0d80,infrastructure-setup-patterns,windows-defender-cc-lure-repos,file_hash,,,,
+2026-12-27T20:38:03Z,sha256,0d13e956cd34db3481e7998ae91efffb75be7c7288061532358c977599ec1c92,infrastructure-setup-patterns,windows-defender-cc-lure-repos,file_hash,,,,
+2026-12-27T20:38:03Z,sha256,d23249e920c854fe164984758b301a382de651fae41d3ec72cebe94e617dccf5,infrastructure-setup-patterns,windows-defender-cc-lure-repos,file_hash,,,,
+2026-12-27T20:38:03Z,sha256,2b193f35339749b450708d93cead7c9721932663594afb10cd7e03029e2220c4,infrastructure-setup-patterns,windows-defender-cc-lure-repos,file_hash,,,,
 2026-12-27T03:39:48Z,url,https://github.com/Atharv919697/Atharv-2,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
 2026-12-27T03:39:48Z,url,https://github.com/burakalakesh/index.html,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
 2026-12-27T03:39:48Z,url,https://github.com/burakalakesh/NexusClick,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,verify-node.cc,lure page
@@ -15,6 +21,7 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-12-27T03:39:48Z,url,https://github.com/gaurang1512/youtube-seo-generator,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
 2026-12-27T03:39:48Z,url,https://github.com/tiwariutkarsh985-source/steam-community-market-scraper,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
 2026-12-27T15:42:31Z,url,https://github.com/RogueJouninTower/gta-6-density,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_repo,2026-12-27T15:39:55Z,lure repository,,readme command
+2026-12-27T20:38:03Z,url,https://github.com/GTA-6-Pc-Port-Download/.github,infrastructure-setup-patterns,github-game-lure-hidden-screenconnect,lure_repo,2026-12-27T20:24:38Z,lure repository,,readme command
 2026-12-27T10:38:13Z,domain,gta-6-port.cc,infrastructure-setup-patterns,encrypted-powershell-kit,loader_script_host,2026-12-27T10:33:54Z,loader script host,,
 2026-12-27T15:42:31Z,url,https://github.com/Apparitioniupersist/GTA-VI-PC-PORT,infrastructure-setup-patterns,encrypted-powershell-kit,lure_repo,2026-12-27T15:39:55Z,lure repository,,readme command
 2026-12-27T03:39:48Z,domain,cdn.gateway-activation.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,

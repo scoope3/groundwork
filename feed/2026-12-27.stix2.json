@@ -5,6 +5,96 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--dec3702a-8f19-5b39-acb3-e2c1c3fb104f",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 7bc6e086ef46bf96d8badefc7905be41f1bd17ad14b5bc117d0bae55c1c3b368",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '7bc6e086ef46bf96d8badefc7905be41f1bd17ad14b5bc117d0bae55c1c3b368']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ac2f6762-6957-596f-8f7f-81195fd8d3d4",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 ece811d41f71e1bd20791cc5a228adb5d04b905d1307cb27608b80dfce1befcb",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'ece811d41f71e1bd20791cc5a228adb5d04b905d1307cb27608b80dfce1befcb']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0fd28f07-7d38-5f99-b5c3-6f18af19dc83",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 366a763fcd6980a1954d05c0625306ff1db57d0902376961efbc0c4e2b0c0d80",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '366a763fcd6980a1954d05c0625306ff1db57d0902376961efbc0c4e2b0c0d80']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a4ce160f-d2aa-5c37-9c89-59449e443bc0",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 0d13e956cd34db3481e7998ae91efffb75be7c7288061532358c977599ec1c92",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '0d13e956cd34db3481e7998ae91efffb75be7c7288061532358c977599ec1c92']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--375e4d62-ff6b-5c75-af89-5a68f0ef05c7",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 d23249e920c854fe164984758b301a382de651fae41d3ec72cebe94e617dccf5",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'd23249e920c854fe164984758b301a382de651fae41d3ec72cebe94e617dccf5']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cea4d929-280a-57e9-9fee-6c1d5ab1dfd3",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "sha256 2b193f35339749b450708d93cead7c9721932663594afb10cd7e03029e2220c4",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '2b193f35339749b450708d93cead7c9721932663594afb10cd7e03029e2220c4']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--0a3b75cd-b732-53f1-924c-1e716a2ea2f8",
    "created": "2026-12-27T00:00:00.000Z",
    "modified": "2026-12-27T00:00:00.000Z",
@@ -237,6 +327,21 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-27T00:00:00.000Z",
    "pattern": "[url:value = 'https://github.com/RogueJouninTower/gta-6-density']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cfb3ca8f-8dad-54af-9045-9c40d8f6f992",
+   "created": "2026-12-27T00:00:00.000Z",
+   "modified": "2026-12-27T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Pc-Port-Download/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-27T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Pc-Port-Download/.github']",
    "labels": [
     "malicious-activity",
     "infrastructure-setup-patterns"

@@ -11,6 +11,48 @@
   ],
   "Attribute": [
    {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "7bc6e086ef46bf96d8badefc7905be41f1bd17ad14b5bc117d0bae55c1c3b368",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "ece811d41f71e1bd20791cc5a228adb5d04b905d1307cb27608b80dfce1befcb",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "366a763fcd6980a1954d05c0625306ff1db57d0902376961efbc0c4e2b0c0d80",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "0d13e956cd34db3481e7998ae91efffb75be7c7288061532358c977599ec1c92",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "d23249e920c854fe164984758b301a382de651fae41d3ec72cebe94e617dccf5",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "2b193f35339749b450708d93cead7c9721932663594afb10cd7e03029e2220c4",
+    "to_ids": false,
+    "comment": "case windows-defender-cc-lure-repos; file_hash"
+   },
+   {
     "type": "url",
     "category": "Network activity",
     "value": "https://github.com/Atharv919697/Atharv-2",
@@ -119,6 +161,13 @@
     "type": "url",
     "category": "Network activity",
     "value": "https://github.com/RogueJouninTower/gta-6-density",
+    "to_ids": true,
+    "comment": "case github-game-lure-hidden-screenconnect; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Pc-Port-Download/.github",
     "to_ids": true,
     "comment": "case github-game-lure-hidden-screenconnect; lure_repo"
    },
