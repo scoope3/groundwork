@@ -74,7 +74,7 @@ The archive that `cmcfd[.]cfd` served on 2026-12-11 holds an unsigned 64-bit Win
 
 Otherwise it creates the mutex `Global\RuntimeBrokerAds` and copies itself to `C:\ProgramData\Windows\Microsoft\dwm.exe` as a hidden system file. It creates four scheduled tasks with Microsoft-like names and asks Defender to skip two ProgramData folders.
 
-The program talks to `moooooooooooops[.]cv` over a WebSocket and downloads tasks over port 408. It stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal. I did not read its main command loop, and from the rest I judge it to be a bot that waits for tasks.
+The program talks to `moooooooooooops[.]cv` over a WebSocket and downloads tasks over port 408. It stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal. I did not read its main command loop, and from the rest I judge it to be a bot that waits for tasks. Socket's report of 2026-12-07 on Mops Stealer gives the same host and mutex, though another file name for the installed copy, so this program is likely that one, and in Socket's account it fetches a plugin that steals passwords and wallet data when its server sends the task.
 
 Two newer archives were downloaded in a sandbox on 2026-12-21 and not opened, so it is not known whether they hold the same program.
 
@@ -170,7 +170,7 @@ aizzHkKtfNdzmaycORjfhjDPaNCLVYKMMpkAcUysyIpYjAUhNLqsQLGyVyIWfCgnEBiJYejrZLwCwhmV
 - Block the hosts in the indicator file, and also `cmcfd[.]cfd`, `shcmd[.]cfd` and `moooooooooooops[.]cv`.
 - Search proxy logs for the User-Agent and the paths in the table, and PowerShell logs for the three lookup services together.
 - On the computers themselves, look for the `dwm.exe` copy in ProgramData and for the mutex.
-- If a computer shows any of them, treat it as running an unknown bot that takes orders from its operator.
+- If a computer shows any of them, treat it as running a bot that takes orders from its operator. If it is Mops Stealer, as is likely, also assume that saved passwords and wallet data were taken.
 
 ## Unknowns
 
