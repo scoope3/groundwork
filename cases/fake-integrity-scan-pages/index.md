@@ -185,7 +185,7 @@ Nothing here shows who is behind the pages. The list of repositories is probably
 - The indicator list holds only the repositories, because every download address is on a shared service.
 - The addresses are the ones in the page files on 2026-12-26 UTC, and a new commit can change them.
 
-## Indicators
+## Downloads
 
 The repositories are in [indicators.csv](indicators.csv). The download addresses, by role:
 

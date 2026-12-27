@@ -190,12 +190,13 @@ There is no figure for how many people ran the kit's scripts. The pages of the t
 
 ## Indicators
 
-You can find all 35 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 36 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
 | `trust-soft[.]cc` | domain | loader script host |
 | `true-soft[.]su` | domain | loader script host |
+| `gta-6-port[.]cc` | domain | loader script host |
 | `free-software[.]cc` | domain | next-stage host |
 | `pisichka[.]cc` | domain | next-stage archive host |
 | `rabbids[.]cc` | domain | next-stage archive host |

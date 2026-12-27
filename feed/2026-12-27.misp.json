@@ -118,6 +118,13 @@
    {
     "type": "domain",
     "category": "Network activity",
+    "value": "gta-6-port.cc",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
     "value": "cdn.gateway-activation.cc",
     "to_ids": true,
     "comment": "case fake-github-install-pages; loader_script_host"

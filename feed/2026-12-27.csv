@@ -14,6 +14,7 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-12-27T03:39:48Z,url,https://github.com/bilaldev23/piggy-mod-menu,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
 2026-12-27T03:39:48Z,url,https://github.com/gaurang1512/youtube-seo-generator,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
 2026-12-27T03:39:48Z,url,https://github.com/tiwariutkarsh985-source/steam-community-market-scraper,infrastructure-setup-patterns,github-lure-page-hops,lure_repo,2026-12-27T03:39:48Z,lure repository,,
+2026-12-27T10:38:13Z,domain,gta-6-port.cc,infrastructure-setup-patterns,encrypted-powershell-kit,loader_script_host,2026-12-27T10:33:54Z,loader script host,,
 2026-12-27T03:39:48Z,domain,cdn.gateway-activation.cc,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
 2026-12-27T03:39:48Z,domain,tunnel-release.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
 2026-12-27T03:39:48Z,domain,tunnel-gateway.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-27T03:39:48Z,loader script host,,
