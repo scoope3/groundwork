@@ -186,6 +186,45 @@ These rows rest on the 164 comments, the seven stored scripts and the public sca
 | Proxy, W3C format | none | cs(User-Agent) | contains `WindowsPowerShell/5.1` in the first request, to one of the names |
 | Proxy, W3C format | none | cs(User-Agent) | contains `Chrome/159.0.0.0` in the request for the ZIP file, although PowerShell sends it |
 
+### Sigma rule
+
+PowerShell Runs a Download From an Address Put Together With the Format Operator, experimental, for the command in the comments. It was not tested on recorded events of the attack.
+
+```yaml
+title: PowerShell Runs a Download From an Address Put Together With the Format Operator
+id: fa5401f4-5eac-4bef-95b1-897a0f1aafd7
+status: experimental
+description: |
+    A script block gives a download command an address with a numbered gap in the host name, fills it with quoted pieces, and runs the answer.
+    The host never appears as one string.
+author: LOLHub
+date: 2026-12-27
+license: CC-BY-4.0
+tags:
+    - attack.execution
+    - attack.stealth
+    - attack.t1059.001
+    - attack.t1204.004
+    - attack.t1027.010
+    - lolhub.helpful-stranger
+    - groundwork.fake-fixes-github-issues
+logsource:
+    product: windows
+    category: ps_script
+    definition: PowerShell script block logging must be switched on (event 4104)
+detection:
+    selection_address:
+        ScriptBlockText|re|i: '\b(irm|iwr|Invoke-(RestMethod|WebRequest))\b[\sa-z(-]{0,40}["'']{1}(https?://)?[^"''/\r\n]*\{\d[^"''\r\n]*["'']\s*-f\s*["'']'
+    selection_before:
+        ScriptBlockText|re|i: '(\biex|\bInvoke-Expression|&\s*\([^)\n]*\))[ \t(]+(irm|iwr|Invoke-(RestMethod|WebRequest))[\sa-z(-]*["''][^"''\r\n]*\{\d'
+    selection_piped:
+        ScriptBlockText|re|i: '(irm|iwr|Invoke-(RestMethod|WebRequest))[^|;\r\n]*-f\s*["''][^|;\r\n]*\|\s*((iex|Invoke-Expression)\b|&\s*\()'
+    condition: selection_address and (selection_before or selection_piped)
+falsepositives:
+    - Installation scripts that fill a fixed name into the host of an address and run the answer
+level: high
+```
+
 ## Defense
 
 **If you pasted the line**
