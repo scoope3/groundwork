@@ -247,7 +247,7 @@ This case is separate from [windows-defender-cc-lure-repos](../windows-defender-
 
 ## Indicators
 
-You can find all 4302 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 4305 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -265,6 +265,9 @@ You can find all 4302 indicators for this case in [indicators.csv](indicators.cs
 | `verify-node[.]cc` | domain | lure page download host |
 | `verify-security[.]cc` | domain | lure page download host |
 | `verify-js[.]cc` | domain | lure page download host |
+| `security-guard[.]cc` | domain | lure page download host |
+| `bot-clean[.]cc` | domain | lure page download host |
+| `node-approve[.]cc` | domain | lure page download host |
 | `kweokdqlwpldpqldpqldq[.]com` | domain | host with the same page |
 | `196.251.107[.]171` | IP address | host with the same page |
 | `owqkoqoqoqoqoqqoqoo[.]info` | domain | host with the same page |

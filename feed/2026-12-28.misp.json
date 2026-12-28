@@ -11,6 +11,27 @@
   ],
   "Attribute": [
    {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "security-guard.cc",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "bot-clean.cc",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "node-approve.cc",
+    "to_ids": true,
+    "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
     "type": "sha256",
     "category": "Payload delivery",
     "value": "b5ff1db1e6383b718e62ff8c6b00836bbcacb5e6c044751da2787694e985c9ef",

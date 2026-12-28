@@ -1,4 +1,7 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-28T21:42:30Z,domain,security-guard.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-12-28T21:31:17Z,lure page download host,,lure page
+2026-12-28T21:42:30Z,domain,bot-clean.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-12-28T21:31:31Z,lure page download host,,lure page
+2026-12-28T21:42:30Z,domain,node-approve.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-12-28T21:31:41Z,lure page download host,,lure page
 2026-12-28T20:41:58Z,sha256,b5ff1db1e6383b718e62ff8c6b00836bbcacb5e6c044751da2787694e985c9ef,infrastructure-setup-patterns,encrypted-powershell-kit,file_hash,,,,
 2026-12-28T20:41:58Z,sha256,7840b0d3ccc90a410e3df5c08bbf055a9a5906cd8784e33732058891ebc4aa5b,infrastructure-setup-patterns,encrypted-powershell-kit,file_hash,,,,
 2026-12-28T20:41:58Z,sha256,35b810465791bf9aaae2263435e2e37208ec70f0f8fd3ee38b72b74ee6b4a3f8,infrastructure-setup-patterns,encrypted-powershell-kit,file_hash,,,,

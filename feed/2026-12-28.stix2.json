@@ -5,6 +5,51 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--21b03965-6ad8-5dd9-b6a6-b318e9063a1d",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "name": "domain security-guard.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-28T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'security-guard.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b86163fc-74db-54e8-9fd1-829b7b8eb61e",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "name": "domain bot-clean.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-28T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'bot-clean.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f5d4ccf8-e17e-5405-b45d-e7337f123bc5",
+   "created": "2026-12-28T00:00:00.000Z",
+   "modified": "2026-12-28T00:00:00.000Z",
+   "name": "domain node-approve.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-28T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'node-approve.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--92e0ba0a-324e-531d-a399-48177f9b0975",
    "created": "2026-12-28T00:00:00.000Z",
    "modified": "2026-12-28T00:00:00.000Z",
