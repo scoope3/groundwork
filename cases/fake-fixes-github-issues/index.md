@@ -12,7 +12,7 @@ BleepingComputer reported on such comments on 2026-12-19. Its article did not op
 
 *The attack with the host and the server of 2026\-12\-26 and 2026\-12\-27\, drawn from the comments\, the stored script and the public scans*
 
-## The comment
+## The lure
 
 On 2026-12-27 I read the 150 newest issues that GitHub's search gave for the command, all opened between 23:15 UTC the evening before and 02:56 UTC. In 146 of them the harmful comment was still there. With 18 older ones that makes 164 comments in 130 repositories.
 
@@ -205,7 +205,7 @@ These rows rest on the 164 comments, the seven stored scripts and the public sca
 - Hide or delete the comment, report the account, and leave a warning without the command. An answer that quotes the comment keeps the command readable after the original is gone, and so does the notification mail.
 - GitHub can limit comments to people who have contributed before. During a wave that keeps out new accounts like these.
 
-## Files
+## Stored files
 
 | Day | From | What | SHA-256 |
 |---|---|---|---|

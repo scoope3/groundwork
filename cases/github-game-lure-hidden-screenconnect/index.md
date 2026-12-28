@@ -145,7 +145,7 @@ These rows rest on reading the ScreenConnect scripts and the installer and don't
 | Sysmon | 22 | `QueryName` | `cmcfd[.]stream`, `sc[.]cmcfd[.]us` or `relay[.]cmcfd[.]us` |
 | Sysmon | 3 | `DestinationIp`, `DestinationPort` | `185.161.209[.]195` and `8041` |
 | Web proxy that reads encrypted traffic | none | URL | `cmcfd[.]stream/updatedatav.txt` |
-| Web proxy that reads encrypted traffic | none | URL | `sc[.]cmcfd[.]us/Bin/ScreenConnect[.]ClientSetup[.]msi` |
+| Web proxy that reads encrypted traffic | none | URL | `sc[.]cmcfd[.]us/Bin/ScreenConnect.ClientSetup.msi` |
 
 ### Repository artifacts
 
