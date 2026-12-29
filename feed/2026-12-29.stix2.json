@@ -5,6 +5,81 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--8c420e1e-4c06-5ba5-93e2-6c4f717c4408",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/StarfishPrevail/Rob-run-cheat",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/StarfishPrevail/Rob-run-cheat']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--44984512-2fab-5f06-b64e-1bff9b5e5f7b",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/SkyUnderpass60/Rob-run-cheat",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/SkyUnderpass60/Rob-run-cheat']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--16be7ede-8ffe-5e66-a170-833c62c3c370",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GammaTradesmanSport/Rob-run-cheats",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GammaTradesmanSport/Rob-run-cheats']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3d85a9ff-1af7-540e-b9ec-afbb7004bb5e",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Lavenderfumend/Rob-run-cheat",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Lavenderfumend/Rob-run-cheat']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4146dac6-443b-5629-8d8a-d42a44315812",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/PieceHemomancerTempo/Rob-run-cheat",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/PieceHemomancerTempo/Rob-run-cheat']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--125e7d96-149f-5a16-b81c-c00cb7b2ebd6",
    "created": "2026-12-29T00:00:00.000Z",
    "modified": "2026-12-29T00:00:00.000Z",
@@ -42,6 +117,66 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-29T00:00:00.000Z",
    "pattern": "[domain-name:value = 'shorturl-team.space']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--95cb8ede-b53e-56fa-8b2c-cc2297b5c915",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/CentralPaladin/acrobat2026Build",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/CentralPaladin/acrobat2026Build']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ca824304-6c9c-5714-93de-e388a8882ee8",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/PlanetBuffaloChamber/Adobe-After-Effects-AI-Latest",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/PlanetBuffaloChamber/Adobe-After-Effects-AI-Latest']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b42c2097-7c49-560d-a2d7-a859730a8937",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/brookdoortongs/driverbooster2026-installer",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/brookdoortongs/driverbooster2026-installer']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e2f7db98-1777-546e-ac65-3e3327606bc5",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/TabooController/Adobe-Lightroom-ClassicAi2026",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/TabooController/Adobe-Lightroom-ClassicAi2026']",
    "labels": [
     "malicious-activity",
     "infrastructure-setup-patterns"

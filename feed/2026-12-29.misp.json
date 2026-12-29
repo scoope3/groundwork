@@ -11,6 +11,41 @@
   ],
   "Attribute": [
    {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/StarfishPrevail/Rob-run-cheat",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/SkyUnderpass60/Rob-run-cheat",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GammaTradesmanSport/Rob-run-cheats",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Lavenderfumend/Rob-run-cheat",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/PieceHemomancerTempo/Rob-run-cheat",
+    "to_ids": true,
+    "comment": "case windows-defender-cc-lure-repos; lure_repo"
+   },
+   {
     "type": "domain",
     "category": "Network activity",
     "value": "check-now.cc",
@@ -30,6 +65,34 @@
     "value": "shorturl-team.space",
     "to_ids": true,
     "comment": "case fake-desktop-app-share-links; lure_page_host"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/CentralPaladin/acrobat2026Build",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/PlanetBuffaloChamber/Adobe-After-Effects-AI-Latest",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/brookdoortongs/driverbooster2026-installer",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/TabooController/Adobe-Lightroom-ClassicAi2026",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_repo"
    },
    {
     "type": "domain",

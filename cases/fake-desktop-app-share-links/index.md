@@ -235,7 +235,7 @@ Only two of the builds were compared with each other. The other two closely matc
 
 ## Indicators
 
-You can find all 67 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 71 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -293,6 +293,10 @@ You can find all 67 indicators for this case in [indicators.csv](indicators.csv)
 | `Destroyerterbarn/PClabs` | GitHub repository | lure repository |
 | `KindStylistString/jenny-mod-official-download` | GitHub repository | lure repository |
 | `rapidsshapefill/jenny-mod-forge-hub` | GitHub repository | lure repository |
+| `CentralPaladin/acrobat2026Build` | GitHub repository | lure repository |
+| `PlanetBuffaloChamber/Adobe-After-Effects-AI-Latest` | GitHub repository | lure repository |
+| `brookdoortongs/driverbooster2026-installer` | GitHub repository | lure repository |
+| `TabooController/Adobe-Lightroom-ClassicAi2026` | GitHub repository | lure repository |
 
 13 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
 

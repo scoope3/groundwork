@@ -1,7 +1,16 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-29T22:50:51Z,url,https://github.com/StarfishPrevail/Rob-run-cheat,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-29T22:50:50Z,lure repository,,
+2026-12-29T22:50:51Z,url,https://github.com/SkyUnderpass60/Rob-run-cheat,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-29T22:50:50Z,lure repository,,
+2026-12-29T22:50:51Z,url,https://github.com/GammaTradesmanSport/Rob-run-cheats,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-29T22:50:50Z,lure repository,,
+2026-12-29T22:50:51Z,url,https://github.com/Lavenderfumend/Rob-run-cheat,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-29T22:50:50Z,lure repository,,
+2026-12-29T22:50:51Z,url,https://github.com/PieceHemomancerTempo/Rob-run-cheat,infrastructure-setup-patterns,windows-defender-cc-lure-repos,lure_repo,2026-12-29T22:50:50Z,lure repository,,
 2026-12-29T14:32:08Z,domain,check-now.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-12-29T13:40:34Z,lure page download host,,lure page
 2026-12-29T18:36:13Z,domain,shortgala.top,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-07T14:19:37Z,lure page download host,,lure page
 2026-12-29T18:36:13Z,domain,shorturl-team.space,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-29T18:34:19Z,lure page download host,,lure page
+2026-12-29T22:50:51Z,url,https://github.com/CentralPaladin/acrobat2026Build,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-29T22:50:50Z,lure repository,,
+2026-12-29T22:50:51Z,url,https://github.com/PlanetBuffaloChamber/Adobe-After-Effects-AI-Latest,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-29T22:50:50Z,lure repository,,
+2026-12-29T22:50:51Z,url,https://github.com/brookdoortongs/driverbooster2026-installer,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-29T22:50:50Z,lure repository,,
+2026-12-29T22:50:51Z,url,https://github.com/TabooController/Adobe-Lightroom-ClassicAi2026,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_repo,2026-12-29T22:50:50Z,lure repository,,
 2026-12-29T15:33:30Z,domain,pc-software.cc,infrastructure-setup-patterns,encrypted-powershell-kit,loader_script_host,2026-12-29T14:43:17Z,loader script host,,
 2026-12-29T15:33:30Z,domain,silent-tunnel.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-29T14:42:55Z,loader script host,,
 2026-12-29T22:35:26Z,domain,tunnel-patch.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-29T22:33:35Z,loader script host,,

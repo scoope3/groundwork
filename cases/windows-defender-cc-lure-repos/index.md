@@ -371,7 +371,7 @@ The loader's comments are in Russian, which is not reliable evidence of who wrot
 
 ## Indicators
 
-You can find all 949 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 954 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -402,7 +402,7 @@ You can find all 949 indicators for this case in [indicators.csv](indicators.csv
 | `0x45a7B8fAec623508bd68be535Cc7618f283ddB48` | contract address | dead-drop smart contract |
 | `0x8bAddf058D11005360900a0542484eE446F2d494` | wallet address | contract deployer wallet |
 
-The 599 lure repositories are listed only in [indicators.csv](indicators.csv). 324 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
+The 604 lure repositories are listed only in [indicators.csv](indicators.csv). 324 e-mail addresses are listed only in [indicators.csv](indicators.csv), because they may belong to victims.
 
 ## Files
 
