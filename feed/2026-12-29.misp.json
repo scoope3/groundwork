@@ -639,6 +639,146 @@
     "value": "ed21ba6b8a668121cfa8e07249ec77590e22de726a17ad2fe698d91b4e288784",
     "to_ids": false,
     "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "gurucooldown.short.gy",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "chvsvr.short.gy",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "cgbrandh.short.gy",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "pesncv.short.gy",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "locservice.short.gy",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "lackservice.short.gy",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "othiisrue.short.gy",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "georgeservice77.vercel.app",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "alanservice.vercel.app",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "davhub88.vercel.app",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "josehub88.vercel.app",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "ip-dst",
+    "category": "Network activity",
+    "value": "165.140.86.190",
+    "to_ids": true,
+    "comment": "case folder-open-task-ethereum-wallet; folder_task_host"
+   },
+   {
+    "type": "other",
+    "category": "Network activity",
+    "value": "0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; server_pointer_wallet"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "4f827dd29aa477fdaafdd0367959e52c8a20d633b3595844a12e929088b47c8d",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "9d5301c27a39bf674952b2972e99e70e4ee74594d74917a20af543f6bf7f87b3",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "f79f267934c42a01bda748b5ce8b7ecc11bb4f6eecbcd40d1d794bdabcec1765",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "503fd7e281e0e5d7d598f9243c6b6c782d1bdce8be39fbd743f2fd6e99e5850a",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "a9e241660b045d1ceaefe1412a0ad7681661441d329249fc1c8acb9e001694f5",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "649a5ec8a10a98ae90d2406e200dbe5fc015fb6e187f98ec9cdcca41887fbf82",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "4a2c37f10998d86992da9aa23cc378b5e96aa616383dc57843e57bdd63852719",
+    "to_ids": false,
+    "comment": "case folder-open-task-ethereum-wallet; file_hash"
    }
   ]
  }
