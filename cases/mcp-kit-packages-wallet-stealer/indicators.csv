@@ -1,0 +1,6 @@
+type,value,evidence_types,scopes,role,description,linked_to,recorded,details,source,source_detail
+package,pypi:mcp-duckduckgo-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-29,public_record=MAL-2026-22462,static analysis,
+package,pypi:mcp-fetch-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-29,public_record=MAL-2026-22463,static analysis,
+package,pypi:mcp-git-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-29,public_record=MAL-2026-22464,static analysis,
+package,pypi:mcp-time-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-29,public_record=MAL-2026-22465,static analysis,
+domain,system-utility.blackpearlevents.com.ng,package_payload_host,operator,,,,,,,

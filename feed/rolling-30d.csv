@@ -5333,3 +5333,23 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,desc
 2026-12-29T21:44:20Z,sha256,a9e241660b045d1ceaefe1412a0ad7681661441d329249fc1c8acb9e001694f5,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,file_hash,,,,,,
 2026-12-29T21:44:20Z,sha256,649a5ec8a10a98ae90d2406e200dbe5fc015fb6e187f98ec9cdcca41887fbf82,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,file_hash,,,,,,
 2026-12-29T21:44:20Z,sha256,4a2c37f10998d86992da9aa23cc378b5e96aa616383dc57843e57bdd63852719,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,file_hash,,,,,,
+2026-12-29T23:36:21Z,package,pypi:mcp-duckduckgo-kit,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,malicious_package,2026-12-29T17:42:48.615052Z,malicious package,Package in a public package registry that was found to be malicious by reading its code,,static analysis,public_record=MAL-2026-22462
+2026-12-29T23:36:21Z,package,pypi:mcp-fetch-kit,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,malicious_package,2026-12-29T17:42:52.690544Z,malicious package,Package in a public package registry that was found to be malicious by reading its code,,static analysis,public_record=MAL-2026-22463
+2026-12-29T23:36:21Z,package,pypi:mcp-git-kit,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,malicious_package,2026-12-29T17:42:56.770595Z,malicious package,Package in a public package registry that was found to be malicious by reading its code,,static analysis,public_record=MAL-2026-22464
+2026-12-29T23:36:21Z,package,pypi:mcp-time-kit,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,malicious_package,2026-12-29T17:42:59.995580Z,malicious package,Package in a public package registry that was found to be malicious by reading its code,,static analysis,public_record=MAL-2026-22465
+2026-12-29T23:36:21Z,domain,system-utility.blackpearlevents.com.ng,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,package_payload_host,2026-12-29T18:41:24Z,,,,,
+2026-12-29T23:36:21Z,sha256,b694a6ce6e7cf9a2ebd85abde23e93b41cba96962e18f06cc891e7dfeb888a79,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,9746983d9587c408170a5c7ba8ae5e921fc0f0ea0c6f0e4f3a3976684af4bffd,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,c3fb17ffbc964c4522ddc7e0af92e55dc9116acdc994cdaef8fd340a0e995c17,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,09c8f8149f3bc51fba3e5288ccad82942b1851400fe191f31f2e3ae6dee01907,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,11205c2b35b40e2f0f6618b7964cf260038816ce61e54222f470dcdf742c13b6,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,fea62ef3cf518ffd098654d00e805d19b53d63df2bdbf5c21a4112820171c38a,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,32fa24585a7e0a35e0cf075ae48069b31c8024ac708753917fd8940c6e45007f,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,adf6463b3bcac82fca1cca2d05b2469a8183fab1e3310ba3520eed3493b44ae0,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,aae5648fd965fbd3be8c9379e89f75fa3acba84cec4b4efb5c36f5e4be5ca749,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,abbc31b872f8e5705526ea5c0e702873aa11dcbfb4b473f15b9390b568a56d1f,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,98323b7d3b4ee86e0721ae7d13a8ea925f59700816775dd9be78e2af9637bd3b,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,a7dbb5a3366b289ce1e94b9d3d93a625f1aebfc1b75fd1b04a793963170d385a,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,f0f6f55f3e72af26d7fee9d8280f132b8dcdf752393703d396ff35c7543a2d52,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,a9c81c34df5346fc659308ae0e15e66bbe9336e59e1ce0b74403cd2a7db7f357,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,
+2026-12-29T23:36:21Z,sha256,a7e8a83fe1cca20d6acd84343b0dd5283bfa55ea87aba450fb44a6377c7975a5,ai-devtool-supply-chain,mcp-kit-packages-wallet-stealer,file_hash,,,,,,

@@ -1801,6 +1801,306 @@
     "malicious-activity",
     "ai-devtool-supply-chain"
    ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--befc7055-cf6a-5986-9c28-9fdac96c9e9d",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "package pypi:mcp-duckduckgo-kit",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[software:name = 'mcp-duckduckgo-kit' AND software:x_registry = 'pypi']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fbc347af-65fc-54c0-bbc7-a7dcc3d75f7e",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "package pypi:mcp-fetch-kit",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[software:name = 'mcp-fetch-kit' AND software:x_registry = 'pypi']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b6477924-d3f2-5c16-8fe4-036eee614a6d",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "package pypi:mcp-git-kit",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[software:name = 'mcp-git-kit' AND software:x_registry = 'pypi']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fc311228-8c26-5e5b-b8d5-a1c73404ef3f",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "package pypi:mcp-time-kit",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[software:name = 'mcp-time-kit' AND software:x_registry = 'pypi']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e10510f8-9ceb-5aa3-bf1d-a4d604c5f190",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain system-utility.blackpearlevents.com.ng",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'system-utility.blackpearlevents.com.ng']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b9c6c03b-f6af-5ec1-a163-c07388c6b217",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 b694a6ce6e7cf9a2ebd85abde23e93b41cba96962e18f06cc891e7dfeb888a79",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'b694a6ce6e7cf9a2ebd85abde23e93b41cba96962e18f06cc891e7dfeb888a79']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b4608083-55a3-57e2-b76f-170cb7fb9f44",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 9746983d9587c408170a5c7ba8ae5e921fc0f0ea0c6f0e4f3a3976684af4bffd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '9746983d9587c408170a5c7ba8ae5e921fc0f0ea0c6f0e4f3a3976684af4bffd']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7f1c10b7-6946-5be8-bf2f-883a7b088f5f",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 c3fb17ffbc964c4522ddc7e0af92e55dc9116acdc994cdaef8fd340a0e995c17",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'c3fb17ffbc964c4522ddc7e0af92e55dc9116acdc994cdaef8fd340a0e995c17']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e5c82260-e6d3-53ac-8f4f-b354a1c02949",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 09c8f8149f3bc51fba3e5288ccad82942b1851400fe191f31f2e3ae6dee01907",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '09c8f8149f3bc51fba3e5288ccad82942b1851400fe191f31f2e3ae6dee01907']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--786b4cbb-7bc5-5853-8e38-6b185b3b43f2",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 11205c2b35b40e2f0f6618b7964cf260038816ce61e54222f470dcdf742c13b6",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '11205c2b35b40e2f0f6618b7964cf260038816ce61e54222f470dcdf742c13b6']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--03543e88-c20c-53e1-a043-7bacf054f849",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 fea62ef3cf518ffd098654d00e805d19b53d63df2bdbf5c21a4112820171c38a",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'fea62ef3cf518ffd098654d00e805d19b53d63df2bdbf5c21a4112820171c38a']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b5f42d4d-f840-56dd-91f4-79163d85166b",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 32fa24585a7e0a35e0cf075ae48069b31c8024ac708753917fd8940c6e45007f",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '32fa24585a7e0a35e0cf075ae48069b31c8024ac708753917fd8940c6e45007f']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e4ab8b5d-4caa-5f9b-b2e1-e2bff419b415",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 adf6463b3bcac82fca1cca2d05b2469a8183fab1e3310ba3520eed3493b44ae0",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'adf6463b3bcac82fca1cca2d05b2469a8183fab1e3310ba3520eed3493b44ae0']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fd4596f7-1c37-5ca2-b599-61401a5f2bc7",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 aae5648fd965fbd3be8c9379e89f75fa3acba84cec4b4efb5c36f5e4be5ca749",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'aae5648fd965fbd3be8c9379e89f75fa3acba84cec4b4efb5c36f5e4be5ca749']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1d7a9d13-cca6-5978-a93e-58186d031968",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 abbc31b872f8e5705526ea5c0e702873aa11dcbfb4b473f15b9390b568a56d1f",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'abbc31b872f8e5705526ea5c0e702873aa11dcbfb4b473f15b9390b568a56d1f']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--066bfbef-e2fa-5c89-a224-ec02eeb77e97",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 98323b7d3b4ee86e0721ae7d13a8ea925f59700816775dd9be78e2af9637bd3b",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '98323b7d3b4ee86e0721ae7d13a8ea925f59700816775dd9be78e2af9637bd3b']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f044d019-50c0-59d3-9efd-dc3387b04439",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 a7dbb5a3366b289ce1e94b9d3d93a625f1aebfc1b75fd1b04a793963170d385a",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'a7dbb5a3366b289ce1e94b9d3d93a625f1aebfc1b75fd1b04a793963170d385a']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4871a116-e2fb-5a49-b920-294a7ca0ad6e",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 f0f6f55f3e72af26d7fee9d8280f132b8dcdf752393703d396ff35c7543a2d52",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'f0f6f55f3e72af26d7fee9d8280f132b8dcdf752393703d396ff35c7543a2d52']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--87f0ca82-1c8f-5ab6-a09e-ed32ba9f0275",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 a9c81c34df5346fc659308ae0e15e66bbe9336e59e1ce0b74403cd2a7db7f357",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'a9c81c34df5346fc659308ae0e15e66bbe9336e59e1ce0b74403cd2a7db7f357']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--019bc95a-1832-5dab-9eef-197aebdf0725",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 a7e8a83fe1cca20d6acd84343b0dd5283bfa55ea87aba450fb44a6377c7975a5",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'a7e8a83fe1cca20d6acd84343b0dd5283bfa55ea87aba450fb44a6377c7975a5']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
   }
  ]
 }
