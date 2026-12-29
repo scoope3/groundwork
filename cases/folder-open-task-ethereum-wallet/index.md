@@ -14,7 +14,7 @@ The campaign is already public. The Hacker News, citing Apiiro and SafeDep, desc
 
 *The way from an opened folder to the attacker\'s code\, drawn from the task files and the decoded script\. Nothing was run*
 
-## The task
+## The lure
 
 VS Code can start a task when a folder is opened. Projects use this for honest reasons, for example to start a build. The file for it is `.vscode/tasks.json`, and in these repositories it is 891 bytes long and tells VS Code to run `node` on a script in the same folder. Its settings keep the terminal hidden and close it at the end.
 
@@ -48,7 +48,9 @@ These days are not necessarily the first infection. 68 of the 71 repositories ha
 
 69 of the 71 commits came with a force push, which replaces the history on GitHub with another one. A commit with an old date makes it look as if the script had been there for months or years. The reports on PolinRider describe the same rewriting of old commits. In 62 of the 71 GitHub records the push under the account of the repository's owner, so the attacker probably had the owner's login or token. An owner can also have pushed a changed copy without knowing it. In the other nine it names a different account, which for an organisation is normal.
 
-## Short links
+## Infrastructure
+
+### Short links
 
 Other repositories carry a task that fetches from a link at `short[.]gy` when the folder opens and passes the answer to the shell. Public scans show links ending on `165[.]140[.]86[.]190` and on apps at `vercel[.]app`, under `/task/mac`, `/task/windows` or `/task/linux`. `165[.]140[.]86[.]190` and three of the apps gave the same answer of 28 bytes, so one operator behind them is likely. No program from these links was read.
 

@@ -80,6 +80,21 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--56a2e428-076b-53b4-8f53-86e82259acbb",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain tunnel-patch.sbs",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'tunnel-patch.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--ea026506-9684-5d86-96b3-fd21d030b598",
    "created": "2026-12-29T00:00:00.000Z",
    "modified": "2026-12-29T00:00:00.000Z",

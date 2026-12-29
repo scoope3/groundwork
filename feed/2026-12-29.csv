@@ -4,6 +4,7 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,link
 2026-12-29T18:36:13Z,domain,shorturl-team.space,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-29T18:34:19Z,lure page download host,,lure page
 2026-12-29T15:33:30Z,domain,pc-software.cc,infrastructure-setup-patterns,encrypted-powershell-kit,loader_script_host,2026-12-29T14:43:17Z,loader script host,,
 2026-12-29T15:33:30Z,domain,silent-tunnel.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-29T14:42:55Z,loader script host,,
+2026-12-29T22:35:26Z,domain,tunnel-patch.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-29T22:33:35Z,loader script host,,
 2026-12-29T18:36:13Z,domain,quexhv.rest,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-29T16:01:22Z,lure page download host,,lure page
 2026-12-29T18:36:13Z,domain,dyhuiying.com,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-29T16:01:33Z,lure page download host,,lure page
 2026-12-29T18:36:13Z,domain,hzwbl.com,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-29T16:01:46Z,lure page download host,,lure page

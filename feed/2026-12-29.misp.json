@@ -48,6 +48,13 @@
    {
     "type": "domain",
     "category": "Network activity",
+    "value": "tunnel-patch.sbs",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
     "value": "quexhv.rest",
     "to_ids": true,
     "comment": "case gta-package-setup-pages; lure_page_host"
