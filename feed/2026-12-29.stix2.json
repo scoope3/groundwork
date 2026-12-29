@@ -1,0 +1,21 @@
+{
+ "type": "bundle",
+ "id": "bundle--835cce37-4a6d-5b8a-a5ff-c65369f2efb9",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--125e7d96-149f-5a16-b81c-c00cb7b2ebd6",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain check-now.cc",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'check-now.cc']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  }
+ ]
+}

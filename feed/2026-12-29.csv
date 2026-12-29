@@ -1,0 +1,2 @@
+published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
+2026-12-29T14:32:08Z,domain,check-now.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-12-29T13:40:34Z,lure page download host,,lure page
