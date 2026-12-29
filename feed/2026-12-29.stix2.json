@@ -230,6 +230,936 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--9d6a0fdb-0d1c-5dcd-923f-ea382ad4bf2c",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-VI-Emulator-PS5/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-VI-Emulator-PS5/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--248c64fe-98a2-55e6-9a85-0d4b0bc31fed",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-VI-60-FPS-PC/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-VI-60-FPS-PC/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d2c0c83e-ac61-5148-8206-f765e28e92ff",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-PC-Port-RTX/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-PC-Port-RTX/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0ebfc9f0-145b-59d7-83e9-eaf44bd565af",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/vodka-gta6-pc-port/vodka",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/vodka-gta6-pc-port/vodka']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b5267407-512d-5a1f-969d-0b2eb0b81576",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/vodka-gta6-pc-port/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/vodka-gta6-pc-port/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--37ee8029-6d51-5294-8a74-8bae17c3ab24",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/vodka-gta6-pc-port/vodka-releases",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/vodka-gta6-pc-port/vodka-releases']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1a5ba1a2-94c0-5b3f-91d1-ac89dce17ad7",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-trainer-kerosene/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-trainer-kerosene/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--94e141de-7f30-5aa6-a222-bf0e50b4444d",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-mod-menu/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-mod-menu/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fe4a9d2d-5b8d-54fd-8f01-8770512e6503",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-save-editor/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-save-editor/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ac2db8d2-7c1f-5254-9273-e2acb1947a09",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-unlock-all/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-unlock-all/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3b596da0-9021-5e96-a452-3827e025ed7d",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-multiplayer/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-multiplayer/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8c955258-83d0-5d8e-9c16-497e4ad7181e",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-install-guide/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-install-guide/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5aa430f6-7a7f-515f-aa64-cf99685ea891",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-crash-fix/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-crash-fix/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--06693048-765b-51c4-8218-bbad905cb6ec",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-requirements/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-requirements/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2bbdce73-6eea-58fe-8d4a-b435131203e8",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-comparison/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-comparison/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a9d37359-6224-5de4-bc99-dbc9bcb52e66",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-script-extender/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-script-extender/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0ef28a43-042a-59c4-af9e-1b2bb169bab9",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-launcher/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-launcher/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bb86e417-7a5c-5094-afbe-a3bb5d660dd6",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-upscaling/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-upscaling/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fbbde04c-9053-5364-accf-775c69054b05",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-linux/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-linux/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f69e36f8-5573-586f-a407-417faf623d44",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-dmca/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-dmca/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cfd0aad2-afa0-5b2e-a519-75d2d6e8fcae",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-leaked-build/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-leaked-build/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--506072fe-0929-5ef9-b22b-66060a2e6006",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-vram/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-vram/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b9aee81c-1c59-5455-b562-355f1814ff27",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-VI-Port-FAQ/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-VI-Port-FAQ/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8e8eb46a-bb2f-52bd-9e66-b354bda6b936",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/gta-vi-port-victory/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/gta-vi-port-victory/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--08705167-624d-5947-bf10-9fe186a79d06",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-VI-Port-Leonida/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-VI-Port-Leonida/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d6077a0d-9753-5ecd-a3b8-e40c60d5f719",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-VI-Vodka-Port/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-VI-Vodka-Port/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--84e6ce6f-1fa5-5de7-b31e-15b898331db0",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-VI-Port-TuxBox/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-VI-Port-TuxBox/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c9b7ca51-2004-58e5-8f81-381f669d9405",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-VI-Port-XCL/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-VI-Port-XCL/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8cec0bc6-d887-5517-9c92-7626f8e30f37",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-for-Win/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-for-Win/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--101e003f-60b1-5309-abdc-8291e3518298",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Installer-Launcher/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Installer-Launcher/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6df4d806-dbe2-5567-b1d1-075f036693ca",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-2026/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-2026/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--63a2dbc3-850a-5098-b8a4-9e7f9f6ae683",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Pro/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Pro/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3e333609-204d-5192-865a-34c925eb7a87",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Offline/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Offline/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e90526aa-574e-54c8-8b8f-159a7c1f5679",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Setup/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Setup/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3482c127-5a71-5dfe-a1c1-401d2dcabd1b",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Download/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Download/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f72f3339-e111-53a3-8420-81abe9b141da",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Fast-Install/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Fast-Install/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e59a4940-275b-5a36-ad73-afa693f17aac",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Portable/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Portable/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--91425643-0331-5d82-887b-f3cde647392f",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Deluxe/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Deluxe/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a58424a2-63c3-575c-91ca-aaf2b8fdfaac",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Setup-PC/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Setup-PC/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8a5dd8e4-2d34-55ed-a25c-bb1de2b965d0",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-64-Bit/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-64-Bit/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fe493ae5-06d2-56f6-bbbd-a94d9a575725",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Money-Hack/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Money-Hack/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d7aa2198-2be9-5c82-a46c-b36865ffb535",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcher-Pro/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcher-Pro/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e6cda25f-2f11-5756-9fde-e82ac5458da2",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/VODKA-LAUNCHER/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/VODKA-LAUNCHER/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5143f372-8390-5717-8af9-800c8823f1a8",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launchers/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launchers/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8442ac15-d1bf-5fa4-97ca-d9c2705f21f0",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcher-Online/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcher-Online/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--774ec391-1e98-506d-9232-15d052459b39",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcher-Install/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcher-Install/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--263742a9-c776-5048-b993-883e0dbb5acf",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcher-2026/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcher-2026/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--52705147-2f9e-5e12-8911-6e2159ad1746",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcher-Ultimate/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcher-Ultimate/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--150ad87d-ec8d-5645-8c44-18b560629420",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/VodkaGTA6/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/VodkaGTA6/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4eb0c980-4f49-5698-adc6-58c233b8869f",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Free-Vodka-GTA-6/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Free-Vodka-GTA-6/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--751fc0e8-0bd3-5cc4-9596-f4cff5d49094",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Trainers/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Trainers/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0096050c-ea7a-50c3-b855-590d630d44dd",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcherz/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcherz/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--afd74e5f-3ce1-5698-8b0f-5061a5f7be49",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Installer/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Installer/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--55565047-1cc5-54c0-8fdc-9fcfb8dbb706",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcher-Ultimatez/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcher-Ultimatez/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b523f724-eab4-5dd6-818d-681965950d85",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/VodkaLauncher/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/VodkaLauncher/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--30c98d16-9241-5685-b59d-a6149c30973b",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-Full/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-Full/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6b9b1f69-e00d-5539-afda-0b094da4fcb0",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-GTA-6-Launcher-Setup/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-GTA-6-Launcher-Setup/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bf4c5d49-0b5a-5c4a-a8a9-09410f820984",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-Launcher-Portable/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-Launcher-Portable/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--71d58d49-9973-5df0-8548-3484367f3bfa",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/Vodka-2026/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/Vodka-2026/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c0fce440-4b6f-578e-a5ab-ca4d64657afb",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Installers/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Installers/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--eda1c5fb-bdce-5178-9232-df67631d22d6",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/FREE-GTA-6-LAUNCHER/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/FREE-GTA-6-LAUNCHER/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d761642e-4a93-5d21-b482-4358d0211fd6",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "url https://github.com/GTA-6-Launcher-for-Windows/.github",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/GTA-6-Launcher-for-Windows/.github']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--c1aa9f03-10b1-546c-9b3f-e924b6022dcb",
    "created": "2026-12-29T00:00:00.000Z",
    "modified": "2026-12-29T00:00:00.000Z",

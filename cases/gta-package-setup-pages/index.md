@@ -16,7 +16,7 @@ Mavic-Pro described the same "Package Setup" page on 2026-12-20 in the public co
 
 The GTA 6 pages are mostly profile pages of GitHub organisations that were made for this one purpose. A visitor sees the name of the game, a description, often a list of system requirements, and a link or button for the download.
 
-62 repositories made between 2026-12-10 and 2026-12-27 carry a link that ended on the "Package Setup" page in the sandbox. With the repositories that use the same link hosts or short links, or were filled by the same accounts, there are 118, and most of the links in the others were not opened. Six older repositories, made between 2026-11-21 and 2026-12-01, link straight to `hzwbl[.]com/s/file` and are not counted in the 118. The commit lists name 26 accounts for 115 of them, and a single account filled 20 organisations within 22 minutes.
+62 repositories made between 2026-12-10 and 2026-12-27 carry a link that ended on the "Package Setup" page in the sandbox, and these 62 are listed in the indicator file of this case. With the repositories that use the same link hosts or short links, or were filled by the same accounts, there are 118, and most of the links in the others were not opened. Six older repositories, made between 2026-11-21 and 2026-12-01, link straight to `hzwbl[.]com/s/file` and are not counted in the 118. The commit lists name 26 accounts for 115 of them, and a single account filled 20 organisations within 22 minutes.
 
 ## The page
 
@@ -162,7 +162,7 @@ These rows are experimental. They rest on the pages, the redirects and the file 
 - An organisation that is a few days old and holds nothing but a profile page with a download button is a warning sign, whatever its name says.
 - GitHub shows no "Package Setup" page of this kind before a download. A real release downloads from the project's own page on `github.com`.
 
-## Files
+## Downloaded files
 
 | Day | From | What | SHA-256 |
 |---|---|---|---|
@@ -197,7 +197,7 @@ How many people downloaded the file is not known.
 
 ## Indicators
 
-You can find all 10 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 72 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -211,6 +211,8 @@ You can find all 10 indicators for this case in [indicators.csv](indicators.csv)
 | `windowcodesplit[.]github[.]io` | domain | fake download page site |
 | `xmwtlhckgvvu[.]github[.]io` | domain | fake download page site |
 | `epkjgpjmwyoe[.]github[.]io` | domain | fake download page site |
+
+The 62 lure repositories are listed only in [indicators.csv](indicators.csv).
 
 ## Files
 

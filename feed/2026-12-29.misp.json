@@ -116,6 +116,440 @@
     "comment": "case gta-package-setup-pages; lure_page_site"
    },
    {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-VI-Emulator-PS5/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-VI-60-FPS-PC/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-PC-Port-RTX/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/vodka-gta6-pc-port/vodka",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/vodka-gta6-pc-port/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/vodka-gta6-pc-port/vodka-releases",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-trainer-kerosene/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-mod-menu/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-save-editor/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-unlock-all/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-multiplayer/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-install-guide/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-crash-fix/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-requirements/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-comparison/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-script-extender/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-launcher/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-upscaling/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-linux/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-dmca/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-leaked-build/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-vram/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-VI-Port-FAQ/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/gta-vi-port-victory/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-VI-Port-Leonida/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-VI-Vodka-Port/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-VI-Port-TuxBox/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-VI-Port-XCL/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-for-Win/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Installer-Launcher/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-2026/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Pro/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Offline/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Setup/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Download/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Fast-Install/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Portable/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Deluxe/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Setup-PC/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-64-Bit/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Money-Hack/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcher-Pro/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/VODKA-LAUNCHER/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launchers/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcher-Online/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcher-Install/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcher-2026/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcher-Ultimate/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/VodkaGTA6/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Free-Vodka-GTA-6/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Trainers/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcherz/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Installer/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcher-Ultimatez/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/VodkaLauncher/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-Full/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-GTA-6-Launcher-Setup/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-Launcher-Portable/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/Vodka-2026/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Installers/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/FREE-GTA-6-LAUNCHER/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/GTA-6-Launcher-for-Windows/.github",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_repo"
+   },
+   {
     "type": "sha256",
     "category": "Payload delivery",
     "value": "3724f3684f3d62b195bdfa37a01cbccc64771240fcc79d7ae179b24ceae7382d",
