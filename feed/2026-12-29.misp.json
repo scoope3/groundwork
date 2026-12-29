@@ -16,6 +16,20 @@
     "value": "check-now.cc",
     "to_ids": true,
     "comment": "case github-lure-page-hops; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "pc-software.cc",
+    "to_ids": true,
+    "comment": "case encrypted-powershell-kit; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "silent-tunnel.sbs",
+    "to_ids": true,
+    "comment": "case fake-github-install-pages; loader_script_host"
    }
   ]
  }
