@@ -2,9 +2,9 @@
 
 Before anyone gets robbed, there is groundwork.
 
-This repository holds thirteen case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, some have Sigma rules, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
+This repository holds fourteen case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, some have Sigma rules, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
 
-Nine of the thirteen cases start at a bait repository on GitHub, and two start with public setup instructions for an AI tool. One starts with a stranger's comment under a GitHub issue, and one, going by one person's write-up, with a video that promises a free AI subscription.
+Nine of the fourteen cases start at a bait repository on GitHub, one starts in projects whose owners are probably victims themselves, and two start with public setup instructions for an AI tool. One starts with a stranger's comment under a GitHub issue, and one, going by one person's write-up, with a video that promises a free AI subscription.
 
 ## The layers
 
@@ -96,6 +96,12 @@ Somebody reports an error in a GitHub project, and a stranger answers with a lin
 Somebody looking for GTA 6 on PC finds a GitHub page with a download button. It leads through a page that looks like GitHub to a ZIP file of about 120 MB with a program and a large data file. The program was read with analysis tools and not run, and what it does is not known.
 
 **Inside:** the way from the button to the file, the page that opens the download by itself, the hosts and their server, why public scanners mostly see an error, and what to do if you downloaded the file
+
+### 14. [Hidden VS Code Task in at Least 700 GitHub Repositories Starts a Script That Reads Its Server From an Ethereum Wallet](cases/folder-open-task-ethereum-wallet/index.md)
+
+A developer opens a project in VS Code, and a hidden task starts a script from the project's own `.vscode` folder. The script reads the address of the attacker's server from an Ethereum wallet and runs what that server sends. Earlier reports describe the campaign as PolinRider, and most owners of these repositories are probably victims.
+
+**Inside:** the task and its script, how the commits get old dates, a set of short links used by similar tasks, and how to check and clean your own repositories
 
 ## Contents
 
