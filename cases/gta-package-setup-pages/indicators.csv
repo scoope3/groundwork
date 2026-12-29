@@ -1,0 +1,11 @@
+type,value,evidence_types,scopes,role,description,linked_to,recorded,details,source,source_detail
+domain,quexhv.rest,lure_page_host,operator,lure page download host,Download host that a link in a lure repository leads to directly or through a web page,,2026-12-29,registered=2026-11-29,lure page,
+domain,dyhuiying.com,lure_page_host,operator,lure page download host,Download host that a link in a lure repository leads to directly or through a web page,,2026-12-29,registered=2011-12-28,lure page,
+domain,hzwbl.com,lure_page_host,operator,lure page download host,Download host that a link in a lure repository leads to directly or through a web page,,2026-12-29,registered=2009-01-13,lure page,
+domain,cynthia-haynes.com,lure_page_host,operator,lure page download host,Download host that a link in a lure repository leads to directly or through a web page,,2026-12-29,registered=2012-02-07,lure page,
+domain,nfduewjg.one,lure_page_host,operator,lure page download host,Download host that a link in a lure repository leads to directly or through a web page,,2026-12-29,registered=2026-11-28,lure page,
+domain,sh-mylike.com,next_stage_host,operator,next-stage host,Host the first-stage script fetched its next stage from,,2026-12-29,,script read,
+domain,yingjiesh.com,archive_path_host,operator,next-stage archive host,Host that public scan records show serving this case's next-stage archive path,,2026-12-29,,scan record,
+domain,windowcodesplit.github.io,lure_page_site,operator,fake download page site,Site with fake download pages that a link in a lure repository leads to directly or through other pages,,2026-12-29,,lure page,
+domain,xmwtlhckgvvu.github.io,lure_page_site,operator,fake download page site,Site with fake download pages that a link in a lure repository leads to directly or through other pages,,2026-12-29,,lure page,
+domain,epkjgpjmwyoe.github.io,lure_page_site,operator,fake download page site,Site with fake download pages that a link in a lure repository leads to directly or through other pages,,2026-12-29,,lure page,

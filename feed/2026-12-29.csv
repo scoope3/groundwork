@@ -1,4 +1,29 @@
 published_at,entity_type,value,category,case,evidence_types,first_seen,role,linked_to,source
 2026-12-29T14:32:08Z,domain,check-now.cc,infrastructure-setup-patterns,github-lure-page-hops,lure_page_host,2026-12-29T13:40:34Z,lure page download host,,lure page
+2026-12-29T18:36:13Z,domain,shortgala.top,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-07T14:19:37Z,lure page download host,,lure page
+2026-12-29T18:36:13Z,domain,shorturl-team.space,infrastructure-setup-patterns,fake-desktop-app-share-links,lure_page_host,2026-12-29T18:34:19Z,lure page download host,,lure page
 2026-12-29T15:33:30Z,domain,pc-software.cc,infrastructure-setup-patterns,encrypted-powershell-kit,loader_script_host,2026-12-29T14:43:17Z,loader script host,,
 2026-12-29T15:33:30Z,domain,silent-tunnel.sbs,infrastructure-setup-patterns,fake-github-install-pages,loader_script_host,2026-12-29T14:42:55Z,loader script host,,
+2026-12-29T18:36:13Z,domain,quexhv.rest,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-29T16:01:22Z,lure page download host,,lure page
+2026-12-29T18:36:13Z,domain,dyhuiying.com,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-29T16:01:33Z,lure page download host,,lure page
+2026-12-29T18:36:13Z,domain,hzwbl.com,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-29T16:01:46Z,lure page download host,,lure page
+2026-12-29T18:36:13Z,domain,cynthia-haynes.com,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-13T00:00:00Z,lure page download host,,lure page
+2026-12-29T18:36:13Z,domain,nfduewjg.one,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_host,2026-12-27T00:00:00Z,lure page download host,,lure page
+2026-12-29T18:36:13Z,domain,sh-mylike.com,infrastructure-setup-patterns,gta-package-setup-pages,next_stage_host,2026-11-24T00:00:00Z,next-stage host,,script read
+2026-12-29T18:36:13Z,domain,yingjiesh.com,infrastructure-setup-patterns,gta-package-setup-pages,archive_path_host,2026-11-27T00:00:00Z,next-stage archive host,,scan record
+2026-12-29T18:36:13Z,domain,windowcodesplit.github.io,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_site,2026-12-29T16:01:59Z,fake download page site,,lure page
+2026-12-29T18:36:13Z,domain,xmwtlhckgvvu.github.io,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_site,2026-12-22T00:00:00Z,fake download page site,,lure page
+2026-12-29T18:36:13Z,domain,epkjgpjmwyoe.github.io,infrastructure-setup-patterns,gta-package-setup-pages,lure_page_site,2026-12-21T00:00:00Z,fake download page site,,lure page
+2026-12-29T18:36:13Z,sha256,3724f3684f3d62b195bdfa37a01cbccc64771240fcc79d7ae179b24ceae7382d,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,d05aaa17cc13ea01248ae6def8ecdbb6c86e4c3facd2e1cede9a60e2c0079fcf,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,35d491b5286a4f893477ce1f16156e6369c285fb631eb8e298f5dcf97db6cafd,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,3dc1e90f266678a9e2a6d0ba81c9e674aa6cd6507e02c5b807a3a558e96dae6b,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,25cc1241aa8058386a67f7be3cdda8f999ea5bf042035e1220160bde9874163b,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,f034cfcfcf30e65a68fe474e523c4289604b67956c2f8c2f095c2d81238ff6bd,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,403d5ef0b59c1879c9fd5351ee02f18c02df8658930fe6c26e3dd1ee1dfe4993,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,cbb3f350071573207d31f230d45d06f15be02dbb9f8f4b99c115e5602c3281ee,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,27e44d04ce0799e30d0ffebf1577e75b99ae3b08b6007c03f2fa29aa78431877,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,70c1da74a1055ecffd1652c7e019191e315586e81c4c6246929810c87b4492a9,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,0e1f8d9a3ddd5d32f1e14c987d316184097e17cdb96433e603741f12f5439eb2,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,b8c33e81ab769009c05045fb6fcc246446b288a2f1f24fc6728fe10950b87f92,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,
+2026-12-29T18:36:13Z,sha256,ed21ba6b8a668121cfa8e07249ec77590e22de726a17ad2fe698d91b4e288784,infrastructure-setup-patterns,gta-package-setup-pages,file_hash,,,,

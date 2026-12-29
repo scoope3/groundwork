@@ -20,6 +20,20 @@
    {
     "type": "domain",
     "category": "Network activity",
+    "value": "shortgala.top",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "shorturl-team.space",
+    "to_ids": true,
+    "comment": "case fake-desktop-app-share-links; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
     "value": "pc-software.cc",
     "to_ids": true,
     "comment": "case encrypted-powershell-kit; loader_script_host"
@@ -30,6 +44,167 @@
     "value": "silent-tunnel.sbs",
     "to_ids": true,
     "comment": "case fake-github-install-pages; loader_script_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "quexhv.rest",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "dyhuiying.com",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "hzwbl.com",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "cynthia-haynes.com",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "nfduewjg.one",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "sh-mylike.com",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; next_stage_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "yingjiesh.com",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; archive_path_host"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "windowcodesplit.github.io",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_site"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "xmwtlhckgvvu.github.io",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_site"
+   },
+   {
+    "type": "domain",
+    "category": "Network activity",
+    "value": "epkjgpjmwyoe.github.io",
+    "to_ids": true,
+    "comment": "case gta-package-setup-pages; lure_page_site"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "3724f3684f3d62b195bdfa37a01cbccc64771240fcc79d7ae179b24ceae7382d",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "d05aaa17cc13ea01248ae6def8ecdbb6c86e4c3facd2e1cede9a60e2c0079fcf",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "35d491b5286a4f893477ce1f16156e6369c285fb631eb8e298f5dcf97db6cafd",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "3dc1e90f266678a9e2a6d0ba81c9e674aa6cd6507e02c5b807a3a558e96dae6b",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "25cc1241aa8058386a67f7be3cdda8f999ea5bf042035e1220160bde9874163b",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "f034cfcfcf30e65a68fe474e523c4289604b67956c2f8c2f095c2d81238ff6bd",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "403d5ef0b59c1879c9fd5351ee02f18c02df8658930fe6c26e3dd1ee1dfe4993",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "cbb3f350071573207d31f230d45d06f15be02dbb9f8f4b99c115e5602c3281ee",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "27e44d04ce0799e30d0ffebf1577e75b99ae3b08b6007c03f2fa29aa78431877",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "70c1da74a1055ecffd1652c7e019191e315586e81c4c6246929810c87b4492a9",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "0e1f8d9a3ddd5d32f1e14c987d316184097e17cdb96433e603741f12f5439eb2",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "b8c33e81ab769009c05045fb6fcc246446b288a2f1f24fc6728fe10950b87f92",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "ed21ba6b8a668121cfa8e07249ec77590e22de726a17ad2fe698d91b4e288784",
+    "to_ids": false,
+    "comment": "case gta-package-setup-pages; file_hash"
    }
   ]
  }

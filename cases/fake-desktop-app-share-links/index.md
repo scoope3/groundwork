@@ -235,7 +235,7 @@ Only two of the builds were compared with each other. The other two closely matc
 
 ## Indicators
 
-You can find all 65 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 67 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -247,6 +247,8 @@ You can find all 65 indicators for this case in [indicators.csv](indicators.csv)
 | `square-lab-8f4d[.]giedriusjanonis376[.]workers[.]dev` | domain | lure page download host |
 | `frost92[.]b-cdn[.]net` | domain | lure page download host |
 | `mine-mods[.]b-cdn[.]net` | domain | lure page download host |
+| `shortgala[.]top` | domain | lure page download host |
+| `shorturl-team[.]space` | domain | lure page download host |
 | `alpharhymemound[.]github[.]io` | domain | fake download page site |
 | `hxxps://telegra[.]ph/Record-garden-review-grove-11-29` | URL | dead-drop page |
 | `hxxps://telegra[.]ph/Field-willow-coast-memo-12-04` | URL | dead-drop page |

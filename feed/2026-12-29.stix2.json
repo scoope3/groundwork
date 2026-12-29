@@ -20,6 +20,36 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--7f1b9647-e622-560e-9e47-abad67ba78da",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain shortgala.top",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'shortgala.top']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--75bf21bc-de6d-5158-bd97-cee749e30392",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain shorturl-team.space",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'shorturl-team.space']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--754a6cae-5a50-5624-9156-85b0e9188851",
    "created": "2026-12-29T00:00:00.000Z",
    "modified": "2026-12-29T00:00:00.000Z",
@@ -42,6 +72,351 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-29T00:00:00.000Z",
    "pattern": "[domain-name:value = 'silent-tunnel.sbs']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ea026506-9684-5d86-96b3-fd21d030b598",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain quexhv.rest",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'quexhv.rest']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2bddb820-bb8d-5cad-b3f4-9094260cb542",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain dyhuiying.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'dyhuiying.com']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bcbf9b00-7c63-536f-adc4-151c9cd8ea87",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain hzwbl.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'hzwbl.com']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--edcb56ff-3b71-5f2c-8a56-5ea799e2ed5b",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain cynthia-haynes.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'cynthia-haynes.com']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c46a00c1-4e4f-5827-b2a2-8c94b3adb346",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain nfduewjg.one",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'nfduewjg.one']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--70c7555c-ab2e-5a6b-a87a-8d0434291d9e",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain sh-mylike.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'sh-mylike.com']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--026a7b19-d0cb-5363-b5cf-7f2dbd6f8137",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain yingjiesh.com",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'yingjiesh.com']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--85f70579-1fe3-5a8c-95a0-88c42d991823",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain windowcodesplit.github.io",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'windowcodesplit.github.io']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b5c98877-1cbe-54f4-9f93-603f89bbce2d",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain xmwtlhckgvvu.github.io",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'xmwtlhckgvvu.github.io']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--73d89e15-f742-588e-bd48-02479254661e",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "domain epkjgpjmwyoe.github.io",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[domain-name:value = 'epkjgpjmwyoe.github.io']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c1aa9f03-10b1-546c-9b3f-e924b6022dcb",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 3724f3684f3d62b195bdfa37a01cbccc64771240fcc79d7ae179b24ceae7382d",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '3724f3684f3d62b195bdfa37a01cbccc64771240fcc79d7ae179b24ceae7382d']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--065143b7-5ab3-5301-ba85-853ee56e597b",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 d05aaa17cc13ea01248ae6def8ecdbb6c86e4c3facd2e1cede9a60e2c0079fcf",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'd05aaa17cc13ea01248ae6def8ecdbb6c86e4c3facd2e1cede9a60e2c0079fcf']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1750077b-5948-5bbd-bf6d-0f9d3d3afb8e",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 35d491b5286a4f893477ce1f16156e6369c285fb631eb8e298f5dcf97db6cafd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '35d491b5286a4f893477ce1f16156e6369c285fb631eb8e298f5dcf97db6cafd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3c5a574c-5cda-5a58-a59c-012330b78d1c",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 3dc1e90f266678a9e2a6d0ba81c9e674aa6cd6507e02c5b807a3a558e96dae6b",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '3dc1e90f266678a9e2a6d0ba81c9e674aa6cd6507e02c5b807a3a558e96dae6b']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--16994032-22e3-55d8-ac6a-38177fc5f304",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 25cc1241aa8058386a67f7be3cdda8f999ea5bf042035e1220160bde9874163b",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '25cc1241aa8058386a67f7be3cdda8f999ea5bf042035e1220160bde9874163b']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d06f3c8c-3d2f-5729-963a-706aaa6e7cb7",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 f034cfcfcf30e65a68fe474e523c4289604b67956c2f8c2f095c2d81238ff6bd",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'f034cfcfcf30e65a68fe474e523c4289604b67956c2f8c2f095c2d81238ff6bd']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c99bb07d-caf2-5ce4-95cc-464c43f1763c",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 403d5ef0b59c1879c9fd5351ee02f18c02df8658930fe6c26e3dd1ee1dfe4993",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '403d5ef0b59c1879c9fd5351ee02f18c02df8658930fe6c26e3dd1ee1dfe4993']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e5bec890-43ac-5f2e-ad6c-5a7f009eb8d0",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 cbb3f350071573207d31f230d45d06f15be02dbb9f8f4b99c115e5602c3281ee",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'cbb3f350071573207d31f230d45d06f15be02dbb9f8f4b99c115e5602c3281ee']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e4deedda-1646-5a4f-af26-1dafb9de6817",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 27e44d04ce0799e30d0ffebf1577e75b99ae3b08b6007c03f2fa29aa78431877",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '27e44d04ce0799e30d0ffebf1577e75b99ae3b08b6007c03f2fa29aa78431877']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3baed078-34d0-5ec3-8d11-6ccf1dc3d320",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 70c1da74a1055ecffd1652c7e019191e315586e81c4c6246929810c87b4492a9",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '70c1da74a1055ecffd1652c7e019191e315586e81c4c6246929810c87b4492a9']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7577881f-5944-5973-90b4-239c692698ad",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 0e1f8d9a3ddd5d32f1e14c987d316184097e17cdb96433e603741f12f5439eb2",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '0e1f8d9a3ddd5d32f1e14c987d316184097e17cdb96433e603741f12f5439eb2']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ecc455a9-dfc8-5d3c-bcbc-46aa93053ae1",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 b8c33e81ab769009c05045fb6fcc246446b288a2f1f24fc6728fe10950b87f92",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'b8c33e81ab769009c05045fb6fcc246446b288a2f1f24fc6728fe10950b87f92']",
+   "labels": [
+    "malicious-activity",
+    "infrastructure-setup-patterns"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--869d1719-d7f4-5730-9ebb-dc1a6fc09087",
+   "created": "2026-12-29T00:00:00.000Z",
+   "modified": "2026-12-29T00:00:00.000Z",
+   "name": "sha256 ed21ba6b8a668121cfa8e07249ec77590e22de726a17ad2fe698d91b4e288784",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = 'ed21ba6b8a668121cfa8e07249ec77590e22de726a17ad2fe698d91b4e288784']",
    "labels": [
     "malicious-activity",
     "infrastructure-setup-patterns"
