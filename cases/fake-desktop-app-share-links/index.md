@@ -6,7 +6,7 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-desktop-app
 
 The GitHub repositories in this case seem to offer a desktop version of a paid program, usually under the name of a known program, to people who are looking for one. The link is in the README or in the notes of a release, and it passes through one or two ordinary services before it reaches a large ZIP file with an installer inside.
 
-Each of the four installers read for this case carries an information stealer. Going by the files, the promised program is not in the ZIP, and the installer starts a program built to look for saved passwords, browser sessions, wallets and developer keys.
+I read four installers for this case, and each carries an information stealer. Going by the files, the promised program is not in the ZIP, and the installer starts a program built to look for saved passwords, browser sessions, wallets and developer keys.
 
 ![hand\-drawn diagram of five routes from a github repository to installers and stealer servers](images/891fb3879319.png)
 
@@ -16,17 +16,17 @@ Each of the four installers read for this case carries an information stealer. G
 
 The repository below uses the name of Guitar Pro and, like the others in this case, turned up in late 2026. In the capture from 2026-12-07, the address on the right, under About, is a `share.google` link.
 
-![github repository page with a share\.google address under about marked in red](images/bc5ec9c9f4ef.png)
+![github repository page with a share\.google address under about marked in red](images/bcdf0f6cdfc8.png)
 
-*The top of the repository on 2026\-12\-07\. The marked address is a share link on route 3\. It may still work\, so don\'t open it*
+*The top of the repository on 2026\-12\-07\. The marked address is a share link on route 3\, and a grey box covers the end of it*
 
 Further down, the README describes a small Python tool and then offers a "desktop build", an installer for Windows and macOS on a "setup page". It gives no command to paste, so a scanner that looks only for commands in the README would probably miss repositories like this one.
 
-Other repositories show other habits. One named after Affinity Designer has tags that end in "setup-failed-fix", and I take them to be there for somebody who searches for help because their own installation went wrong. In one that uses the name of ChatGPT, most of the files had not changed for three weeks when it was checked, but an automated commit called "keepalive update" had been made 11 hours earlier. I think such commits are there to make the repository look maintained.
+One repository named after Affinity Designer has tags that end in "setup-failed-fix", and I take them to be there for somebody who searches for help because their own installation went wrong. In one that uses the name of ChatGPT, most of the files had not changed for three weeks when I checked it, but an automated commit called "keepalive update" had been made 11 hours earlier, probably to make the repository look maintained.
 
 ## The links
 
-I opened links from these repositories in an isolated machine, and the links recorded for this case take five routes. The numbers are the ones in the drawing.
+I opened links from these repositories in an isolated machine, and the recorded links take five routes. The numbers are the ones in the drawing.
 
 **Route 1, through `uzbvidt[.]club`.** Links from several repositories pass through this host to a ZIP file on GitLab. On 2026-12-07 it led to one ZIP, and later that day to another one with a newer build.
 
@@ -38,10 +38,6 @@ I opened links from these repositories in an isolated machine, and the links rec
 
 `telegra.ph` also gives out its pages as data, and there the download link can be read without following it. It goes to the same Worker.
 
-![code editor with the json of a telegra\.ph page where the link to a workers\.dev address is marked](images/fa773c33b68e.png)
-
-*The same page as data in a code editor\. It was indented and the address defanged\, and the notes in light red are mine*
-
 **Route 3, through `telegra.ph` to GitLab.** The Guitar Pro repository and one named after KeyShot share a single link with two repositories in [github-lure-page-hops](../github-lure-page-hops/). It opens a `telegra.ph` page called "Setup Center" with two links. The one for Windows leads to a ZIP on GitLab, and the one for macOS leads to another page, which is described in the other case.
 
 **Route 4, through a GitHub Pages site.** On 2026-12-07 five share links led to `alpharhymemound[.]github[.]io`, where one template draws download pages for several well-known programs. The settings file of the template names the Worker address from route 2, which ties the site to this case.
@@ -50,19 +46,25 @@ I opened links from these repositories in an isolated machine, and the links rec
 
 *A fake download page on alpharhymemound\[\.\]github\[\.\]io on 2026\-12\-07\. \(1\) The button\, which was not pressed\. \(2\) The page\'s own safety claims*
 
-The button was not pressed, and no file was fetched from this site.
+I did not press the button or fetch a file from this site.
 
-**Route 5, to ZIP files named after game mods.** Share links also led to `frost92[.]b-cdn[.]net`. One ZIP retrieved there on 2026-11-28 held 27 copies of a single Java file, with one class that names functions for decryption and for starting programs, and one data file that cannot be read as it is. A second host, `mine-mods[.]b-cdn[.]net`, was added on 2026-12-24 and also served a ZIP named after a game mod when it was fetched that day. Nothing found so far ties these hosts to the other routes, and what their files do is not known.
+**Route 5, to ZIP files named after game mods.** Share links also led to `frost92[.]b-cdn[.]net`. One ZIP retrieved there on 2026-11-28 held 27 copies of a single Java file, with one class that names functions for decryption and for starting programs, and one data file that cannot be read as it is. A second host, `mine-mods[.]b-cdn[.]net`, was added on 2026-12-24 and also served a ZIP named after a game mod when it was fetched that day. I found no tie between these hosts and the other routes, and I don't know what their files do.
 
 ## The payload
 
-Two of the four installers came from route 1, one from route 2 and one from route 3. Compared with each other, the first build from route 1 and the one from route 2 looked like one program with different keys and servers.
+Two of the four installers came from route 1, one from route 2 and one from route 3. The first build from route 1 and the one from route 2 look like one program with different keys and servers.
 
 ### Node.js
 
 The installers from routes 1 and 2 are MSI files, and the two from route 1 are named `InstaIler.msi`, with a capital I where the first l should be. Most of the size of those ZIPs is filler, files of random-looking data next to the installer.
 
-The MSI unpacks Node.js, a normal and harmless tool for running scripts, into a folder under `%LOCALAPPDATA%`. Then it runs its own scripts with it:
+The MSI unpacks Node.js, a normal and harmless tool for running scripts, into a folder under `%LOCALAPPDATA%`. Then it runs its own scripts with it, through two commands in its table of custom actions. This is the table of the later MSI from route 1. The long numbers stand for `node.exe` and the scripts, and `WixQuietExec` runs them without a window.
+
+![terminal with the customaction table of an msi file and two rows marked that start node\.js with scripts](images/ee30413bcd25.png)
+
+*The custom actions of the later MSI\. \(1\) Node\.js with the script that unlocks the files\. \(2\) Node\.js with the script that starts the next one*
+
+The second command first runs a small script that waits under three seconds and then starts the one called the second script here:
 
 1. The first script unlocks the other files.
 2. The second script stops if the computer has less than 2 GB of memory or fewer than two processors.
@@ -75,11 +77,11 @@ The last step can be read in the second script. It takes the stealer out of the 
 
 *Part of the second script from the first MSI of route 1\, in my decoded copy\. The numbers give the order in which the lines run*
 
-From the code I judge that the stealer then runs inside Node.js, but I did not run it.
+From the code I judge that the stealer then runs inside Node.js.
 
 ### Setup.exe
 
-The installer on route 3 is packaged differently. Started for this case in the public Triage sandbox without a network, it unpacked a program called `dtaozk.exe` into the temporary folder. That program appears to be a renamed copy of Electron, a common framework for desktop programs. It runs the scripts of the installer, and it started PowerShell with an encoded command.
+The installer on route 3 is packaged differently. I started it in the public Triage sandbox without a network, and it unpacked a program called `dtaozk.exe` into the temporary folder. That program appears to be a renamed copy of Electron, a common framework for desktop programs. It runs the scripts of the installer, and it started PowerShell with an encoded command.
 
 ![triage sandbox report with setup\.exe and dtaozk\.exe and an encoded powershell command marked](images/60fd2989ffcb.png)
 
@@ -87,16 +89,12 @@ The installer on route 3 is packaged differently. Started for this case in the p
 
 The encoding is only Base64 over UTF-16 text, and CyberChef turns it back into a script. That script asks Windows for the graphics card, and further down for fans, temperature sensors, memory modules and other parts that virtual machines often don't have.
 
-![cyberchef with a base64 input and a decoded powershell script that reads the video controller](images/07216047749a.png)
-
-*The encoded command from the Triage run in CyberChef\, decoded in two steps\. The mark shows the question about the graphics card*
-
-In the sandbox the installer got as far as a second PowerShell command, which checks for administrator rights. Then it closed, within about 12 seconds of the start, and its hidden program never appeared. I don't know why it stopped there, so the rest comes from its code. In the order of the code, it does this:
+In the sandbox the installer got as far as a second PowerShell command, which checks for administrator rights. Then it closed, within about 12 seconds of the start, and its hidden program never appeared. I don't know why it stopped there, so the rest comes from its code, in this order:
 
 1. It checks for a virtual machine and closes if it seems to be on one.
 2. It asks for administrator rights, and after a refusal it waits one second and asks again, until the user says yes.
 3. It tries to add three entries to the list of things that Microsoft Defender does not scan: the folder under `%LOCALAPPDATA%` where it puts the stealer, every program in that folder, and its own program. For that it runs `Add-MpPreference` in PowerShell, once for each entry.
-4. It unlocks the stealer, which is stored encrypted inside the installer, and starts it without a window. That program is packed as well.
+4. It unlocks the stealer, which is stored encrypted inside the installer, and starts it without a window.
 5. It shows a false Windows error, for example about a missing `MSVCP140.dll`, even if an earlier step failed.
 
 In the installer's code, steps 2 and 3 look like this:
@@ -109,11 +107,43 @@ The error at the end can make it look as if nothing was installed.
 
 ### The stealer
 
-The text inside the builds names browsers, wallets, password managers, messengers such as Telegram and Signal, and the places where developers keep keys, such as `.ssh` and `.aws`. It also has tasks that a server can send, to download a file or to run a command, so a computer could get more than the stealer.
+The text inside the builds is encrypted. Decoded, it names browsers, wallets, password managers, messengers such as Telegram and Signal, and the places where developers keep keys, such as `.ssh` and `.aws`. It also has tasks that a server can send, to download a file or to run a command, so a computer could get more than the stealer.
+
+Detect It Easy marks the hidden program from route 3 as probably packed. I started it by itself in a second Triage run, where it stopped after a few seconds. Triage saved its memory during that run, and in that copy the stealer's own code is unpacked.
+
+![detect it easy window with two red lines about protection and a packer marked](images/62e8467bc4b2.png)
+
+*The hidden program of Setup\.exe in Detect It Easy\. The marked lines are its guesses that the file is protected and packed*
+
+One function in the memory copy makes four checks in a row. It looks for the name of a hypervisor in the processor, the maker of a virtual display adapter, a marker of a Windows test lab and a screen of exactly 800 by 600 pixels. One hit is enough to end the program.
+
+![ghidra function graph with four checks one after the other that all lead to the same block](images/decf250ab696.png)
+
+*The checks in Ghidra\. \(1\) Hypervisor name\. \(2\) Display adapter\. \(3\) Test lab\. \(4\) Screen size\. \(5\) The answer after any hit*
+
+The check of the display adapter is the most likely reason why the hidden program stopped in the second run. The memory copy does not show which adapter it matched.
+
+The payload of the later MSI from route 1 can be read as soon as it is out of the installer. Its header gives April 2019 as the date it was compiled, but the installer and the files that load it carry times from 2026-12-07, so I take the date to be false.
+
+![pe\-tree window with colored parts of a windows program and the compile date 2019\-04\-22 marked](images/530ad8dbc8a0.png)
+
+*The payload of the later MSI in pe\-tree\. The marked date in the header is probably false*
+
+capa lists encryption, hashing and the reading of program headers in this payload, and nothing about browsers or wallets, whose names are encrypted in the file. It also finds code that looks up Windows functions while the program runs, so the list of imported functions does not show all that the stealer uses.
+
+![capa table with seven capabilities such as aes and rc4 encryption and one row marked](images/d3d638798a21.png)
+
+*The capabilities capa finds in the same payload\. The mark shows the lookup of Windows functions at run time*
 
 ## Infrastructure
 
 Each build carries the address of its main server, encrypted, and two places where it can look up a replacement. One is a `telegra.ph` page and the other is a smart contract on Polygon, a public blockchain. The stealer tries them when the main server does not answer, so a changed value there could send it to a new server without a new installer.
+
+One function of the route 3 build holds this order. It takes the address in the build first, then asks `telegra.ph`, then the contract. If none of them works, it waits 20 seconds and asks the last two again.
+
+![ghidra decompiler with four calls marked that try three sources for a server address and then wait](images/45821b2f57d6.png)
+
+*The choice of a server in Ghidra\. \(1\) The address in the build\. \(2\) telegra\.ph\. \(3\) The contract\. \(4\) The wait\, after which it goes back to \(2\)*
 
 All these values are stored in the same way. The first 16 bytes are the IV, the start value for the decryption, and the rest is the address, encrypted with AES in CBC mode. This is the value inside the later build from route 1, decrypted with the key from that build:
 
@@ -130,33 +160,29 @@ On 2026-12-09 both places gave the same server as the build itself, for all four
 | MSI, route 2 | `audit0[.]maxpark82[.]wiki` | `Field-willow-coast-memo-12-04` |
 | Later MSI, route 1 | `relay[.]lightsquare[.]website` | `Trail-fresh-spring-ledger-12-06` |
 
-The page names end in a month and a day, and the contract of each build was made on the day in its page name. Three of the server domains were registered through Dynadot on those same days, `scheduler[.]aquacircle[.]work` on 2026-11-29, `audit0[.]maxpark82[.]wiki` on 2026-12-04 and `relay[.]lightsquare[.]website` on 2026-12-06. Each installer was made about 11 to 23 hours after its contract, if the times in the installer files are taken as UTC, which could not be checked for all of them.
+The page names end in a month and a day, and the contract of each build was made on the day in its page name. Three of the server domains were registered through Dynadot on those same days, `scheduler[.]aquacircle[.]work` on 2026-11-29, `audit0[.]maxpark82[.]wiki` on 2026-12-04 and `relay[.]lightsquare[.]website` on 2026-12-06. Each installer was made about 11 to 23 hours after its contract, if the times in the installer files are UTC, which I could not check for all of them.
 
 ![timeline of four builds with the contract and installer times and the registration day of each server](images/5c2fcf052b55.png)
 
 *The four builds on a time axis\. Contract times are from the chain\, installer times are from the files and taken as UTC*
 
-It looks like each build gets its own server, page and contract shortly before it is packed. The installer times are written into the files and could be set by whoever made them. No registration record is on file for `lookup9[.]garden-commons[.]today`. All four names and `uzbvidt[.]club` still answered with an address on 2026-12-11.
+It looks like each build gets its own server, page and contract shortly before it is packed, although whoever made the installers could have set their times by hand. I have no registration record for `lookup9[.]garden-commons[.]today`. All four names and `uzbvidt[.]club` still answered with an address on 2026-12-11.
 
 A contract on a public blockchain also shows who made it. This is the page of the contract from the route 3 build in Blockscout, a public viewer for blockchains, with the creator marked.
 
 ![blockchain explorer page of a polygon contract with the creator address marked in red](images/4b43c9acb8b8.png)
 
-*The contract of the route 3 build in Blockscout on 2026\-12\-24\. The marked creator is the wallet 0x8bAddf05…\, shortened by the site*
+*The contract of the route 3 build in Blockscout on 2026\-12\-24\. The marked creator is the wallet 0x8b…d494\, shortened by the site*
 
 One wallet made all four contracts, `0x8bAddf058D11005360900a0542484eE446F2d494`. It is already listed in [windows-defender-cc-lure-repos](../windows-defender-cc-lure-repos/), where it made the contract of another stealer build.
 
-![hand\-drawn board of one wallet with four contracts and the four stealer servers with their dates](images/a563a7e1a711.png)
-
-*One wallet made the contracts of all four builds\. The dates are in 2026\. No stealer server was contacted*
-
-The wallet suggests that the stealer in both cases comes from one source. It does not show that the same people run the repositories, because a stealer that is rented out would use one wallet for many customers. I don't attribute this case to anybody.
+The wallet suggests that the stealer in both cases comes from one source. Different people may still run the repositories, because a stealer that is rented out would use one wallet for many customers. I don't attribute this case to anybody.
 
 ### Reach
 
-It is not known how many people downloaded or ran one of these installers. The closest figure is the public view counter of the `telegra.ph` page on route 3, which showed 3,520 views since September 2026 when it was read on 2026-12-07. That counter covers loads of one page on one route, two repositories in [github-lure-page-hops](../github-lure-page-hops/) lead to the same page, and one person or a researcher can account for several loads.
+I found no figure for how many people downloaded or ran one of these installers. The closest one is the public view counter of the `telegra.ph` page on route 3, which showed 3,520 views since September 2026 when it was read on 2026-12-07. It counts loads of one page on one route, two repositories in [github-lure-page-hops](../github-lure-page-hops/) lead to the same page, and one person or a researcher can account for several loads.
 
-On 2026-12-17 the 18 listed repositories not known to be gone had between 1 and 68 stars each. The highest count belonged to `GpuPremierOrder/russlabr`, which groups of accounts starred in bursts, so stars do not show how many people were reached. GitHub shows page views only to people with write access to a repository.
+On 2026-12-17 the 18 listed repositories not known to be gone had between 1 and 68 stars each. Groups of accounts had starred the one with the highest count, `GpuPremierOrder/russlabr`, in bursts, so stars are no measure of reach. GitHub shows page views only to people with write access to a repository.
 
 ## Recap
 
@@ -171,7 +197,7 @@ The ZIP files change often and the servers can be replaced, so look for the beha
 
 ## Detection
 
-These rows rest on the pages, the installers that were read and one sandbox run of the route 3 installer without a network, and none was tested on recorded events of the attack. Values marked "from the code" were not seen in that run.
+These rows come from the pages, the installers that were read and one sandbox run of the route 3 installer without a network. Values marked "from the code" were not seen in that run.
 
 ### Endpoint artifacts
 
@@ -221,16 +247,16 @@ These rows rest on the pages, the installers that were read and one sandbox run 
 
 ## Unknowns
 
-No stealer server was contacted, and the three Node.js installers were not run. The hidden program of the route 3 installer was also started by itself in Triage and stopped after a few seconds. What the stealer looks for is known mainly from the text and the calls inside it, and it was never observed taking anything in this case.
+I did not contact any stealer server or run the three Node.js installers. The hidden program of the route 3 installer ran only for a few seconds in Triage. I know what the stealer looks for mainly from the text and the calls inside it, and I never saw it take anything.
 
-Only two of the builds were compared with each other. The other two closely match their description, but their code was not compared with it. None of the four installers came from routes 4 and 5, and the files from route 5 were not decrypted or run.
+I compared only two of the builds with each other. The other two closely match their description, but I did not compare their code. None of the four installers came from routes 4 and 5, and I did not decrypt or run the files from route 5.
 
 ## Notes
 
 - Not every listed repository was checked as far as the ones described here, and some were added on resemblance only. One of those is `GpuPremierOrder/russlabr`, which had no link in its README. Its release archive has a Windows installer beside the same kinds of data files as an archive already examined in this case, and that installer was not read or run.
-- The pictures of the repository, the `telegra.ph` page and the download page were captured on 2026-12-07, and no button was pressed on any of them.
-- The code pictures show decoded copies, so the line numbers are those of my copy and not of the original file. The `telegra.ph` data was indented and its addresses defanged. A few dots before names such as `.stdio` come from the decoding.
-- The owner addresses in the indicator list may belong to victims, since an account may have been taken over. That was not checked.
+- The pictures of the repository, the `telegra.ph` page and the download page were captured on 2026-12-07.
+- The two JavaScript pictures show decoded copies, so the line numbers are those of my copy and not of the original file. The two Ghidra pictures show the memory copy, and its headers were adjusted so that Ghidra can open it. A few dots before names such as `.stdio` come from the decoding.
+- The owner addresses in the indicator list may belong to victims, since an account may have been taken over. I did not check that.
 - `telegra.ph`, GitLab, GitHub Pages, Cloudflare Workers and Polygon are ordinary services, so block the specific page, host or contract and leave the services open.
 
 ## Indicators
