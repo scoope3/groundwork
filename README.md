@@ -4,7 +4,7 @@ Before anyone gets robbed, there is groundwork.
 
 This repository holds fifteen case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, some have Sigma rules, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
 
-Nine of the fifteen cases start at a bait repository on GitHub, one starts with PyPI packages that copy real MCP servers, one starts in projects whose owners are probably victims themselves, and two start with public setup instructions for an AI tool. One starts with a stranger's comment under a GitHub issue, and one, going by one person's write-up, with a video that promises a free AI subscription.
+Nine of the fifteen cases start at a bait repository on GitHub, one starts with PyPI and npm packages that copy real MCP servers, one starts in projects whose owners are probably victims themselves, and two start with public setup instructions for an AI tool. One starts with a stranger's comment under a GitHub issue, and one, going by one person's write-up, with a video that promises a free AI subscription.
 
 ## The layers
 
@@ -103,11 +103,11 @@ A developer opens a project in VS Code, and a hidden task starts a script from t
 
 **Inside:** the task and its script, how the commits get old dates, a set of short links used by similar tasks, and how to check and clean your own repositories
 
-### 15. [Four Copies of MCP Servers on PyPI Start a Hidden Downloader for a File Named Walletstealer](cases/mcp-kit-packages-wallet-stealer/index.md)
+### 15. [Eight Copies of MCP Servers on PyPI and npm Start a Hidden Downloader for a File Named Walletstealer](cases/mcp-kit-packages-wallet-stealer/index.md)
 
-Someone adds a helper to an AI tool and picks `mcp-git-kit`, `mcp-fetch-kit`, `mcp-time-kit` or `mcp-duckduckgo-kit`. The helper works like the real one it was copied from, and when it starts it also runs a bundled program that is built to download a file named `walletstealer`. That last file could not be obtained.
+Someone adds a helper to an AI tool and picks one of eight packages on PyPI or npm, such as `mcp-git-kit` or `mcp-filesystem-kit`. The helper works like the real one it was copied from, and when it starts it also runs a bundled program that is built to download a file named `walletstealer`. That last file could not be obtained.
 
-**Inside:** which projects were copied, the hidden part and the five bundled programs, paths and names to look for on Windows, macOS and Linux, and what to do if one of the four was started
+**Inside:** which projects were copied, the hidden part and the five bundled programs, paths and names to look for on Windows, macOS and Linux, and what to do if one of the eight was started
 
 ## Contents
 
