@@ -4,3 +4,7 @@ package,pypi:mcp-fetch-kit,malicious_package,context,malicious package,Package i
 package,pypi:mcp-git-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-29,public_record=MAL-2026-22464,static analysis,
 package,pypi:mcp-time-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-29,public_record=MAL-2026-22465,static analysis,
 domain,system-utility.blackpearlevents.com.ng,package_payload_host,operator,,,,,,,
+package,npm:mcp-everything-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-30,public_record=MAL-2026-22458,static analysis,
+package,npm:mcp-filesystem-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-30,public_record=MAL-2026-22459,static analysis,
+package,npm:mcp-memory-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-30,public_record=MAL-2026-22460,static analysis,
+package,npm:mcp-sequential-thinking-kit,malicious_package,context,malicious package,Package in a public package registry that was found to be malicious by reading its code,,2026-12-30,public_record=MAL-2026-22461,static analysis,

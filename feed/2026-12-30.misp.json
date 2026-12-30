@@ -1,0 +1,113 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2026-12-30",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "other",
+    "category": "Payload delivery",
+    "value": "npm:mcp-everything-kit",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; malicious_package"
+   },
+   {
+    "type": "other",
+    "category": "Payload delivery",
+    "value": "npm:mcp-filesystem-kit",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; malicious_package"
+   },
+   {
+    "type": "other",
+    "category": "Payload delivery",
+    "value": "npm:mcp-memory-kit",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; malicious_package"
+   },
+   {
+    "type": "other",
+    "category": "Payload delivery",
+    "value": "npm:mcp-sequential-thinking-kit",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; malicious_package"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "32d07162c2f0c1c263bc99746b01536358c3f720b4e8ab345a73f12b29869ecd",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "4ec3eb9d7510c16c7e243caceec2ab48a66e7c0b2b2f4af5b8657c2de863420a",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "e156e93f2b2f2d911bb03474d60be85a0ce4fbcc2a01e263c65044ba381e5889",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "a03c799aa18db137ecfc47dee9d38e0a93767a2457c21ac89c69c9ef8d6cce29",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "c0ff6dbff4c4375c98b9073a482bb33ac10ff83ba2afac7b3e805c60f3a6faa4",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "1572c051483c5f7c4c7ab68cd85dbe58fcc7bce7f928fa675c2883f378295287",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "48cb0f5c7e8f46bba2cce5c416950bad44b82110422e973f70e35a79fbe10651",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "23bc75c19f39543a380dbbdea192b78b5cd7b9ba36e3c45a1d2f12bd958ca6e2",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "68bc7173bbee1b5599a3296e561697502e542eaae0bff8a6ab17dc4cb170c527",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "4043ea7da537a46900cafafb94c695ff277cb19224a142c0c888ff4c4b9694a6",
+    "to_ids": false,
+    "comment": "case mcp-kit-packages-wallet-stealer; file_hash"
+   }
+  ]
+ }
+}
