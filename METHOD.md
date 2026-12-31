@@ -166,7 +166,7 @@ A case directory can hold `files.csv`, with one row for each file whose hash is 
 | Column | Meaning |
 | --- | --- |
 | sha256 | The SHA-256 of the file. |
-| kind | A fixed word for what the file is, one of loader script, archive, installer, stealer build or macOS binary, or empty when no fixed word is recorded. The case page shows it under "What it is", with "info-stealer program" for stealer build and "macOS program" for macOS binary. |
+| kind | A fixed word for what the file is, one of loader script, archive, installer, stealer build or macOS binary, or empty when no fixed word is recorded. The case page shows it under "Type", with "info-stealer program" for stealer build and "macOS program" for macOS binary. |
 | delivered_by | The host recorded as serving the file, filled only when that host is a delivery host or next-stage host row of the same case. |
 | source | How the file was obtained, one of sandbox run, retrieved script or static analysis (taken out of another file without running it), or empty when no fixed word is recorded. |
 

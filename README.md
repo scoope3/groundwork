@@ -41,13 +41,13 @@ Links in these repositories go through ordinary services such as `share.google` 
 
 `mcp-aevo-server` is a malicious PyPI package that sends the Aevo trading keys in an AI tool's settings to a Telegram bot, and the private key of the wallet too if it was added. Public setup instructions had used the name for about eight months before a program of that name was seen on PyPI, the public store for Python programs.
 
-**Inside:** the history of the name, what the code does, and what to do if you ran it
+**Inside:** the history of the name, how the keys are taken, and what to do if you ran it
 
 ### 5. [Malicious PyPI Package Squats Unclaimed weex-mcp Name to Steal Crypto Exchange API Keys](cases/weex-mcp-unclaimed-name/index.md)
 
 `weex-mcp` is a malicious PyPI package that, once loaded, sends API keys and other secrets from the computer to a fixed server. It took the name of a public project for connecting AI tools to the crypto platform WEEX, whose README had told people to install a package of that name from PyPI for almost four months before someone else published malware under it.
 
-**Inside:** the history of the name, what the code does, and what to do if you installed it
+**Inside:** the history of the name, how the keys are taken, and what to do if you installed it
 
 ### 6. [Fake Cyberpunk 2077 Installer on GitHub Deploys Hidden ScreenConnect Client for Unattended Remote Access](cases/github-game-lure-hidden-screenconnect/index.md)
 
@@ -87,13 +87,13 @@ These repositories use the names of Windows tools, game scripts and web apps. Th
 
 ### 12. [Fake Fixes in GitHub Issues: One PowerShell Command, Ten Hosts in Three Weeks](cases/fake-fixes-github-issues/index.md)
 
-Somebody reports an error in a GitHub project, and a stranger answers with a line to paste into PowerShell that is said to clear it. The line fetches a script, and the script downloads a program and starts it. What the program does was not read.
+Somebody reports an error in a GitHub project, and a stranger answers with a line to paste into PowerShell that is said to clear it. The line fetches a script, and the script downloads a program and starts it. The program was not read.
 
 **Inside:** the comments and the accounts, how the script changed, the hosts and servers, and what to do if you pasted the line
 
 ### 13. [Fake GTA 6 Downloads on GitHub Lead Through a "Package Setup" Page to a ZIP File](cases/gta-package-setup-pages/index.md)
 
-Somebody looking for GTA 6 on PC finds a GitHub page with a download button. It leads through a page that looks like GitHub to a ZIP file of about 120 MB with a program and a large data file. The program was read with analysis tools and not run, and what it does is not known.
+Somebody looking for GTA 6 on PC finds a GitHub page with a download button. It leads through a page that looks like GitHub to a ZIP file of about 120 MB with a program and a large data file. The program was read with analysis tools and not run, and that did not show its purpose.
 
 **Inside:** the way from the button to the file, the page that opens the download by itself, the hosts and their server, why public scanners mostly see an error, and what to do if you downloaded the file
 
