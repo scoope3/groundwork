@@ -287,7 +287,7 @@ You can find all 23 indicators for this case in [indicators.csv](indicators.csv)
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `80272404eb60b1e7f3f91b1590f86f73016d5295dead097181754eae6b46821c` | loader script |
 | `b0bfdd4e4152c5a8ff46263e4fe3ef81bf4b1365471693fb53050e2d80e231c7` | loader script |

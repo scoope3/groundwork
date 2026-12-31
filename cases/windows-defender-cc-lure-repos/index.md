@@ -118,7 +118,7 @@ Elastic's public YARA file didn't match the unpacked image or the packed file ei
 
 ### Samples
 
-| File | What it is | Size in bytes | sha256 |
+| File | Type | Size in bytes | sha256 |
 |---|---|---|---|
 | loader at devtools8[.]lol/j2sj9blzc | PowerShell loader script | 14,841 | fbaeb724f58c6c90c38e1af9333b265dabe6e6f78509b47a21da9f9db0db23ec |
 | 67q65idtq.rar | password-protected archive served by toolget2[.]lol | 3,286,078 | df3a3973900153a363e21385ca3394addac8d52c7547827dc334ebff75ee451b |
@@ -132,12 +132,12 @@ The table leaves out the unpacker on purpose. It is reported to be a genuine, st
 
 ## Other chains
 
-| Host | What is known |
+| Host | Findings |
 |---|---|
 | quickrun31[.]cc | Ran in Triage in the same order. Archive and unpacker came from the host itself, and the program started svchost.exe. On a static read the program looks like a newer build of the same family |
 | pkgsetup[.]cc | Ran in Triage with the same steps, svchost.exe included. The program has not been read |
 | monolit[.]sbs | The loader was never run in a Windows sandbox, and in a Linux sandbox it stopped at its own check for Windows 10 or later. An earlier read of its body, not re-checked since, says it takes its archive from a file-sharing link and its unpacker from a GitHub release on another machine-made account. The archive password reads as powershell[.]lat with one letter dropped and XX in place of the dot |
-| pkgload2[.]tools | The script was retrieved once and is written to download an archive from the same host. The archive was not retrieved, so what it installs is not known |
+| pkgload2[.]tools | The script was retrieved once and is written to download an archive from the same host. The archive was not retrieved |
 | appget29[.]tools | Appears only as the second, macOS command in at least five quickrun31[.]cc lures. Three lures with this command are from 2026-11-17. In a public macOS sandbox the file profiled the machine and showed a fake "System Settings" password prompt |
 | ps-ps[.]cc, power-shell[.]cc | Public scans recorded the loader of trust-soft[.]cc on ps-ps[.]cc from 2026-10-05 to 2026-10-21 and on power-shell[.]cc on 2026-10-19, and the page about the [encrypted PowerShell kit](../encrypted-powershell-kit/) describes the script it fetches. Later that month both had a loader with ten layers of encryption, which asks power-shell[.]cc for the second script. A public scan that asked for that script on 2026-10-24 got a 403. On 2026-11-20 power-shell[.]cc returned nothing to Triage, and ps-ps[.]cc did not resolve |
 | git-software[.]cc, windows-defender[.]cc | Public scans hold the first script of the same kit for both, from 2026-11-01 and from 2026-11-09. Each asks its own host for a second script, which refused the public scans with a 403. The names did not resolve on 2026-11-20, but on 2026-12-24 windows-defender[.]cc answered again |
@@ -406,7 +406,7 @@ The 604 lure repositories are listed only in [indicators.csv](indicators.csv). 3
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `fbaeb724f58c6c90c38e1af9333b265dabe6e6f78509b47a21da9f9db0db23ec` | loader script |
 | `75cae8dc8680c83a30588f24bfb2902071396117b8fd48a982f8ab8d031ecc9d` | loader script |

@@ -163,7 +163,7 @@ You can find the one indicator for this case in [indicators.csv](indicators.csv)
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `8428843d8d07af48249c87783cc5512aaa8c531660e89ad4431cf7a97263a3dc` | archive |
 | `3bcb4c432f9ae2aab6a1b615343efeaea3e9db388a5d504834e495254c8de6f6` | archive |

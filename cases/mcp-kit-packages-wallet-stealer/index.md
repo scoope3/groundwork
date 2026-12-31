@@ -160,7 +160,7 @@ You can find all 9 indicators for this case in [indicators.csv](indicators.csv).
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `b694a6ce6e7cf9a2ebd85abde23e93b41cba96962e18f06cc891e7dfeb888a79` | (see the text) |
 | `9746983d9587c408170a5c7ba8ae5e921fc0f0ea0c6f0e4f3a3976684af4bffd` | (see the text) |

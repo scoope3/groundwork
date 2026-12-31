@@ -181,7 +181,7 @@ You can find the one indicator for this case in [indicators.csv](indicators.csv)
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `ded11c023511904353a646d2936c4ce76727ce3e3160387f3ae8a0b9f91af5e9` | archive |
 | `f836e123d09a45845ddd1dddfb61d26c4f864aa2d6f49112753dcc44f35129ef` | archive |

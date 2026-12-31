@@ -328,7 +328,7 @@ You can find all 71 indicators for this case in [indicators.csv](indicators.csv)
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `a1745dc91b5c805694019637ce5bc7d12743a72d407f816384fc15984dcffd6f` | installer |
 | `3b724a64392a9684409ce5e2682c51318707823384f56e4f5fa5ed366c73602d` | info-stealer program |

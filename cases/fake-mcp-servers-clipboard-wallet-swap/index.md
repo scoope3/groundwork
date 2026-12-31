@@ -132,7 +132,7 @@ I saw no victim payment to the seven `lighter-points` wallets up to 2026-12-22 o
 
 The certificate for the `lighter-points` download server is valid from 2026-12-18 07:02 UTC, about an hour before the repository was created. The same server also hosts online shops for peptides and a control panel. One operator is likely behind the shops and the malware, but the server could also be resold or broken into, and the shop pages I read do not mention the malware.
 
-| Host or address | Part of | What it does | Basis |
+| Host or address | Part of | Role | Basis |
 |---|---|---|---|
 | `lp[.]78[.]17[.]213[.]106[.]sslip[.]io` | lighter-points | serves `index.bin` | verified |
 | `78[.]17[.]213[.]106` | lighter-points | the server behind that name | verified |
@@ -309,7 +309,7 @@ You can find all 16 indicators for this case in [indicators.csv](indicators.csv)
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `e660ebe9f78fee864dded8ec44ce673c66785643d71b8cb2f0f63cb80eb5a170` | (see the text) |
 | `1b529408ffcff5098e75aba50dc1656298efa1e3f2d967148a0dff85eafb9f79` | (see the text) |

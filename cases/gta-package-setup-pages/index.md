@@ -216,7 +216,7 @@ The 62 lure repositories are listed only in [indicators.csv](indicators.csv).
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `3724f3684f3d62b195bdfa37a01cbccc64771240fcc79d7ae179b24ceae7382d` | archive |
 | `d05aaa17cc13ea01248ae6def8ecdbb6c86e4c3facd2e1cede9a60e2c0079fcf` | archive |

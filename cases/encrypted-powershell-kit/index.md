@@ -331,7 +331,7 @@ You can find all 38 indicators for this case in [indicators.csv](indicators.csv)
 
 ## Files
 
-| SHA-256 | What it is |
+| SHA-256 | Type |
 | --- | --- |
 | `b5ff1db1e6383b718e62ff8c6b00836bbcacb5e6c044751da2787694e985c9ef` | loader script |
 | `7840b0d3ccc90a410e3df5c08bbf055a9a5906cd8784e33732058891ebc4aa5b` | loader script |
