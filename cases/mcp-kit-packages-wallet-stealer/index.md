@@ -29,6 +29,10 @@ The names sound like a set of official helpers, and the content supports that im
 
 I compared the copies with the originals. The code of the tools is the same apart from the package's own name in a few places of the Python copies. The descriptions that an AI tool reads were not changed either, so the AI tool would probably show nothing unusual.
 
+![comparison of two file lists with five extra programs in vendor\/loaders marked](images/e9d9dec1f21f.png)
+
+*The files of the original and of the copy mcp\-sequential\-thinking\-kit\, side by side\. The marked lines are the five bundled programs*
+
 ## Hidden part
 
 In the Python packages the first line of `__init__.py` is new and loads a file called `_compat.py`, a name that usually stands for harmless compatibility code. In the npm packages one new line near the top of `dist/index.js` loads a file `compat.js` that does the same job. Both run when the helper starts, so no further click or command is needed. The npm packages have no install script, and a check that looks only for such scripts finds nothing.
@@ -43,11 +47,41 @@ The added file looks up the operating system and picks one of five programs in t
 
 These are probably the places where the last stage puts itself, though I could not check that without the file. The program is started with the word `deploy`, and its output and errors are thrown away. The npm packages start it as a separate process on every system, without a window on Windows. The Python packages give it a session of its own on macOS and Linux.
 
+![code editor with a python file that picks a program for each system and starts it without output](images/23596f581f18.png)
+
+*Part of \_compat\.py from a PyPI package\. The red notes are mine*
+
 ## The downloader
 
 The bundled programs are named `system_utility-` and the system. Each holds the address of its download and the SHA-256 that the file must have. I read the macOS program for Intel in full. It first looks for a file `service` in a folder called `SystemUtility` and runs it if it is there. If not, it downloads the file with `curl` or `wget` under the name `service.tmp` and compares the hash. It deletes a file with the wrong hash, and renames one with the right hash to `service` and runs it.
 
-The other four hold the same kind of address, a hash and the same folder name. The Windows program also names `certutil`, which can compute a hash, and PowerShell with the setting `Bypass`. I read its main routine, which works in the same order. The macOS program for ARM I read by its calls and the two Linux programs only by their text.
+![ghidra with assembly on the left and decompiled code of a download with curl marked on the right](images/57c405e455d5.png)
+
+*The download in the macOS program for Intel\. \(1\) The file name\. \(2\) The address is put together\. \(3\) The command with curl\. \(4\) A command is run*
+
+![ghidra decompiler with the calls unlink\, chmod and rename marked](images/2b131c73160d.png)
+
+*A later part of the same program\. \(1\) A file with the wrong hash is deleted\. \(2\) The file is marked as executable\. \(3\) It is renamed*
+
+The other four hold the same kind of address, a hash and the same folder name. Detect It Easy takes the Windows program for a C program built with MinGW.
+
+![detect it easy window with the compiler mingw and the language c marked](images/fd281b4db8e5.png)
+
+*The Windows program in Detect It Easy\. The marked lines are its guesses about the compiler and the language*
+
+The Windows program also names `certutil`, which can compute a hash, and PowerShell with the setting `Bypass`. I read its main routine, which works in the same order.
+
+![ghidra with a hash marked on the left and the calls strcmp\, deletefile and movefile marked on the right](images/762166d3a212.png)
+
+*The check in the Windows program\, in Ghidra\. \(1\) The SHA\-256 it expects\. \(2\) The comparison\. \(3\) A file with the wrong hash is deleted\. \(4\) The file is renamed*
+
+capa lists no network function in the Windows program, which leaves the download to a command. Among other things it lists work with files and folders, the reading of environment variables, and the running of commands and of a PowerShell expression.
+
+![capa table with about fifteen capabilities and the rows on commands and powershell marked](images/b6f66a22d3e5.png)
+
+*The capabilities capa finds in the Windows program\. \(1\) Running a command\. \(2\) Running PowerShell*
+
+The macOS program for ARM I read by its calls and the two Linux programs only by their text.
 
 In every npm version the bundled programs are marked as executable, so they would probably start on macOS, Linux and Windows alike. The PyPI copies of version 1.0.1 and 1.0.2 that I read lack that mark. On macOS and Linux they would then probably fail to start, without a message, and these versions would work only on Windows. Version 1.0.0 of `mcp-git-kit` and `mcp-time-kit` has the mark, and I did not read version 1.0.0 of the other two. I tested none of this.
 
@@ -65,7 +99,11 @@ All five programs of all eight packages use one host, `system-utility[.]blackpea
 
 The name of the host did not resolve in a test at 23:03 UTC on 2026-12-29, so I obtained none of these files. The domain above it may belong to a business whose domain was misused, and nothing in the files shows that its owner is involved. A block should therefore cover the full host name only.
 
-The macOS and Linux programs are the same in all eight packages, byte for byte. The Windows program differs between the versions only in its build time and checksum, and versions 1.0.1 and 1.0.2 hold the same Windows program on PyPI and on npm. One person or group behind all eight packages is therefore likely.
+The macOS and Linux programs are the same in all eight packages, byte for byte. The Windows program differs between the versions only in its build time and checksum, and versions 1.0.1 and 1.0.2 hold the same Windows program on PyPI and on npm. Between version 1.0.0 from PyPI and version 1.0.2, 4 of 41,984 bytes differ, two in the build time and two in the checksum. One person or group behind all eight packages is therefore likely.
+
+![chart of green squares with four red ones in two circles at the top](images/68d47c488a97.png)
+
+*The Windows programs of PyPI version 1\.0\.0 and of npm version 1\.0\.2\, one square for each byte\. The red circles mark the four bytes that differ*
 
 On npm the campaign took a little over an hour. At 17:41 UTC the four npm names were taken with an almost empty version `0.0.0-stage`, and the versions with the hidden part followed between 17:42 and 17:55. The build times of the Windows program lie in the same minutes, from 17:40 to 17:52. npm's record shows all four packages removed at 18:54, and the first OSV record followed at 19:18.
 

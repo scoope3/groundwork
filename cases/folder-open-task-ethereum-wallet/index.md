@@ -18,6 +18,10 @@ The campaign is already public. The Hacker News, citing Apiiro and SafeDep, desc
 
 VS Code can start a task when a folder is opened. Projects use this for honest reasons, for example to start a build. The file for it is `.vscode/tasks.json`, and in these repositories it is 891 bytes long and tells VS Code to run `node` on a script in the same folder. Its settings keep the terminal hidden and close it at the end.
 
+![code editor with a vs code task that runs node on a script when the folder opens](images/beba3c23a1dd.png)
+
+*One of the seven versions of tasks\.json\. The red notes are mine*
+
 I found seven versions of the file, and they differ in one letter, the last one of the script's name. The script is called `ini`, `ing`, `inj`, `ink`, `inl`, `ino` or `inq` and has no file ending. GitHub's search shows at most 100 copies of one file and stopped at 100 for all seven, so 700 is the lowest possible number. Forks, private repositories and other branches are not in it.
 
 Among 292 other task files that I read, 123 start `node` when the folder opens, and none of those points to a file without an ending in `.vscode`.
@@ -26,11 +30,31 @@ The Hacker News wrote on 2026-03-23 that VS Code turns automatic tasks off by de
 
 ## The script
 
-The script is one line of 19 to 34 KB that begins with 262 tabs, so an editor without line wrapping shows an empty file. The ten copies look different from outside, and inside all ten is the same program.
+The script is one line of 19 to 34 KB that begins with 262 tabs, so an editor without line wrapping shows an empty file.
+
+![code editor window that looks empty](images/b944fdbdf15c.png)
+
+*One of the ten scripts in an editor with line wrapping switched off*
+
+A hex editor shows the tabs and the code after them.
+
+![hex editor with rows of the byte 09 and the first bytes of a script after them marked](images/e76d2050b23f.png)
+
+*The same file in wxHexEditor\. \(1\) Rows of the byte 09\, which is a tab\. \(2\) The script begins*
+
+The ten copies look different from outside, and inside all ten is the same program. It stores strings as base64 with a changed alphabet, in which the small letters come first. With that alphabet, CyberChef turns them back into text.
+
+![cyberchef with a base64 recipe that uses its own alphabet and a list of decoded strings](images/4941942bf5e7.png)
+
+*24 strings of the script in CyberChef\. \(1\) The changed alphabet\. \(2\) The strings in clear text*
 
 The program holds one Ethereum wallet, the addresses of five public Ethereum servers and the paths `/0x/cls` and `/0x/ls`. It reads the latest transaction of the wallet to learn the address of the attacker's server, asks that server with a request header named `Sec-V`, and runs what comes back. For one part it starts a second `node` process that is detached and hidden and gets its code through the input, so that code does not have to be written to a file.
 
 Whoever controls the wallet can name a new server with one transaction, and no repository has to be changed for it. The five Ethereum servers are honest public services and are no sign of an attack by themselves.
+
+![two code editor views that read a wallet\'s transaction and take an address out of it](images/de5ec422922d.png)
+
+*Two parts of the script in my decoded copy\. The red notes are mine\, and the word covered stands in place of a key*
 
 The wallet is `0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3`. SafeDep's post of 2026-11-24 says it had been in use since 2026-09-04.
 
@@ -40,7 +64,7 @@ Most of the 579 repositories with known dates are older than this wave. None of 
 
 To see when the current commit with the script reached GitHub, I picked 80 of the 700 repositories at random and looked them up on 2026-12-29. In 71 the default branch has a commit for the script's file, and in the other nine the file had no history there that day. The dates written in the commits go back as far as 2022. GitHub's record of pushes gives later dates: 68 of the 71 commits reached GitHub between 2026-12-01 and 2026-12-28, the other three in the second half of November.
 
-![bar chart of pushes a day from december 1 to 28 with most of them on december 14](images/f39f143ae835.png)
+![bar chart of pushes a day from december 1 to 28 with the highest bar\, 14\, on december 14](images/f39f143ae835.png)
 
 *Day of the push that brought the current commit with the script\, from GitHub\'s own record\, for 68 of 71 sampled repositories\. The other three are from November*
 
