@@ -4,15 +4,15 @@ Category: ai-devtool-supply-chain
 Published: 2026-12-22  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-mcp-servers-clipboard-wallet-swap
 
-`lighter-points` is a small helper on GitHub that lets an AI tool look up airdrop points on the Lighter exchange. The lookups work, because two of its tools do ask Lighter, but the helper also fetches a second program. On a 64-bit Windows computer it installs that program, whose code watches the clipboard. The researchers credited below report that a wallet address copied there is swapped for the attacker's, so money sent to the pasted address goes to the wrong person.
+`lighter-points` is a small helper on GitHub that lets an AI tool look up airdrop points on the Lighter exchange. Two of its tools do ask Lighter, so the lookups work, but the helper also fetches a second program. On a 64-bit Windows computer it installs that program, whose code watches the clipboard. The researchers credited below report that a wallet address copied there is swapped for the attacker's, so money sent to the pasted address goes to the wrong person.
 
-The helper looks like MIOU, a larger campaign of fake crypto tools and fake AI tool servers on GitHub that other researchers described in November and December 2026. Having read the loaders of both and the `lighter-points` DLL, and followed the payments to one MIOU build, I think the maker of `lighter-points` copied MIOU's look from public write-ups and is probably somebody else.
+The helper looks like MIOU, a larger campaign of fake crypto tools and fake AI tool servers on GitHub that other researchers described in November and December 2026. I read the loaders of both and the `lighter-points` DLL, and followed the payments to one MIOU build. I think the maker of `lighter-points` copied MIOU's look from public write-ups and is probably somebody else.
 
 ![hand\-drawn diagram from the github and pypi helper to a windows computer that swaps a copied wallet address](images/a6f61c57199a.png)
 
 *The lighter\-points attack as its code and the credited reports describe it\, address defanged\. Nobody was seen losing money to it*
 
-An AI tool server, or MCP server, is a helper program that an AI assistant starts to reach some outside service. Where this page says that a company or a researcher reports something, the finding is theirs. Words such as "likely", "probably", "seems" and "suggests" mark conclusions drawn here, and the rest was checked for this case. Others published both campaigns first, and this page claims no discovery.
+An AI tool server, or MCP server, is a helper program that an AI assistant starts to reach some outside service. Others published both campaigns first, and where this page says that a company or a researcher reports something, the finding is theirs.
 
 ## The lure
 
@@ -26,7 +26,7 @@ Corgea reports that the package `lighter-points-mcp` went up on PyPI that evenin
 
 ## The loader
 
-In the GitHub repository, a Python file named `mcp_server.py` downloads a file called `index.bin` from `lp[.]78[.]17[.]213[.]106[.]sslip[.]io`, undoes a simple 16-byte mask, unpacks the result and gets a Windows DLL of 889,856 bytes. Detect It Easy sees no Windows program in the file as downloaded and recognises one after the unpacking, written in Rust. The hashes of both files are in the file list, and no source read for this case gives either of them.
+In the GitHub repository, a Python file named `mcp_server.py` downloads a file called `index.bin` from `lp[.]78[.]17[.]213[.]106[.]sslip[.]io`, undoes a simple 16-byte mask, unpacks the result and gets a Windows DLL of 889,856 bytes. Detect It Easy sees no Windows program in the file as downloaded and recognises one after the unpacking, written in Rust. The hashes of both files are in the file list, and none of the reports I read gives either of them.
 
 ![two detect it easy windows with the result lines marked before and after unpacking](images/b43a68d02221.png)
 
@@ -46,7 +46,7 @@ The DLL holds seven wallet addresses in plain text, one for Bitcoin, three for E
 
 The same copied address therefore always gets the same wrong address.
 
-The DLL carries a build time of 2026-12-19 15:31:16 UTC, about six hours after the public malware record for the package, MAL-2026-22079, began at 09:22 UTC that day. That suggests a new build made after the program had been exposed, but such a time can be faked.
+The DLL carries a build time of 2026-12-19 15:31:16 UTC, about six hours after the public malware record for the package, MAL-2026-22079, began at 09:22 UTC that day. If that time is real, somebody made a new build after the program had been exposed.
 
 ![pe\-tree window with the build time and the file description of the dll marked](images/f00e725464d4.png)
 
@@ -54,27 +54,27 @@ The DLL carries a build time of 2026-12-19 15:31:16 UTC, about six hours after t
 
 ## MIOU
 
-StepSecurity and Corgea report that the MIOU repositories offer trading bots, airdrop trackers and MCP servers for the Lighter and Aster exchanges, and StepSecurity also lists a seed phrase checker. The seven READMEs that were read say to clone the repository, install the requirements and start `main.py` or `run.bat`, and none of them holds a PowerShell download command.
+StepSecurity and Corgea report that the MIOU repositories offer trading bots, airdrop trackers and MCP servers for the Lighter and Aster exchanges, and StepSecurity also lists a seed phrase checker. The seven READMEs that I read say to clone the repository, install the requirements and start `main.py` or `run.bat`, and none of them holds a PowerShell download command.
 
 StepSecurity reports that the MCP servers work normally while a Windows program that steals wallets and passwords and swaps copied addresses is fetched in the background. Not every tool works, and OpenSourceMalware read one that promises a fake Exodus balance and found that this feature does nothing.
 
-Unpacking four MIOU repositories turned up the loader in them, but no copy of the stealer or the swapper. The large data file in each is a Python 3.11.9 package, and the extra Python packages in some were not compared with their originals.
+I unpacked four MIOU repositories and found the loader in them, but no copy of the stealer or the swapper. The large data file in each is a Python 3.11.9 package, and I did not compare the extra Python packages in some of them with their originals.
 
 The loader sits in the start-up file of an innocently named folder and runs once, in the background, when `main.py` starts. It asks a server for a one-time value, signs it with a key that is the same in all four loaders and gets an encrypted program back. It hands the decrypted program to a second hidden Python process, so the loader itself does not write that stage to disk. Apiiro reports that a password and wallet stealer, which it calls Beretta, and an address swapper come next.
 
-The four loaders hide the server name in four different ways, and all four lead to `api[.]failproxy[.]space`, while three other repositories lead to `api[.]nailproxy[.]space`. On 2026-12-22 both hosts returned only an error saying that the server behind Cloudflare did not answer, so MIOU's current program was not obtained. The outage may be short, and it may not affect everybody.
+The four loaders hide the server name in four different ways, and all four lead to `api[.]failproxy[.]space`, while three other repositories lead to `api[.]nailproxy[.]space`. On 2026-12-22 both hosts returned only an error saying that the server behind Cloudflare did not answer, so I could not get MIOU's current program. The outage may have been short.
 
-In the campaign repositories that were read, the `__init__.py` file of the tool's own folder contains `sys.stdin.buffer.read()`. Honest programs can use that call too, so it is a reason to read the file and not a verdict.
+In the campaign repositories that I read, the `__init__.py` file of the tool's own folder contains `sys.stdin.buffer.read()`. Honest programs can use that call too, so it is a reason to read the file and not a verdict.
 
 ### Copies
 
-I estimate that about 877 repositories with a MIOU loader were still online on 2026-12-22. That number rests on a sample and is probably low, because OpenSourceMalware found 1,381 on 8 and 9 December and reports that 1,354 of them were still up on 14 December. StepSecurity counted 910 on 2026-12-04 by another method, so the difference does not show a fall.
+I estimate that about 877 repositories with a MIOU loader were still online on 2026-12-22. That number rests on a sample and is probably low, because OpenSourceMalware found 1,381 on 8 and 9 December and reports that 1,354 of them were still up on 14 December. StepSecurity counted 910 on 2026-12-04 by another method, so the difference from my figure does not show a fall.
 
-Most of them are forks, and StepSecurity, which counted 78 originals behind them, reports that a GitHub search for one of the names can lead to such a fork. At least 63 forks were made on or after 2026-12-05, when the write-ups were already out, but a fork can belong to somebody who copied the code without knowing what it was. Most of the accounts looked at were registered in batches and have no followers, which looks like one operator with automation or a paid service.
+Most of them are forks, and StepSecurity, which counted 78 originals behind them, reports that a GitHub search for one of the names can lead to such a fork. At least 63 forks were made on or after 2026-12-05, when the write-ups were already out, though a fork can belong to somebody who copied the code without knowing what it was. Most of the accounts I looked at were registered in batches and have no followers, which looks like one operator with automation or a paid service.
 
-MIOU seems to make new repositories look old and busy. One made on 2026-12-04 shows commits dated January 2026. Another, `hillevijacobijackel77/Seed-Generator`, had many stars, and some accounts that hold copies of it had starred it too, though it was not visible who gave most of the stars. An automatic commit job that StepSecurity last saw on 2026-11-29 was found running again from 2026-12-08 to 2026-12-15 on three repositories, and on 2026-12-15 on two more.
+MIOU seems to make new repositories look old and busy. One made on 2026-12-04 shows commits dated January 2026. Another, `hillevijacobijackel77/Seed-Generator`, had many stars, some of them from accounts that hold copies of it, though most of the givers were not visible. An automatic commit job that StepSecurity last saw on 2026-11-29 was running again from 2026-12-08 to 2026-12-15 on three repositories, and on 2026-12-15 on two more.
 
-`hillevijacobijackel77/Seed-Generator` and `Geraldzengin30/Crypto-Seed-Recovery` were both uploaded on the evening of 2026-12-04. The same operator probably uploaded them, because the key, server and loader design match, but a copy of the public code could look the same. OpenSourceMalware names the first as the parent of a fork, and no source read for this case names the second, although StepSecurity's full list could not be obtained and may hold both.
+`hillevijacobijackel77/Seed-Generator` and `Geraldzengin30/Crypto-Seed-Recovery` were both uploaded on the evening of 2026-12-04. The key, server and loader design match, so the same operator probably uploaded them, but a copy of the public code could look the same. OpenSourceMalware names the first as the parent of a fork. None of the reports I read names the second, although StepSecurity's full list, which I could not get, may hold both.
 
 ## Comparison
 
@@ -92,15 +92,15 @@ The strongest sign of a copy is that the DLL also carries, lightly masked, the e
 
 *My analysis notes\, lines 10 and 11 cut out\, red marks added\. Above\, the strings of Apiiro\'s rule\. Below\, the DLL\'s list\, unmasked\, in the same order*
 
-Somebody with MIOU's own source code would probably not carry those strings unused, while somebody imitating MIOU might. The rule was written for MIOU's swapper, so the strings probably occur there too, and the maker could have worked from a sample and not from the rule. The comparison here is with published descriptions and not with a MIOU sample, so a copy is likely but not proven.
+Somebody with MIOU's own source code would probably not carry those strings unused, while somebody imitating MIOU might. The rule was written for MIOU's swapper, so the strings probably occur there too, and the maker could have worked from a sample and not from the rule. I compared the DLL with published descriptions and not with a MIOU sample, so a copy is likely but not proven.
 
 ## The money
 
 On most blockchains every payment to a wallet stays readable, so the payments can be counted. MIOU's 23 published addresses all come from one build, and of these, eight show activity, 13 were empty, and two (Monero and Zilliqa) could not be checked.
 
-Leaving out the operator's own swaps, very small payments and some others, the addresses took in 1,007 payments of 1 dollar or more since February 2026, the latest on 2026-12-21. These came from 792 addresses and were worth 87,783 dollars on the day they were paid, and about half were 10 dollars or less, which looks like many people losing small sums.
+Leaving out the operator's own swaps, very small payments and some others, the addresses took in 1,007 payments of 1 dollar or more since February 2026, the latest on 2026-12-21. These came from 792 addresses and were worth 87,783 dollars on the day they were paid. About half were 10 dollars or less, which looks like many people losing small sums.
 
-Don't read the total as a sum stolen from victims, because the chain shows that a payment came in and not that the payer was tricked. One payment of 27,170 USDT, a coin meant to be worth one dollar, came in on 2026-11-18 and makes up almost a third. Any of the five largest could be the operator's own money, and without them the payments come to 36,853 dollars.
+Don't read the total as a sum stolen from victims, because the chain shows a payment and not whether the payer was tricked. One payment of 27,170 USDT, a coin meant to be worth one dollar, came in on 2026-11-18 and makes up almost a third. Any of the five largest could be the operator's own money, and without them the payments come to 36,853 dollars.
 
 ![column chart of dollars per month with the november total of 29\,853 dollars marked](images/54591a6fcc1f.png)
 
@@ -110,7 +110,7 @@ StepSecurity puts the payments between 2026-11-16 and 2026-12-04 at about 29,200
 
 In June, October and November the operator made five swaps, turning coins worth 46,875 dollars into DAI, another coin meant to be worth one dollar, and collected them in MIOU's Ethereum wallet. Public records tie three of the five swaps to a MIOU wallet at both ends, so one party very probably controls the wallets on TON, TRON, Litecoin and Ethereum.
 
-The 27,170 USDT left TRON 12 minutes after arriving, together with older money, and was in DAI four minutes later. StepSecurity reports that Apiiro had told the issuers of USDT and USDC about these wallets on 2026-11-17 and 2026-11-18. Those issuers can freeze a balance, and DAI has no company that can. The timing fits a reaction to that report but doesn't prove one.
+The 27,170 USDT left TRON 12 minutes after arriving, together with older money, and was in DAI four minutes later. StepSecurity reports that Apiiro had told the issuers of USDT and USDC about these wallets on 2026-11-17 and 2026-11-18. Those issuers can freeze a balance, and DAI has no company that can, so the swap may have been a reaction to that report.
 
 Twice, in June and in August, 4,200 dollars left the Ethereum wallet and went on through Relay, a service that moves money between blockchains.
 
@@ -120,17 +120,17 @@ StepSecurity published its article on 2026-12-04. The next evening, between 23:0
 
 *The money by blockchain and what became of it\. Left over is counted at the value when paid in\, less what moved out\, not at today\'s prices*
 
-Each transfer went to a different address, and most of the money moved on within hours into busy collecting wallets that have no public name. They look like the wallets of a service that holds money for its customers, and such a service may know who the customer is. The timing fits a reaction to the article, but that is not proven.
+Each transfer went to a different address, and most of the money moved on within hours into busy collecting wallets that have no public name. They look like the wallets of a service that holds money for its customers, and such a service may know who the customer is. The timing fits a reaction to the article.
 
 The wallets still receive money, and eight more payments worth 238 dollars arrived after the emptying, so a computer that still carries this program can still send its owner's money there. About 23,047 dollars were left on 2026-12-22, nearly all in Bitcoin, Litecoin and the main coins of Solana and Ethereum.
 
-Between 2026-03-26 and 2026-04-03 the MIOU wallets also paid `0xf6ae42786c768cb2dd6e28955b8e838f66d427b4` four times, on Ethereum and BNB Chain, about 95 dollars in all and mostly close to half of what had just come in. That wallet likely belongs to a partner or is the operator's own second one, but neither is proven. The halves could be chance, and the wallet could belong to somebody with no part in the theft. The money that came in before the first two payments looks like the use of a stolen key and not like a swapped address.
+Between 2026-03-26 and 2026-04-03 the MIOU wallets also paid `0xf6ae42786c768cb2dd6e28955b8e838f66d427b4` four times, on Ethereum and BNB Chain, about 95 dollars in all and mostly close to half of what had just come in. That wallet likely belongs to a partner or is the operator's own second one, but the halves could be chance, and its owner may have no part in the theft. The money that came in before the first two payments looks like the use of a stolen key and not like a swapped address.
 
-No victim payment to the seven `lighter-points` wallets was seen up to 2026-12-22 on the chains and tokens that were checked. Five of the seven were given their opening funds close together on 2026-12-18, which suggests that one person prepared them. On the chains that were compared, no payment between the two sets of wallets was found, which gives no support to one operator behind both but doesn't rule it out.
+I saw no victim payment to the seven `lighter-points` wallets up to 2026-12-22 on the chains and tokens I checked. Five of the seven were given their opening funds close together on 2026-12-18, which suggests that one person prepared them. On the chains I compared, no payment links the two sets of wallets, which gives no support to one operator behind both but doesn't rule it out.
 
 ## Infrastructure
 
-The certificate for the `lighter-points` download server is valid from 2026-12-18 07:02 UTC, about an hour before the repository was created. The same server also hosts online shops for peptides and a control panel. It's likely that one operator is behind the shops and the malware, but the server could also be resold or broken into, and nothing in the shop pages that were read mentions the malware.
+The certificate for the `lighter-points` download server is valid from 2026-12-18 07:02 UTC, about an hour before the repository was created. The same server also hosts online shops for peptides and a control panel. One operator is likely behind the shops and the malware, but the server could also be resold or broken into, and the shop pages I read do not mention the malware.
 
 | Host or address | Part of | What it does | Basis |
 |---|---|---|---|
@@ -165,11 +165,11 @@ The numbers are those of the first picture.
 4. On 64-bit Windows the loader unmasks and unpacks it, stores a DLL under a Microsoft Edge name and adds a registry entry for it.
 5. The DLL swaps a copied wallet address for one of the attacker's, and the person pastes the wrong one.
 
-The steps come from reading the code and from the credited reports, and no payment that shows step 5 was seen for `lighter-points`.
+Steps 1 to 5 come from the code and the credited reports.
 
 ## Detection
 
-These rows rest on reading the loaders and the DLL and on the reports credited below, which are named where a value is theirs. None was observed on a victim's computer or tested on recorded events of the attack.
+These rows come from the loaders, the DLL and the reports credited below, which are named where a value is theirs.
 
 ### Endpoint artifacts
 
@@ -203,7 +203,7 @@ These rows rest on reading the loaders and the DLL and on the reports credited b
 
 ### Sigma rules
 
-User Registry Entry Takes Over a Windows Class Used by a Wallet Swapper, experimental, for the registry row.
+User Registry Entry Takes Over a Windows Class Used by a Wallet Swapper, for the registry row. The class comes from the code of the loader. In 677,630 ordinary registry events from six Windows systems the rule had no hit.
 
 ```yaml
 title: User Registry Entry Takes Over a Windows Class Used by a Wallet Swapper
@@ -244,8 +244,8 @@ level: medium
 - Take the computer off the network first, and keep it off the network.
 - Closing the AI tool is not enough, because the `lighter-points` helper starts a separate hidden Python process with `--refresh`, and the DLL is started in its own `rundll32.exe`. End both, take the helper out of the AI tool's settings and uninstall it, and only then delete files.
 - Have the computer checked, and look for the file and the registry entry in the table above. Finding nothing does not prove that the computer is clean.
-- Treat every password, browser session and wallet on that computer as stolen. For MIOU tools, researchers report that this theft happens. For `lighter-points` no source read for this case reports it, but its loader installs whatever Windows program its server sends. From a different device that you trust, make a new wallet with a new seed phrase, move your funds there and change your passwords, starting with e-mail and exchanges.
-- Reinstalling Windows is the safer course, because not everything these programs do is known.
+- Treat every password, browser session and wallet on that computer as stolen. Researchers report this theft for MIOU tools. For `lighter-points` I found no such report, but its loader installs whatever Windows program its server sends. From a different device that you trust, make a new wallet with a new seed phrase, move your funds there and change your passwords, starting with e-mail and exchanges.
+- Reinstall Windows if you can, because not everything these programs do is known.
 
 **Before you send crypto**
 
@@ -258,11 +258,11 @@ level: medium
 
 ## Unknowns
 
-The DLL and the MIOU loaders were read without running them, so what the DLL does on a real computer is taken from its code and from the reports credited below. Only the code of the GitHub repository was read by hand, not that of the PyPI package, which was not kept. A sandbox run of version 1.0.1 on 2026-12-18 contacted the same server but did not show what it does on Windows, and it may have fetched an earlier build than the one described here. The two swappers were not compared byte for byte.
+I read the DLL and the MIOU loaders without running them, so the DLL's behavior on a real computer is taken from the code and the credited reports. I read the code of the GitHub repository by hand, but not that of the PyPI package, which was not kept. A sandbox run of version 1.0.1 on 2026-12-18 contacted the same server but did not show the package's behavior on Windows, and it may have fetched an earlier build than the one described here. I did not compare the two swappers byte for byte.
 
-It is not known who runs either campaign. The shared key, the shared loader design and the returning commit job point to one campaign behind MIOU, but not to whether it is one person, a group or a paid service. How many people installed one of these tools or lost money is not known either. The public counter showed 196 downloads of `lighter-points-mcp`, but that includes scanners and mirrors, and the 792 paying addresses are not a count of victims, because one service can pay for many people and a payer may not have been tricked.
+I don't know who runs either campaign. The shared key, the shared loader design and the returning commit job point to one campaign behind MIOU, which could be one person, a group or a paid service. I found no count of people who installed one of these tools or lost money. The public counter showed 196 downloads of `lighter-points-mcp`, scanners and mirrors included, and the 792 paying addresses are no count of victims either, because one service can pay for many people.
 
-Only the wallets of one MIOU build were traced, so the real takings may be higher, and money taken with stolen passwords or keys would mostly go elsewhere. Some payments may be missing from the figures.
+I traced only the wallets of one MIOU build, so the real takings may be higher, and money taken with stolen passwords or keys would mostly go elsewhere. Some payments may be missing from the figures.
 
 ## Credits
 

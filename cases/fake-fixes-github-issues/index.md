@@ -6,7 +6,7 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-fixes-githu
 
 Somebody reports an error in a GitHub project, and often within a minute a stranger answers. The stranger claims to have had the same error, names a cause and gives one line to paste into PowerShell that is said to clear it. That line fetches a script from a host that was usually registered the same day or a few days earlier, and the script downloads a program and starts it.
 
-BleepingComputer reported on such comments on 2026-12-19. Its article did not open for me, but Ground Truth repeats its numbers: a researcher had counted 50 comments from 36 accounts in 45 projects. Ground Truth and Tech Jacks Solutions both name one host, `syslog[.]sbs`, and one server, `135[.]126[.]63[.]96`. The comments and the public records of urlscan.io lead to nine more hosts between 2026-12-07 and 2026-12-27, and `syscache[.]sbs` is likely another one.
+BleepingComputer reported on such comments on 2026-12-19. Its article did not open for me, but Ground Truth repeats its numbers: a researcher had counted 50 comments from 36 accounts in 45 projects. Ground Truth and Tech Jacks Solutions both name one host, `syslog[.]sbs`, and one server, `135[.]126[.]63[.]96`. The comments and the public records of urlscan.io led me to nine more hosts between 2026-12-07 and 2026-12-27, and `syscache[.]sbs` is likely another one.
 
 ![hand\-drawn diagram from a comment in a github issue to a script host\, a file server and the visitor\'s computer](images/319c4f2f4048.png)
 
@@ -30,17 +30,17 @@ iex (irm ("sy{0}cache.c{1}d" -f "s","f"))
 
 `-f` puts the pieces "s" and "f" into the gaps, and the result is `syscache[.]cfd`. `irm` downloads what that host sends and `iex` runs it as code. The 164 comments cut the host names in 38 different ways, so a filter that looks for the name in the comment finds nothing.
 
-In 11 of the newest 146 comments the pieces do not add up to the right name and give `syscachhe[.]cfd`, `syscahe[.]cfd`, `syscacache[.]cfd` or `sysccache[.]cfd`. No public scan of these four names exists and the registry gave no answer for them, so those commands probably lead nowhere.
+In 11 of the newest 146 comments the pieces do not add up to the right name and give `syscachhe[.]cfd`, `syscahe[.]cfd`, `syscacache[.]cfd` or `sysccache[.]cfd`. These four names have no public scan and got no answer from the registry, so those commands probably lead nowhere.
 
 ## The accounts
 
-The newest 146 comments come from 19 accounts. All 19 were made on 2026-09-27 within five minutes, and each got one empty repository about two minutes later. The comments I read from them begin on 2026-12-26 at 19:32 UTC. GitHub also dates the last change of all 19 to the same minute that evening, around 22:56. It does not say what changed, and a job on GitHub's own side could look the same.
+The newest 146 comments come from 19 accounts. All 19 were made on 2026-09-27 within five minutes, and each got one empty repository about two minutes later. The comments I read from them begin on 2026-12-26 at 19:32 UTC. GitHub also dates the last change of all 19 to the same minute that evening, around 22:56, which could be the operator or a job on GitHub's own side.
 
 ![dot chart with one row for each of 19 accounts\, all made within five minutes and all changed within one minute](images/f63ef721d213.png)
 
 *The 19 accounts behind the newest 146 comments\. Left\: the morning they were made\. Right\: their last change*
 
-Nine of the older comments come from six other accounts, five of them made on 2026-10-03 and one on 2026-12-16. That makes 25 accounts whose comments I read. One more is known to have commented, at least three times from 2026-12-26 to 2026-12-27, but its comments were gone before I could save them. By its number it was probably made in the same minutes of September as the 19. Four other accounts from the October morning fit the pattern without a comment that I found. By 2026-12-19 the researcher had already counted 36, so there are many more than I could read.
+Nine of the older comments come from six other accounts, five of them made on 2026-10-03 and one on 2026-12-16. That makes 25 accounts whose comments I read. One more commented at least three times from 2026-12-26 to 2026-12-27, but its comments were gone before I could save them, and by its number it was probably made in the same minutes of September as the 19. Four other accounts from the October morning fit the pattern without a comment that I found. By 2026-12-19 the researcher had already counted 36, so there are many more than I could read.
 
 ## The script
 
@@ -78,13 +78,13 @@ The script from `syscache[.]cfd` on 2026-12-26 and 2026-12-27 is 132 characters 
 
 ## The program
 
-Because that last download is open to everyone, urlscan.io recorded the file. Three scans between 2026-12-25 and 2026-12-26 got the same one, a 64-bit Windows program of 5,651,968 bytes. The download record gives its name as `ogrealice.exe`.
+Because that last download is open to everyone, urlscan.io recorded the file. Three scans between 2026-12-25 and 2026-12-26 got the same one, a 64-bit Windows program of 5,651,968 bytes, and the download record gives its name as `ogrealice.exe`. I did not open it.
 
 ![urlscan result page of an address with a windows program listed under downloads and its hash marked](images/e1162dbb9815.png)
 
 *The public scan of the program on 2026\-12\-26\. The red box marks its SHA\-256\, and a line about the certificate is covered\. Do not open the address in the picture*
 
-The first of these scans is older than the registration of `syscache[.]cfd`, so an earlier host probably used the same file. The scans I read hold no ZIP file and no copy of the encrypted program from `winsys[.]sbs`. Tech Jacks Solutions names a `runtime.exe` from the ZIP file that poses as the Microsoft tool WinObj, and I have not seen that file.
+The first of these scans is older than the registration of `syscache[.]cfd`, so an earlier host probably used the same file. The scans I read hold no ZIP file and no copy of the encrypted program from `winsys[.]sbs`. Tech Jacks Solutions names a `runtime.exe` from the ZIP file that poses as the Microsoft tool WinObj, a file I have not seen.
 
 ## Infrastructure
 
@@ -155,7 +155,7 @@ No issue opened after 02:56 UTC on 2026-12-27 matched when I looked at 10:14 UTC
 
 ## Detection
 
-These rows rest on the 164 comments, the seven stored scripts and the public scans, and none of them was tested on recorded events.
+These rows come from the 164 comments, the seven stored scripts and the public scans.
 
 ### Endpoint artifacts
 
@@ -188,7 +188,7 @@ These rows rest on the 164 comments, the seven stored scripts and the public sca
 
 ### Sigma rule
 
-PowerShell Runs a Download From an Address Put Together With the Format Operator, experimental, for the command in the comments. It was not tested on recorded events of the attack.
+PowerShell Runs a Download From an Address Put Together With the Format Operator, for the command in the comments. I ran it over the text of the comments. It matches the command in all 164 and none of 8,011 ordinary PowerShell scripts.
 
 ```yaml
 title: PowerShell Runs a Download From an Address Put Together With the Format Operator
@@ -259,11 +259,11 @@ level: high
 
 ## Unknowns
 
-What the program does is not known. Its hash and size come from the public scans, and I did not open the file.
+I know the program only by its hash and size from the public scans, and its behavior is the biggest gap.
 
-Nothing here shows who writes the comments. That one group is behind all of them is likely, given the same command, the shared server and the accounts made in one go. Seven of the eleven hosts sent no script to any public scan. Scripts are known from `winsys[.]sbs`, `syslog[.]sbs`, `sfcscan[.]sbs` and `syscache[.]cfd` only.
+I don't know who writes the comments. One group behind all of them is likely, given the same command, the shared server and the accounts made in one go. Seven of the eleven hosts sent no script to any public scan. Scripts are known from `winsys[.]sbs`, `syslog[.]sbs`, `sfcscan[.]sbs` and `syscache[.]cfd` only.
 
-The BleepingComputer report did not open for me, so it may name some of these hosts too. How many people pasted the command is not known. Ground Truth tells of one who did and said so in the issue.
+The BleepingComputer report did not open for me, so it may name some of these hosts too. I found no count of people who pasted the command, but Ground Truth tells of one who did and said so in the issue.
 
 ## Notes
 

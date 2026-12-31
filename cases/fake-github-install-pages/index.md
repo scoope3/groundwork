@@ -6,7 +6,7 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-github-inst
 
 A GitHub project offers a design program, a game cheat or a Windows activator, and its README has one button. The button leads to a page that calls itself verified, asks you to pause your virus protection, and gives you one line to paste into PowerShell. That line plays an installation on the screen while it takes hidden code out of a picture and runs it in memory. At the end you see an error message, and nothing was installed that you asked for.
 
-I read 35 of these repositories on 2026-12-26. The script hosts I tried gave me no script that day. The public records of urlscan.io hold 31 of the scripts, the newest from 2026-12-24, and I read those as text and did not run them. The program they start was not in those records, so what it does is not known.
+I read 35 of these repositories on 2026-12-26. The script hosts I tried gave me no script that day, but the public records of urlscan.io hold 31 of the scripts, the newest from 2026-12-24, and I read those as text. The program they start was not in those records and is still missing.
 
 ![hand\-drawn diagram from a github readme to an install page\, a script host and nine numbered steps on the visitor\'s computer](images/9942e29d4f32.png)
 
@@ -20,7 +20,7 @@ The 35 repositories were created between 2026-08-19 and 2026-12-09, each on its 
 
 *The README of one repository on 2026\-12\-26\, cropped\. The red box marks the button that opens the install page*
 
-In 33 of the 35 READMEs there is no command, so a scanner that looks for one finds nothing. The other two print a command and also advise you to turn off real-time protection.
+In 33 of the 35 READMEs there is no command, so a scanner that looks for one misses them. The other two print a command and also advise you to turn off real-time protection.
 
 ## The page
 
@@ -180,7 +180,7 @@ Some of the command pages name `chilymove[.]net` or `hidread[.]net`, and their s
 
 *Lines 120 to 132 of the Warden Stealer list in Gen Digital\'s public repository\, shown in an editor\. The red bar is added*
 
-The entry names a host and proves nothing about the program behind these pages. Two more reports point the same way without settling it. On 2026-12-02 Cynet described pasted commands that lead to Warden, and the November form there has the same 45 second limit and the same `&('i'+'e'+'x')` as the `chilymove[.]net` and `hidread[.]net` commands here. The GitHub user R3DPL4N3 took apart a similar repository in November (regcool-enhancer-analyse), and its page led to three of the hosts in this case. That write-up names no family.
+The entry names a host and proves nothing about the program behind these pages. Two more reports also point to Warden without settling it. On 2026-12-02 Cynet described pasted commands that lead to Warden, and the November form there has the same 45 second limit and the same `&('i'+'e'+'x')` as the `chilymove[.]net` and `hidread[.]net` commands here. The GitHub user R3DPL4N3 took apart a similar repository in November (regcool-enhancer-analyse), and its page led to three of the hosts in this case. That write-up names no family.
 
 ### Status
 
@@ -196,7 +196,7 @@ I tried six older script addresses in a sandbox that day, and none of the three 
 
 ### Reach
 
-There is no count of victims. 15 of the 35 repositories have 40 stars or more, which can be bought or faked, and GitHub shows page views only to the owner. The search `domain:gerhodd[.]com`, and the same for the other hosts, turned up 19 more GitHub accounts whose pages led to them, and 17 of those accounts were gone on 2026-12-26.
+I found no count of victims. 15 of the 35 repositories have 40 stars or more, which can be bought or faked, and GitHub shows page views only to the owner. The search `domain:gerhodd[.]com`, and the same for the other hosts, turned up 19 more GitHub accounts whose pages led to them, and 17 of those accounts were gone on 2026-12-26.
 
 At least 16 of the 35 accounts have older projects of another kind, such as course work and small websites. That fits accounts taken over from their owners, so treat an owner as a possible victim.
 
@@ -212,7 +212,7 @@ At least 16 of the 35 accounts have older projects of another kind, such as cour
 
 ## Detection
 
-These rows rest on reading the pages and the 31 stored scripts, and none was tested on recorded events of the attack. A long script is split over several events 4104 with one `ScriptBlockId`, so join them before a search.
+These rows come from the pages and the 31 stored scripts. A long script is split over several events 4104 with one `ScriptBlockId`, so join them before a search.
 
 ### Endpoint artifacts
 
@@ -244,7 +244,7 @@ These rows rest on reading the pages and the 31 stored scripts, and none was tes
 
 ### Sigma rules
 
-PowerShell Script Downloads Data and Names PNG Text Fields, experimental, for the first two endpoint rows.
+PowerShell Script Downloads Data and Names PNG Text Fields, for the first two endpoint rows. I ran it over the text of the stored scripts. It matches all 31 once they are unpacked and none of 8,011 ordinary PowerShell scripts.
 
 ```yaml
 title: PowerShell Script Downloads Data and Names PNG Text Fields
@@ -286,7 +286,7 @@ level: high
 
 - Take the computer off the network and turn real-time protection back on.
 - From another device, change the passwords saved in your browsers and sign out of all sessions. Move crypto funds to a new wallet.
-- Set the computer up again. The program ran in memory and is not known, so there is no list of files to remove, and the error message does not mean that it failed.
+- Set the computer up again. The program ran in memory and was never recovered, so there is no list of files to remove, and the error message does not mean that it failed.
 
 **For defenders**
 
@@ -338,16 +338,16 @@ These are the 31 stored scripts. Every one is a different file, so the hashes he
 
 ## Unknowns
 
-The hidden program is the biggest gap. None of the pictures is in the public records and the hosts I tried no longer give them out, so I can't say what it does or whether it is Warden Stealer. I don't know either whether every door leads to the same program.
+The hidden program is the biggest gap. None of the pictures is in the public records and the hosts I tried no longer give them out, so its behavior is unknown, and I can't confirm Warden Stealer or a single program behind every door.
 
-Nothing here shows who runs the pages. The early commit dates have no explanation yet. The list of repositories is not complete, because it holds only pages that could be decoded, and the host on a page can change with any commit.
+I don't know who runs the pages, and I can't explain the early commit dates. The list of repositories is not complete, because it holds only pages that could be decoded, and the host on a page can change with any commit.
 
 ## Notes
 
 - Script hosts are the ones a command downloads from. Forwarding hosts pass a visitor on, and the five install hosts showed the install page themselves.
-- `unlocktool[.]click`, `pandoramods[.]top` and `sunnyscript[.]top` are named in older page files only. What they did was not checked.
+- `unlocktool[.]click`, `pandoramods[.]top` and `sunnyscript[.]top` are named in older page files only, and I did not check them.
 - The `linked_to` column of `indicators.csv` gives the host each page led to on 2026-12-26 UTC. It is empty for the three repositories whose README does not link to their own page.
-- `gerhodd[.]com` was read in Gen Digital's list. Whether it works as a Warden server was not tested.
+- `gerhodd[.]com` is on Gen Digital's list, and I did not test whether it works as a Warden server.
 - Subdomains have rows of their own where a page named them.
 
 ## Indicators

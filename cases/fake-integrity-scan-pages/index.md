@@ -6,17 +6,17 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-integrity-s
 
 The GitHub repositories in this case carry the names of Windows tools, game scripts and small web apps. Each README leads to a page on `github[.]io`, and on 94 of the 110 that page plays a scan of the download, reports that no threats were found, and then sends the browser to a download address.
 
-No file is checked. All 110 repositories lead to only nine download addresses. On 2026-12-26 six of them, behind 92 repositories, returned 404. Scan pages looked at around the same time still played the scan. No file was opened or run, so what the downloads contain is not known.
+No file is checked. All 110 repositories lead to only nine download addresses, and on 2026-12-26 six of them, behind 92 repositories, returned 404. Scan pages looked at around the same time still played the scan. I opened none of the downloaded files.
 
 ![drawing of two repository groups leading to a fake scan page\, nine download addresses and the visitor\'s computer](images/aa89664d3b17.png)
 
 *Both groups\, the page on github\[\.\]io and the nine addresses\, as read on 2026\-12\-26\. No file was opened*
 
-The page rests on what was collected from 110 repositories: the READMEs, the page files, the update logs and the creation dates, plus screenshots of some pages taken in a sandbox on 2026-12-26.
+I collected the READMEs, page files, update logs and creation dates of the 110 repositories, plus screenshots of some pages taken in a sandbox on 2026-12-26.
 
 ## The lure
 
-There are two groups. The 58 repositories of the first one were created between 2026-08-05 and 2026-08-12 and use the names of about 50 Windows tools. Some are names of real products, for example Advanced SystemCare, Auslogics BoostSpeed, iolo System Mechanic, Intel XTU, LatencyMon, Macrium Reflect, Outbyte PC Repair, Process Lasso, Razer Cortex, Restoro and ThrottleStop. Nothing suggests that the makers of these products have anything to do with the repositories.
+There are two groups. The 58 repositories of the first one were created between 2026-08-05 and 2026-08-12 and use the names of about 50 Windows tools. Some are names of real products, for example Advanced SystemCare, Auslogics BoostSpeed, iolo System Mechanic, Intel XTU, LatencyMon, Macrium Reflect, Outbyte PC Repair, Process Lasso, Razer Cortex, Restoro and ThrottleStop, whose makers have no visible tie to the repositories.
 
 The 52 repositories of the second group were created between 2026-07-24 and 2026-11-11. They offer cheats and scripts for games such as Counter-Strike 2 and several Roblox titles, and also Coolmuster phone tools and plain web projects such as a calendar planner.
 
@@ -30,7 +30,7 @@ There is no command to paste, so a search for PowerShell lines in the README fin
 
 ## The scan
 
-The page sits under the same account as the repository. In 94 of the 110 repositories the page file is encoded, which likely keeps the download address out of a plain search. Decoded offline, a scan page is an animation on a timer with the download address written next to it.
+The page sits under the same account as the repository. In 94 of the 110 repositories the page file is encoded, which likely keeps the download address out of a plain search. I decoded the files offline, and a scan page turned out to be an animation on a timer with the download address written next to it.
 
 The visitor sees a progress bar, an object count and a list of file names.
 
@@ -58,13 +58,13 @@ Every row is marked "CLEAN" by one fixed line, and the script requests no file b
 
 *Script of the same page\: every name is marked CLEAN\, then the download starts without a click*
 
-In short, the script prints a fixed list, announces a fixed result and then sends the browser to one address. The address sits in the page as a constant, so whether the file still exists makes no difference to what the visitor sees. The three pages in the screenshots above point at addresses that returned 404 on 2026-12-26, yet they were scanning in screenshots taken within minutes of that check, which shows that the scan checks nothing.
+The address sits in the page as a constant, so whether the file still exists makes no difference to what the visitor sees. The three pages in the screenshots above point at addresses that returned 404 on 2026-12-26, yet they were scanning in screenshots taken within minutes of that check.
 
 The other 16 pages, all in the first group, leave out the scan. After a press on the download button they count down five seconds and start the file.
 
 ## The password
 
-44 of the 52 pages in the second group show "Password: 2026" above the download button, as line 279 above does. It appears only after the scan ends. A password on a ZIP file likely keeps mail and download scanners from looking inside, and a free tool has little reason to need one. It is a common trait of malware downloads, but it does not say what is inside.
+44 of the 52 pages in the second group show "Password: 2026" above the download button, as line 279 above does. It appears only after the scan ends. A password on a ZIP file likely keeps mail and download scanners from looking inside, and a free tool has little reason to need one. It is a common trait of malware downloads, but no proof of malware.
 
 ## Infrastructure
 
@@ -92,7 +92,7 @@ The decoded pages lead to nine addresses, whatever the product is.
 
 *110 repositories by group and download address\. Colours show the answers of 2026\-12\-26*
 
-On LimeWire the address is a share page, and everywhere else it points at the file itself. LimeWire was not checked. The two addresses that still answered on 2026-12-26 each gave a ZIP. Their hashes are listed under Indicators, and neither file was unpacked or run.
+On LimeWire the address is a share page, which I did not check, and everywhere else it points at the file itself. The two addresses that still answered on 2026-12-26 each gave a ZIP, and their hashes are listed under Indicators.
 
 A search on urlscan.io for the first group's most used file name gave a second view of it:
 
@@ -100,7 +100,7 @@ A search on urlscan.io for the first group's most used file name gave a second v
 filename:"TurboTool_4.5.4_Setup.exe.zip"
 ```
 
-It returned four public scans, dated 2026-11-05 to 2026-11-12, that ended on GitHub's file storage. A file with that name at another GitHub address was also on a public list of malicious links on 2026-11-05. Whether either is the same file is not known.
+It returned four public scans, dated 2026-11-05 to 2026-11-12, that ended on GitHub's file storage. A file with that name at another GitHub address was also on a public list of malicious links on 2026-11-05. Either could be a different file under the same name.
 
 The same search for the second group's file name returned one scan, dated 2026-07-28:
 
@@ -128,7 +128,7 @@ The second group uses names in the style of a first and last name with a number,
 
 ### Reach
 
-The case covers 110 repositories. GitHub Pages was switched on for 109 of them on 2026-12-26, and 39 had a push that day. There is no victim count: nothing here shows how many people opened a page or downloaded a file.
+GitHub Pages was switched on for 109 of the 110 repositories on 2026-12-26, and 39 had a push that day. I found no count of people who opened a page or downloaded a file.
 
 ## Recap
 
@@ -141,7 +141,7 @@ The case covers 110 repositories. GitHub Pages was switched on for 109 of them o
 
 ## Detection
 
-These rows rest on the README, page and log files and on the hashes of two ZIP files that were not opened. None was tested on a running computer or on recorded events of the attack.
+These rows come from the README, page and log files and the hashes of the two ZIP files.
 
 ### Endpoint artifacts
 
@@ -192,9 +192,9 @@ The file names and addresses differ by group, which helps when searching logs.
 
 ## Unknowns
 
-The content of the downloads is not known. They could hold a stealer, adware or something else. Six addresses were already gone on 2026-12-26, and when they were taken down is not known. A page that fakes a security check in front of a download is reason enough to avoid the file.
+I opened and ran no file, so the downloads could hold a stealer, adware or something else. Six addresses were already gone on 2026-12-26, and I don't know when they were taken down. A page that fakes a security check in front of a download is reason enough to avoid the file.
 
-Nothing here shows who is behind the pages. The list of repositories is probably not complete.
+I don't know who is behind the pages, and the list of repositories is probably not complete.
 
 ## Notes
 

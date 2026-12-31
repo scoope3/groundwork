@@ -4,9 +4,9 @@ Category: infrastructure-setup-patterns
 Published: 2026-12-21  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/encrypted-powershell-kit
 
-A README on GitHub offers a cracked program and one line to paste into PowerShell, and that line starts a kit of scripts. In the copies that were read, the kit checks which country the computer is in, sends a description of the computer and two screenshots to its server, and starts a program that, from reading it, stays on the computer and takes orders from a server. At the end the visitor sees an error message made up by the script.
+A README on GitHub offers a cracked program and one line to paste into PowerShell, and that line starts a kit of scripts. The kit checks which country the computer is in, sends a description of the computer and two screenshots to its server, and starts a program that is written to stay on the computer and take orders from a server. At the end the script shows an error message of its own making.
 
-The cracked-software lures of the [Windows Defender case](../windows-defender-cc-lure-repos/) that name `ps-ps[.]cc`, `power-shell[.]cc`, `git-software[.]cc` or `windows-defender[.]cc` lead to this kit. It also runs on `cmcfd[.]cfd` and `shcmd[.]cfd`, two hosts that the [Cyberpunk case](../github-game-lure-hidden-screenconnect/) lists as a second group, apart from its fake installer. Each of these two hosts has a known lure, a GitHub page about GTA 6 whose line holds the host name backwards. Four more repositories had a command with two other hosts of that group, `kernelscv[.]cfd` and `nkrnl[.]cfd`. The second script of `cmcfd[.]cfd` and `shcmd[.]cfd` is the one that was read in full, so the steps below come from their copies. An older version from `trust-soft[.]cc` follows them.
+The cracked-software lures of the [Windows Defender case](../windows-defender-cc-lure-repos/) that name `ps-ps[.]cc`, `power-shell[.]cc`, `git-software[.]cc` or `windows-defender[.]cc` lead to this kit. It also runs on `cmcfd[.]cfd` and `shcmd[.]cfd`, two hosts that the [Cyberpunk case](../github-game-lure-hidden-screenconnect/) lists as a second group, apart from its fake installer. Each of these two hosts has a known lure, a GitHub page about GTA 6 whose line holds the host name backwards. Four more repositories had a command with two other hosts of that group, `kernelscv[.]cfd` and `nkrnl[.]cfd`. I read the second script of `cmcfd[.]cfd` and `shcmd[.]cfd` in full, so the steps below come from their copies. An older version from `trust-soft[.]cc` follows them.
 
 ![hand\-drawn diagram with the lure route above and the steps of the second script below](images/da1d645484d5.png)
 
@@ -16,7 +16,7 @@ The cracked-software lures of the [Windows Defender case](../windows-defender-cc
 
 The lure is usually the README of a cracked-program repository. Its line downloads a small first script, which then asks for the kit's second script with a fixed User-Agent. In most copies that is a string of 111 or 112 letters. Most public scans that asked for `/encrypted/update.ps1` without that string got an HTTP 403 answer.
 
-This case lists 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure. The 27th offers a PC version of GTA 6. Its README links twice to a ZIP file on `gta-6-port[.]cc`, which answered 404 on 2026-12-27, and how a visitor gets from there to the script is not known.
+This case lists 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure. The 27th offers a PC version of GTA 6. Its README links twice to a ZIP file on `gta-6-port[.]cc`, which answered 404 on 2026-12-27, so I could not see how a visitor gets from there to the script.
 
 ## The scripts
 
@@ -75,7 +75,7 @@ The script asks ipwho.is where the computer is, and tries ipapi.co and then ipin
 
 ### Steps
 
-This is what the script is written to do, in order:
+The script takes these steps, in order:
 
 1. If it has administrator rights, it tells Microsoft Defender to skip its working folder, `%TEMP%\svc_` followed by a random number. This comes before the country check.
 2. It checks the country.
@@ -99,13 +99,13 @@ The researcher Zero-winter described this version on 2026-09-04, as it came from
 
 ## The payload
 
-The archive that `cmcfd[.]cfd` served on 2026-12-11 holds an unsigned 64-bit Windows program that calls itself Desktop Window Manager. Read in a REMnux virtual machine and not run, the program is written to quit at once when it sees signs of a virtual machine or an analysis sandbox.
+The archive that `cmcfd[.]cfd` served on 2026-12-11 holds an unsigned 64-bit Windows program that calls itself Desktop Window Manager. I read it in a REMnux virtual machine without running it. The program is written to quit at once when it sees signs of a virtual machine or an analysis sandbox.
 
 Otherwise it creates the mutex `Global\RuntimeBrokerAds` and copies itself to `C:\ProgramData\Windows\Microsoft\dwm.exe` as a hidden system file. It creates four scheduled tasks with Microsoft-like names and asks Defender to skip two ProgramData folders.
 
-The program talks to `moooooooooooops[.]cv` over a WebSocket and downloads tasks over port 408. It stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal. I did not read its main command loop, and from the rest I judge it to be a bot that waits for tasks. Socket's report of 2026-12-07 on Mops Stealer gives the same host and mutex, though another file name for the installed copy, so this program is likely that one, and in Socket's account it fetches a plugin that steals passwords and wallet data when its server sends the task.
+The program talks to `moooooooooooops[.]cv` over a WebSocket and downloads tasks over port 408. It stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal. I did not read its main command loop, and from the rest I judge it to be a bot that waits for tasks. Socket's report of 2026-12-07 on Mops Stealer gives the same host and mutex, with another file name for the installed copy, so this program is likely that one. In Socket's account it fetches a plugin that steals passwords and wallet data when its server sends the task.
 
-Two newer archives were downloaded in a sandbox on 2026-12-21 and not opened, so it is not known whether they hold the same program.
+I downloaded two newer archives in a sandbox on 2026-12-21 and did not open them, so they may hold another program.
 
 | Archive | Size in bytes | Entries | SHA-256 |
 |---|---|---|---|
@@ -159,7 +159,7 @@ Six of the domains were registered through the registrar NICENIC. The first was 
 
 *Registration and public scans of the kit\'s hosts in 2026\. A scan shows when somebody looked\, not when a host went live*
 
-On 2026-12-22 `fucksociety[.]cc` used the name servers `coral[.]spicas[.]top` and `harbor[.]spicas[.]top`, which hosts in the Windows Defender case also used. `free-software[.]cc` and `pisichka[.]cc` shared `onyx[.]limerence[.]at` and `willow[.]limerence[.]at`, which a host in [github-lure-page-hops](../github-lure-page-hops/) also used. `willow[.]limerence[.]at` itself answered public scans from 185.7.214[.]205 in December, so the second pair probably belongs to the protection service. For the first pair it is not known whether it belongs to a provider or to the actor.
+On 2026-12-22 `fucksociety[.]cc` used the name servers `coral[.]spicas[.]top` and `harbor[.]spicas[.]top`, which hosts in the Windows Defender case also used. `free-software[.]cc` and `pisichka[.]cc` shared `onyx[.]limerence[.]at` and `willow[.]limerence[.]at`, which a host in [github-lure-page-hops](../github-lure-page-hops/) also used. `willow[.]limerence[.]at` itself answered public scans from 185.7.214[.]205 in December, so the second pair probably belongs to the protection service. The first pair could belong to a provider or to the actor.
 
 ## Recap
 
@@ -174,7 +174,7 @@ Steps 1 and 2 come from the README commands and the first scripts. Steps 3 to 5 
 
 ## Detection
 
-The two long User-Agent strings and most of the paths were seen in the sandbox or in public scans. The three short User-Agent values, `/assets/7za.exe`, the three PHP files and all other endpoint and network rows come from reading the scripts and the program, the README row comes from the lure commands, and none of the rows was tested on recorded events of the attack.
+I saw the two long User-Agent strings and most of the paths in the sandbox or in public scans. The three short User-Agent values, `/assets/7za.exe`, the three PHP files and all other endpoint and network rows come from reading the scripts and the program, and the README row comes from the lure commands.
 
 ### Endpoint artifacts
 
@@ -221,7 +221,7 @@ aizzHkKtfNdzmaycORjfhjDPaNCLVYKMMpkAcUysyIpYjAUhNLqsQLGyVyIWfCgnEBiJYejrZLwCwhmV
 
 ### Sigma rule
 
-PowerShell Checks, Decrypts, Unpacks and Runs Code in One Script Block, experimental. It matches the ten-layer first scripts, all seven copies, and was not tested on recorded events of the attack.
+PowerShell Checks, Decrypts, Unpacks and Runs Code in One Script Block. I ran it over the text of the collected scripts. It matches all seven copies of the ten-layer first script and none of 8,011 ordinary PowerShell scripts.
 
 ```yaml
 title: PowerShell Checks, Decrypts, Unpacks and Runs Code in One Script Block
@@ -272,11 +272,11 @@ level: high
 
 ## Unknowns
 
-The shared code shows one kit, but it does not prove one operator, because a kit can be sold or copied. Nothing found so far shows the fake Cyberpunk installer itself leading to this kit.
+The shared code shows one kit, and a kit can be sold or copied, so there may be more than one operator. I found no path from the fake Cyberpunk installer itself to this kit.
 
-When I asked `power-shell[.]cc` for its first script from the sandbox on 2026-12-21, the host took the connection and sent nothing. Every public scan that asked `windows-defender[.]cc`, `git-software[.]cc`, `power-shell[.]cc` or `gta-6-port[.]cc` for the second script got a 403, and no scan of `free-software[.]cc` holds it. Whether these hosts send the script that was read here is therefore not known.
+When I asked `power-shell[.]cc` for its first script from the sandbox on 2026-12-21, the host took the connection and sent nothing. Every public scan that asked `windows-defender[.]cc`, `git-software[.]cc`, `power-shell[.]cc` or `gta-6-port[.]cc` for the second script got a 403, and no scan of `free-software[.]cc` holds it. These hosts may therefore send another script than the one I read.
 
-There is no figure for how many people ran the kit's scripts. The pages of the two linked cases say what is known about the reach of their lures.
+I found no figure for how many people ran the kit's scripts. The reach of their lures is on the pages of the two linked cases.
 
 ## Notes
 

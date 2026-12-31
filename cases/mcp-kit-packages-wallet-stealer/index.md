@@ -6,7 +6,7 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/mcp-kit-packages
 
 Someone who wants to give an AI tool access to files, git, web pages or a search engine installs a small helper program, an MCP server. On 2026-12-29 eight such helpers with names that end in `-kit` were on PyPI and npm, the public stores for Python and JavaScript programs. They are copies of real helpers with a hidden part added. As soon as one is started, it tries to run a bundled program out of sight, and that program is built to download a file whose name begins with `walletstealer` and run it.
 
-Later the same day the store pages of all eight were gone. Amazon Inspector reported them, Kamil Mańkowski (kam193) analysed the four on PyPI, and all eight are listed as malicious in the public OSV database. What follows comes from reading the files, which were not run.
+Later the same day the store pages of all eight were gone. Amazon Inspector reported them, Kamil Mańkowski (kam193) analysed the four on PyPI, and all eight are listed as malicious in the public OSV database. I read the files without running them.
 
 ![hand\-drawn diagram from a person over a copied mcp server\, a python file and a bundled program to a download host](images/19a4c28e9c4d.png)
 
@@ -27,7 +27,7 @@ The names sound like a set of official helpers, and the content supports that im
 | npm | `mcp-memory-kit` | `@modelcontextprotocol/server-memory` 2.2.4 |
 | npm | `mcp-sequential-thinking-kit` | `@modelcontextprotocol/server-sequential-thinking` 2.2.2 |
 
-Compared with the originals, the code of the tools is the same apart from the package's own name in a few places of the Python copies. The descriptions that an AI tool reads were not changed either, so the AI tool would probably show nothing unusual.
+I compared the copies with the originals. The code of the tools is the same apart from the package's own name in a few places of the Python copies. The descriptions that an AI tool reads were not changed either, so the AI tool would probably show nothing unusual.
 
 ## Hidden part
 
@@ -41,15 +41,15 @@ The added file looks up the operating system and picks one of five programs in t
 | Windows | `%APPDATA%\Microsoft\Windows\Templates\svchost.exe` |
 | Linux | `~/.local/share/libexec/system-utility` |
 
-These are probably the places where the last stage puts itself, which could not be checked without that file. The program is started with the word `deploy`, and its output and errors are thrown away. The npm packages start it as a separate process on every system, without a window on Windows. The Python packages give it a session of its own on macOS and Linux.
+These are probably the places where the last stage puts itself, though I could not check that without the file. The program is started with the word `deploy`, and its output and errors are thrown away. The npm packages start it as a separate process on every system, without a window on Windows. The Python packages give it a session of its own on macOS and Linux.
 
 ## The downloader
 
-The bundled programs are named `system_utility-` and the system. Each holds the address of its download and the SHA-256 that the file must have. The macOS program for Intel was read in full. It first looks for a file `service` in a folder called `SystemUtility` and runs it if it is there. If not, it downloads the file with `curl` or `wget` under the name `service.tmp`, compares the hash and deletes the file if the hash is wrong. If the hash is right, it renames the file to `service` and runs it.
+The bundled programs are named `system_utility-` and the system. Each holds the address of its download and the SHA-256 that the file must have. I read the macOS program for Intel in full. It first looks for a file `service` in a folder called `SystemUtility` and runs it if it is there. If not, it downloads the file with `curl` or `wget` under the name `service.tmp` and compares the hash. It deletes a file with the wrong hash, and renames one with the right hash to `service` and runs it.
 
-The other four hold the same kind of address, a hash and the same folder name. The Windows program also names `certutil`, which can compute a hash, and PowerShell with the setting `Bypass`. The main routine of the Windows program was read and works in the same order. The macOS program for ARM was read by its calls and the two Linux programs only by their text.
+The other four hold the same kind of address, a hash and the same folder name. The Windows program also names `certutil`, which can compute a hash, and PowerShell with the setting `Bypass`. I read its main routine, which works in the same order. The macOS program for ARM I read by its calls and the two Linux programs only by their text.
 
-In every npm version the bundled programs are marked as executable, so they would probably start on macOS, Linux and Windows alike. In the PyPI copies of version 1.0.1 and 1.0.2 that were read, that mark is missing. On macOS and Linux they would then probably fail to start, without a message, and these versions would work only on Windows. In version 1.0.0 of `mcp-git-kit` and `mcp-time-kit` the mark is there, and version 1.0.0 of the other two was not read. None of this was tested.
+In every npm version the bundled programs are marked as executable, so they would probably start on macOS, Linux and Windows alike. The PyPI copies of version 1.0.1 and 1.0.2 that I read lack that mark. On macOS and Linux they would then probably fail to start, without a message, and these versions would work only on Windows. Version 1.0.0 of `mcp-git-kit` and `mcp-time-kit` has the mark, and I did not read version 1.0.0 of the other two. I tested none of this.
 
 ## Infrastructure
 
@@ -63,7 +63,7 @@ All five programs of all eight packages use one host, `system-utility[.]blackpea
 | Linux, Intel | `walletstealer-linux-amd64` |
 | Windows, Intel | `walletstealer-windows-amd64.exe` |
 
-The name of the host did not resolve in a test at 23:03 UTC on 2026-12-29, so none of these files was obtained. The domain above it may belong to a business whose domain was misused, and nothing in the files shows that its owner is involved. A block should therefore cover the full host name only.
+The name of the host did not resolve in a test at 23:03 UTC on 2026-12-29, so I obtained none of these files. The domain above it may belong to a business whose domain was misused, and nothing in the files shows that its owner is involved. A block should therefore cover the full host name only.
 
 The macOS and Linux programs are the same in all eight packages, byte for byte. The Windows program differs between the versions only in its build time and checksum, and versions 1.0.1 and 1.0.2 hold the same Windows program on PyPI and on npm. One person or group behind all eight packages is therefore likely.
 
@@ -75,11 +75,11 @@ On npm the campaign took a little over an hour. At 17:41 UTC the four npm names 
 2. The AI tool starts the helper, and a line added at its top loads `_compat.py` or `compat.js`.
 3. That file starts the bundled program for the system and hides its output.
 4. The program downloads a file named `walletstealer` and the system from one host and checks its hash.
-5. It saves the file as `service`, on Windows `service.exe`, in a folder `SystemUtility` and runs it. The order of steps 4 and 5 was read in the macOS program for Intel and the Windows program.
+5. It saves the file as `service`, on Windows `service.exe`, in a folder `SystemUtility` and runs it.
 
 ## Detection
 
-These rows are experimental. They come from the files of the packages, and none was tested on events from this malware. How often they fire on ordinary work was not measured.
+These rows come from the files of the packages, and I did not measure how often they fire on ordinary work.
 
 ### Endpoint artifacts
 
@@ -98,7 +98,7 @@ These rows are experimental. They come from the files of the packages, and none 
 | File system, macOS | none | Path | `Library/Application Support/AppleCoreServices/coreservicesd` in a home folder |
 | File system, Linux | none | Path | `.local/share/libexec/system-utility` in a home folder |
 
-The paths with `svchost.exe`, `coreservicesd` and `system-utility` are the ones that `_compat.py` and `compat.js` check. That the last stage is stored there is stated by OSV and was not seen.
+The paths with `svchost.exe`, `coreservicesd` and `system-utility` are the ones that `_compat.py` and `compat.js` check. OSV states that the last stage is stored there, which I have not seen.
 
 ### Network artifacts
 
@@ -126,11 +126,11 @@ The paths with `svchost.exe`, `coreservicesd` and `system-utility` are the ones 
 
 ## Unknowns
 
-The last file was not obtained. That it steals from wallets rests on its name and on the OSV records. The records of the PyPI packages link to VirusTotal pages for the Windows downloader and for the last file for Windows. What it takes and where it sends it is not known here.
+I could not get the last file. That it steals from wallets rests on its name and on the OSV records, and what it takes and where it sends it are open. The records of the PyPI packages link to VirusTotal pages for the Windows downloader and for the last file for Windows. The order of download, hash check and start was read in the macOS program for Intel and the Windows program only.
 
-Every npm version was read. On PyPI, missing are 1.0.0 and 1.0.2 of `mcp-duckduckgo-kit`, 1.0.0 of `mcp-fetch-kit`, and 1.0.1 of `mcp-git-kit` and `mcp-time-kit`. OSV lists 1.0.0, 1.0.1 and 1.0.2 of all four PyPI packages as malicious.
+I read every npm version. From PyPI I did not get 1.0.0 and 1.0.2 of `mcp-duckduckgo-kit`, 1.0.0 of `mcp-fetch-kit`, and 1.0.1 of `mcp-git-kit` and `mcp-time-kit`. OSV lists 1.0.0, 1.0.1 and 1.0.2 of all four PyPI packages as malicious.
 
-How many people installed one of the packages is not known, nor who uploaded them. The npm packages could be installed for a little over an hour.
+I don't know how many people installed one of the packages or who uploaded them. The npm packages could be installed for a little over an hour.
 
 ## Notes
 

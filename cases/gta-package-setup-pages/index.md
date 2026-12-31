@@ -4,9 +4,9 @@ Category: infrastructure-setup-patterns
 Published: 2026-12-29  
 Write-up: https://github.com/scoope3/groundwork/tree/main/cases/gta-package-setup-pages
 
-Somebody looking for GTA 6 on PC finds a GitHub page with a download button. The button opens a second page that looks like GitHub, shows a short progress list under the words "Preparing your package" and then starts a download without another click. The file is a ZIP of 118 to 130 MB with two files in it, `setup.exe` and `data.bin`. `setup.exe` is a 64-bit Windows program written in Go. It was not run, and what it does is not known.
+Somebody looking for GTA 6 on PC finds a GitHub page with a download button. The button opens a second page that looks like GitHub, shows a short progress list under the words "Preparing your package" and then starts a download without another click. The file is a ZIP of 118 to 130 MB with two files in it, `data.bin` and `setup.exe`, a 64-bit Windows program written in Go. I read `setup.exe` without running it, and could not identify it.
 
-Mavic-Pro described the same "Package Setup" page on 2026-12-20 in the public collection full-auto-malware-feed, there as the target of 25 GitHub organisations that offer game cheats. That report names the address hidden in the page and did not visit it. The GTA 6 pages lead through the same page, and on 2026-12-27 a sandbox followed the address to the ZIP file.
+Mavic-Pro described the same "Package Setup" page on 2026-12-20 in the public collection full-auto-malware-feed, there as the target of 25 GitHub organisations that offer game cheats. That report names the address hidden in the page and did not visit it. The GTA 6 pages lead through the same page, and on 2026-12-27 I followed the address in a sandbox to the ZIP file.
 
 ![hand\-drawn diagram from a github profile page over a redirect host and a fake github page to a zip file on the visitor\'s computer](images/5edb4ef24bae.png)
 
@@ -16,7 +16,7 @@ Mavic-Pro described the same "Package Setup" page on 2026-12-20 in the public co
 
 The GTA 6 pages are mostly profile pages of GitHub organisations that were made for this one purpose. A visitor sees the name of the game, a description, often a list of system requirements, and a link or button for the download.
 
-62 repositories made between 2026-12-10 and 2026-12-27 carry a link that ended on the "Package Setup" page in the sandbox, and these 62 are listed in the indicator file of this case. With the repositories that use the same link hosts or short links, or were filled by the same accounts, there are 118, and most of the links in the others were not opened. Six older repositories, made between 2026-11-21 and 2026-12-01, link straight to `hzwbl[.]com/s/file` and are not counted in the 118. The commit lists name 26 accounts for 115 of them, and a single account filled 20 organisations within 22 minutes.
+62 repositories made between 2026-12-10 and 2026-12-27 carry a link that ended on the "Package Setup" page in the sandbox, and these 62 are listed in the indicator file of this case. With the repositories that use the same link hosts or short links, or were filled by the same accounts, there are 118, though I did not open most of the links in the others. Six older repositories, made between 2026-11-21 and 2026-12-01, link straight to `hzwbl[.]com/s/file` and are not counted in the 118. The commit lists name 26 accounts for 115 of them, and a single account filled 20 organisations within 22 minutes.
 
 ## The page
 
@@ -43,7 +43,7 @@ A public scan of 2026-11-27 holds a "Package Setup" page on another `github[.]io
 
 ## The download
 
-`cynthia-haynes[.]com` answers with a redirect to `nfduewjg[.]one/gd?t=` and a token that is different each time. That host sends the ZIP file. All three endings gave the same pair of names, `data.bin` and `setup.exe`, but each ZIP has its own size and hash. The hashes also change with time. Early on 2026-12-29 the three endings sent files of exactly the same sizes as two days before with three new hashes. Two of them were asked again later that day and sent larger files with new hashes. The hash of one download therefore does not find the next.
+`cynthia-haynes[.]com` answers with a redirect to `nfduewjg[.]one/gd?t=` and a token that is different each time. That host sends the ZIP file. All three endings gave the same pair of names, `data.bin` and `setup.exe`, but each ZIP has its own size and hash. The hashes also change with time. Early on 2026-12-29 the three endings sent files of exactly the same sizes as two days before with three new hashes, and two of them, asked again later that day, sent larger files with new hashes. The hash of one download therefore does not find the next.
 
 ![bar with a thin part for setup\.exe and a long part for data\.bin above a table of three zip files with size and hash](images/7ae72160ef8e.png)
 
@@ -51,7 +51,7 @@ A public scan of 2026-11-27 holds a "Package Setup" page on another `github[.]io
 
 In the ZIP from `stealth-jet` of 2026-12-27, `setup.exe` has 2,820,048 bytes and `data.bin` 124,857,600, so nearly all of the download is `data.bin`.
 
-The three ZIP files fetched early on 2026-12-29 were read with analysis tools and not run. Of the two larger ones only the file names were listed. `setup.exe` is a 64-bit Windows program written in Go, and its own functions are unusually large, which is probably obfuscation. `data.bin` looks like random data from the first to the last block, so it is probably encrypted. What it is for was not found.
+I read the three ZIP files fetched early on 2026-12-29 with analysis tools. Of the two larger files sent later that day I only listed the file names. The functions of `setup.exe` itself are unusually large, which is probably obfuscation. `data.bin` looks like random data from the first to the last block, so it is probably encrypted, and its purpose is open.
 
 ## Infrastructure
 
@@ -67,7 +67,7 @@ The three ZIP files fetched early on 2026-12-29 were read with analysis tools an
 | `sh-mylike[.]com` | address hidden in the page of November, `/kl/` | 2015-01-14 | 2026-11-24 | 2026-12-07 |
 | `yingjiesh[.]com` | sent a ZIP file in November, `/gd` | 2013-01-29 | 2026-11-27 | 2026-11-27 |
 
-`cynthia-haynes[.]com` reads like the name of a person. The domain is from 2012 and its registration record changed on 2026-12-12, one day before the first public scan with a `/kl/` address. It was probably bought or taken over, and the name says nothing about who runs it now. `dyhuiying[.]com`, `hzwbl[.]com`, `sh-mylike[.]com` and `yingjiesh[.]com` are old names too, so the age of a domain is no sign that it is safe here. How they came into this chain is not known, and an earlier owner may have nothing to do with it. The registry records show the last two on hold on 2026-12-27.
+`cynthia-haynes[.]com` reads like the name of a person. The domain is from 2012 and its registration record changed on 2026-12-12, one day before the first public scan with a `/kl/` address, so it was probably bought or taken over, and the name says nothing about who runs it now. `dyhuiying[.]com`, `hzwbl[.]com`, `sh-mylike[.]com` and `yingjiesh[.]com` are old names too, so the age of a domain is no sign that it is safe here. An earlier owner may have nothing to do with this chain. The registry records show the last two on hold on 2026-12-27.
 
 ![hand\-drawn diagram with one server address in the middle and boxes of host names around it](images/79e43ec2e9c0.png)
 
@@ -75,7 +75,7 @@ The three ZIP files fetched early on 2026-12-29 were read with analysis tools an
 
 In the sandbox `quexhv[.]rest`, `cynthia-haynes[.]com` and `nfduewjg[.]one` answered from `2[.]26[.]172[.]85`. `dyhuiying[.]com` and `hzwbl[.]com` did too, because the only other addresses contacted on those visits belonged to the link in front and to GitHub Pages. The public scans of that address lead to more names. `sh-mylike[.]com`, the address in the page of November, was there on 2026-11-29 and 2026-12-07. On 2026-11-24 it had stood on another server and already used the endings `dyhuiying3` and `Delta-Ruby`. `shenzhenzhuce[.]com` answered from `2[.]26[.]172[.]85` on 2026-11-24 at `/gd?t=`, the path of the December download, so it probably belongs to the chain as well.
 
-`kerodef[.]com` stood on the same address in public scans from 2026-12-11 to 2026-12-25 and in the sandbox on 2026-12-27. Four GTA 6 pages of 2026-12-27 hide a link to `kerodef[.]com/s/org`, but in the sandbox that link ended on `beget[.]com/ru/404`, the error page that scanners get from the redirect hosts, so what it leads to is not known.
+`kerodef[.]com` stood on the same address in public scans from 2026-12-11 to 2026-12-25 and in the sandbox on 2026-12-27. Four GTA 6 pages of 2026-12-27 hide a link to `kerodef[.]com/s/org`. In the sandbox that link ended on `beget[.]com/ru/404`, the error page that scanners get from the redirect hosts, so I did not see where it leads.
 
 ### Pages on GitHub
 
@@ -88,17 +88,17 @@ In the sandbox `quexhv[.]rest`, `cynthia-haynes[.]com` and `nfduewjg[.]one` answ
 
 ### Link hosts
 
-Part of the GTA 6 pages put one more host in front: `buildledger[.]dev`, `cutl[.]lol`, `dwfile[.]my`, `elqor[.]cc`, `fstlk[.]cc`, `gozip[.]lol`, `tini[.]my` and `uplora[.]link`. Whether they belong to the attacker or to a link service that others can use too is not known, so they stand in none of the tables here.
+Part of the GTA 6 pages put one more host in front: `buildledger[.]dev`, `cutl[.]lol`, `dwfile[.]my`, `elqor[.]cc`, `fstlk[.]cc`, `gozip[.]lol`, `tini[.]my` and `uplora[.]link`. They could belong to the attacker or to a link service that others use too, so they stand in none of the tables here.
 
 The registration times suggest that several were bought together. `cutl[.]lol`, `gozip[.]lol` and `fstlk[.]cc` were registered in the same second on 2026-12-17, and `elqor[.]cc` and `uplora[.]link` in the same second on 2026-12-19. GTA 6 pages with links to the last two were made less than five hours later. `buildledger[.]dev` and `gozip[.]lol` answered from one address in the sandbox, and the link opened on each led to `dyhuiying[.]com/s/file`. A link service that keeps buying fresh names for its customers would leave the same signs.
 
-No public scan exists for any of the eight, their front pages were not opened, and the only links known are those of the GTA 6 pages and of the cheat pages in Mavic-Pro's report.
+None of the eight has a public scan, and I did not open their front pages. The only links I know are those of the GTA 6 pages and of the cheat pages in Mavic-Pro's report.
 
 The GTA 6 pages also use `is[.]gd/ykaYN1`, `u[.]to/jjLkIg` and `tinyurl[.]com/3fcza4s9`. These three services are open to everybody, so only the full link is a sign of this chain. Two more links, `bit[.]ly/4m1MmNr` and `bit[.]ly/4ADvG2B`, stopped in the sandbox on a page of Bitly that names `hzwbl[.]com/s/file` as the target.
 
 ## Scanners
 
-Public scanners mostly see an error page. Of the 13 public scans found on 2026-12-27 that asked `quexhv[.]rest`, `dyhuiying[.]com` or `hzwbl[.]com`, eleven were passed on to `beget[.]com/ru/404`, an error page of a hosting company, one ended without an answer and one reached the "Package Setup" page. The two scans of `cynthia-haynes[.]com` got a 404. The sandbox came through to the ZIP file on 2026-12-27. What decides who gets through is not known, but an error in a scan does not clear these hosts.
+Public scanners mostly see an error page. Of the 13 public scans found on 2026-12-27 that asked `quexhv[.]rest`, `dyhuiying[.]com` or `hzwbl[.]com`, eleven were passed on to `beget[.]com/ru/404`, an error page of a hosting company, one ended without an answer and one reached the "Package Setup" page. The two scans of `cynthia-haynes[.]com` got a 404. The sandbox came through to the ZIP file on 2026-12-27, so an error in a scan does not clear these hosts. I don't know what decides who gets through.
 
 Six of the hosts were already on public lists. `cynthia-haynes[.]com`, `nfduewjg[.]one` and `sh-mylike[.]com` are on the URLhaus list, seen in a public copy, and `quexhv[.]rest`, `dyhuiying[.]com` and `hzwbl[.]com` are in the blocklist collection CombinedPrivacyBlockLists by bongochong.
 
@@ -124,7 +124,7 @@ The oldest GTA 6 page with a link to one of the redirect hosts was made on 2026-
 
 ## Detection
 
-These rows are experimental. They rest on the pages, the redirects and the file lists that were read, and none was tested on events from this malware. Nothing here covers what happens after `setup.exe` starts.
+These rows come from the pages, the redirects and the file lists. They do not cover what happens after `setup.exe` starts.
 
 ### Endpoint artifacts
 
@@ -149,7 +149,7 @@ These rows are experimental. They rest on the pages, the redirects and the file 
 **If you downloaded the file**
 
 - Delete the ZIP file and do not start `setup.exe`.
-- If you started it, take the computer off the network. From another device, change the passwords that were stored on it and sign out of all sessions. This is caution, because what the program does is not known.
+- If you started it, take the computer off the network. From another device, change the passwords that were stored on it and sign out of all sessions, as a precaution, because the program has not been identified.
 
 **For defenders**
 
@@ -182,11 +182,11 @@ These rows are experimental. They rest on the pages, the redirects and the file 
 
 ## Unknowns
 
-What `setup.exe` does and what `data.bin` holds is not known. Neither file was run, and the reading of `setup.exe` gave no answer. The ZIP file of November was not fetched, so whether it held the same pair is open.
+I ran neither file, so what `setup.exe` does and what `data.bin` holds are open. I did not fetch the ZIP file of November either, so it may have held another pair.
 
-Nothing here shows who runs the chain. One operator behind the redirect hosts, the page and the server is likely, given the shared address, the same paths and two copies of the page from different months that differ in one line. 16 more GTA 6 pages of 2026-11-29 link to `shanxisaide[.]com/s/file`. The path is the same, but no visit reached a page or a file from there, so they are not counted here. Other fake GTA 6 downloads on GitHub lead to other hosts and files, and no firm tie between them and this chain was found.
+I don't know who runs the chain. One operator behind the redirect hosts, the page and the server is likely, given the shared address, the same paths and two copies of the page from different months that differ in one line. 16 more GTA 6 pages of 2026-11-29 link to `shanxisaide[.]com/s/file`. The path is the same, but no visit reached a page or a file from there, so they are not counted here. Other fake GTA 6 downloads on GitHub lead to other hosts and files, and I found no firm tie between them and this chain.
 
-How many people downloaded the file is not known.
+I found no count of people who downloaded the file.
 
 ## Notes
 

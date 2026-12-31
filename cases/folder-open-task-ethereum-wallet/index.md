@@ -6,9 +6,9 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/folder-open-task
 
 A developer opens a project in VS Code, which can be their own or a colleague's. If the folder is trusted and automatic tasks are allowed, a hidden task starts a script that lies in the `.vscode` folder under a name such as `ini`. The terminal shows nothing. The script asks public Ethereum servers for the latest transaction of one wallet, reads the address of its server out of it, fetches code from there and runs it.
 
-Code search on GitHub showed at least 700 public repositories of 342 owners with this task on 2026-12-26. Most of these owners are probably victims whose repositories were changed, so none of them is named here. Ten saved copies of the script were decoded, and what this page says about the script comes from them.
+Code search on GitHub showed at least 700 public repositories of 342 owners with this task on 2026-12-26. Most of these owners are probably victims whose repositories were changed, so I name none of them. I decoded ten saved copies of the script, and what this page says about the script comes from them.
 
-The campaign is already public. The Hacker News, citing Apiiro and SafeDep, described it as PolinRider on 2026-11-26 with the same wallet and the same two web addresses on the server, `/0x/cls` and `/0x/ls`, and counted at least 7,609 repositories. StepSecurity wrote about it on the same day. The reports that could be read do not name the script files listed here, and Apiiro's own page did not show its text.
+The campaign is already public. The Hacker News, citing Apiiro and SafeDep, described it as PolinRider on 2026-11-26 with the same wallet and the same two web addresses on the server, `/0x/cls` and `/0x/ls`, and counted at least 7,609 repositories. StepSecurity wrote about it on the same day. The reports I could read do not name the script files listed here, and Apiiro's own page did not show its text.
 
 ![hand\-drawn diagram from a developer over a hidden task and a script to public ethereum servers and the attacker\'s server](images/615a7edd746a.png)
 
@@ -18,15 +18,15 @@ The campaign is already public. The Hacker News, citing Apiiro and SafeDep, desc
 
 VS Code can start a task when a folder is opened. Projects use this for honest reasons, for example to start a build. The file for it is `.vscode/tasks.json`, and in these repositories it is 891 bytes long and tells VS Code to run `node` on a script in the same folder. Its settings keep the terminal hidden and close it at the end.
 
-Seven versions of the file were found, and they differ in one letter, the last one of the script's name. The script is called `ini`, `ing`, `inj`, `ink`, `inl`, `ino` or `inq` and has no file ending. GitHub's search shows at most 100 copies of one file and stopped at 100 for all seven, so 700 is the lowest possible number. Forks, private repositories and other branches are not in it.
+I found seven versions of the file, and they differ in one letter, the last one of the script's name. The script is called `ini`, `ing`, `inj`, `ink`, `inl`, `ino` or `inq` and has no file ending. GitHub's search shows at most 100 copies of one file and stopped at 100 for all seven, so 700 is the lowest possible number. Forks, private repositories and other branches are not in it.
 
-Among 292 other task files that were read, 123 start `node` when the folder opens, and none of those points to a file without an ending in `.vscode`.
+Among 292 other task files that I read, 123 start `node` when the folder opens, and none of those points to a file without an ending in `.vscode`.
 
 The Hacker News wrote on 2026-03-23 that VS Code turns automatic tasks off by default from version 1.109 on. StepSecurity describes copies of the campaign that bring a `settings.json` to turn them on again.
 
 ## The script
 
-The script is one line of 19 to 34 KB that begins with 262 tabs, so an editor without line wrapping shows an empty file. Ten saved copies were decoded without running them. They look different from outside, and inside all ten is the same program.
+The script is one line of 19 to 34 KB that begins with 262 tabs, so an editor without line wrapping shows an empty file. The ten copies look different from outside, and inside all ten is the same program.
 
 The program holds one Ethereum wallet, the addresses of five public Ethereum servers and the paths `/0x/cls` and `/0x/ls`. It reads the latest transaction of the wallet to learn the address of the attacker's server, asks that server with a request header named `Sec-V`, and runs what comes back. For one part it starts a second `node` process that is detached and hidden and gets its code through the input, so that code does not have to be written to a file.
 
@@ -38,21 +38,21 @@ The wallet is `0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3`. SafeDep's post of 20
 
 Most of the 579 repositories with known dates are older than this wave. None of them was created in December, and 39 were created since 2026-10-01.
 
-To see when the current commit with the script reached GitHub, 80 of the 700 repositories were picked at random and looked up on 2026-12-29. In 71 the default branch has a commit for the script's file. For the other nine the file had no history on the default branch that day, and why was not checked. The dates written in the commits go back as far as 2022. GitHub's record of pushes gives later dates: 68 of the 71 commits reached GitHub between 2026-12-01 and 2026-12-28, the other three in the second half of November.
+To see when the current commit with the script reached GitHub, I picked 80 of the 700 repositories at random and looked them up on 2026-12-29. In 71 the default branch has a commit for the script's file, and in the other nine the file had no history there that day. The dates written in the commits go back as far as 2022. GitHub's record of pushes gives later dates: 68 of the 71 commits reached GitHub between 2026-12-01 and 2026-12-28, the other three in the second half of November.
 
 ![bar chart of pushes a day from december 1 to 28 with most of them on december 14](images/f39f143ae835.png)
 
 *Day of the push that brought the current commit with the script\, from GitHub\'s own record\, for 68 of 71 sampled repositories\. The other three are from November*
 
-These days are not necessarily the first infection. 68 of the 71 repositories had at least one earlier force push since 2026-11-01, so the script may have been there before in an older form of the commit.
+The first infection may be older. 68 of the 71 repositories had at least one earlier force push since 2026-11-01, so the script may have been there before in an older form of the commit.
 
-69 of the 71 commits came with a force push, which replaces the history on GitHub with another one. A commit with an old date makes it look as if the script had been there for months or years. The reports on PolinRider describe the same rewriting of old commits. In 62 of the 71 GitHub records the push under the account of the repository's owner, so the attacker probably had the owner's login or token. An owner can also have pushed a changed copy without knowing it. In the other nine it names a different account, which for an organisation is normal.
+69 of the 71 commits came with a force push, which replaces the history on GitHub with another one. A commit with an old date makes it look as if the script had been there for months or years, and the reports on PolinRider describe the same rewriting of old commits. In 62 of the 71 GitHub records the push under the account of the repository's owner, so the attacker probably had the owner's login or token, though an owner can also have pushed a changed copy without knowing it. In the other nine it names a different account, which for an organisation is normal.
 
 ## Infrastructure
 
 ### Short links
 
-Other repositories carry a task that fetches from a link at `short[.]gy` when the folder opens and passes the answer to the shell. Public scans show links ending on `165[.]140[.]86[.]190` and on apps at `vercel[.]app`, under `/task/mac`, `/task/windows` or `/task/linux`. `165[.]140[.]86[.]190` and three of the apps gave the same answer of 28 bytes, so one operator behind them is likely. No program from these links was read.
+Other repositories carry a task that fetches from a link at `short[.]gy` when the folder opens and passes the answer to the shell. Public scans show links ending on `165[.]140[.]86[.]190` and on apps at `vercel[.]app`, under `/task/mac`, `/task/windows` or `/task/linux`. `165[.]140[.]86[.]190` and three of the apps gave the same answer of 28 bytes, so one operator behind them is likely. I read no program from these links.
 
 | Link or host | Role | Named by OpenSourceMalware |
 |---|---|---|
@@ -70,7 +70,7 @@ Other repositories carry a task that fetches from a link at `short[.]gy` when th
 | `brianwebpool[.]vercel[.]app` | link target, answered 451 with another text | no |
 | `165[.]140[.]86[.]190` | link target | no |
 
-OpenSourceMalware described these links on 2026-03-31 under the name TasksJacker and connects them to the account behind PolinRider. No shared host, wallet or file between these links and the script above was found here. In December three of the apps answered public scans with the error 451, and `locservice[.]short[.]gy` answered 403 on 2026-12-25. Few scans do not prove that the links have stopped.
+OpenSourceMalware described these links on 2026-03-31 under the name TasksJacker and connects them to the account behind PolinRider. I found no shared host, wallet or file between these links and the script above. In December three of the apps answered public scans with the error 451, and `locservice[.]short[.]gy` answered 403 on 2026-12-25. With so few scans, I can't say that the links have stopped.
 
 ## Recap
 
@@ -82,7 +82,7 @@ OpenSourceMalware described these links on 2026-03-31 under the name TasksJacker
 
 ## Detection
 
-These rows are experimental. They come from the task files and the decoded program, and none was tested on events from this malware. How often they fire on ordinary work was not measured either.
+These rows come from the task files and the decoded program, and I did not measure how often they fire on ordinary work.
 
 ### Endpoint artifacts
 
@@ -102,7 +102,7 @@ The script starts its hidden second process. Honest tools can do this too:
 | Sysmon | 1 | Image | ends with `\node.exe` |
 | Sysmon | 1 | CommandLine | matches `\s-i(\s\|$)` |
 
-The script has no check for Windows, so macOS and Linux are open to it as well. There the thing to look for is the same, the editor as the parent and `node` with a file in `.vscode`, and no rule was written for it here.
+The script has no check for Windows, so macOS and Linux are open to it as well. There the thing to look for is the same, the editor as the parent and `node` with a file in `.vscode`, but no rule is written for it here.
 
 ### Network artifacts
 
@@ -149,16 +149,15 @@ The ten scripts that were checked all have different hashes, so none is listed.
 
 ## Unknowns
 
-Which server the wallet names today and what it sends was not asked. How the attackers got into these repositories was not checked. StepSecurity says that other PolinRider victims reported a stolen GitHub token. How many of the 700 are among the 7,609 in the public count is not known.
+I ran nothing and contacted no server of the attackers, so which server the wallet names today and what it sends are open. I did not look into how the attackers got into these repositories. StepSecurity says that other PolinRider victims reported a stolen GitHub token. I don't know how many of the 700 are among the 7,609 in the public count.
 
-The Hacker News and OpenSourceMalware connect the campaign to North Korea. That is their finding, and nothing here tests it. The same wallet and paths make it likely that these repositories belong to PolinRider, though a copied kit would look the same.
+The Hacker News and OpenSourceMalware connect the campaign to North Korea. That is their finding, and I did not test it. The same wallet and paths make it likely that these repositories belong to PolinRider, though a copied kit would look the same.
 
-How many people opened one of these folders is not known.
+I found no count of people who opened one of these folders.
 
 ## Notes
 
-- Ten of the scripts were decoded, not all of them. The last two decoding steps were done twice with separately written code, and both gave the same file.
-- Nothing was run, and no server of the attackers was contacted.
+- The last two decoding steps were done twice with separately written code, and both gave the same file.
 - Reports used:
   - The Hacker News, 2026-03-23, `thehackernews.com/2026/03/north-korean-hackers-abuse-vs-code-auto.html`
   - The Hacker News, 2026-11-26, `thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html`
