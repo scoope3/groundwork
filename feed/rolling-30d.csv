@@ -5295,6 +5295,7 @@ published_at,entity_type,value,category,case,evidence_types,first_seen,role,desc
 2026-12-29T21:44:20Z,domain,josehub88.vercel.app,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,folder_task_host,2026-02-25T00:00:00Z,,,,,
 2026-12-29T21:44:20Z,ip,165.140.86.190,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,folder_task_host,2026-04-29T00:00:00Z,,,,,
 2026-12-29T21:44:20Z,crypto_address,0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,server_pointer_wallet,2026-09-04T00:00:00Z,,,,,
+2026-12-31T19:38:27Z,domain,default-configuration.vercel.app,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,folder_task_host,2026-12-31T19:36:14Z,,,,,
 2026-12-29T21:44:20Z,sha256,4f827dd29aa477fdaafdd0367959e52c8a20d633b3595844a12e929088b47c8d,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,file_hash,,,,,,
 2026-12-29T21:44:20Z,sha256,9d5301c27a39bf674952b2972e99e70e4ee74594d74917a20af543f6bf7f87b3,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,file_hash,,,,,,
 2026-12-29T21:44:20Z,sha256,f79f267934c42a01bda748b5ce8b7ecc11bb4f6eecbcd40d1d794bdabcec1765,ai-devtool-supply-chain,folder-open-task-ethereum-wallet,file_hash,,,,,,

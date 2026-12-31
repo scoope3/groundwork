@@ -52,7 +52,7 @@ The first infection may be older. 68 of the 71 repositories had at least one ear
 
 ### Short links
 
-Other repositories carry a task that fetches from a link at `short[.]gy` when the folder opens and passes the answer to the shell. Public scans show links ending on `165[.]140[.]86[.]190` and on apps at `vercel[.]app`, under `/task/mac`, `/task/windows` or `/task/linux`. `165[.]140[.]86[.]190` and three of the apps gave the same answer of 28 bytes, so one operator behind them is likely. I read no program from these links.
+Other repositories carry a task that fetches from a link at `short[.]gy` when the folder opens and passes the answer to the shell. Public scans show links ending on `165[.]140[.]86[.]190` and on apps at `vercel[.]app`, under `/task/mac`, `/task/windows` or `/task/linux`. One task file, found in two repositories, names an app at `vercel[.]app` itself. `165[.]140[.]86[.]190` and three of the apps gave the same answer of 28 bytes, so one operator behind them is likely. I read no program from these links.
 
 | Link or host | Role | Named by OpenSourceMalware |
 |---|---|---|
@@ -63,6 +63,7 @@ Other repositories carry a task that fetches from a link at `short[.]gy` when th
 | `locservice[.]short[.]gy` | link in a task | no |
 | `lackservice[.]short[.]gy` | link in a task | no |
 | `othiisrue[.]short[.]gy` | link, seen in public scans only | no |
+| `default-configuration[.]vercel[.]app` | named in a task, answered 451 on 2026-12-31 | yes |
 | `georgeservice77[.]vercel[.]app` | link target | yes |
 | `alanservice[.]vercel[.]app` | link target | yes |
 | `davhub88[.]vercel[.]app` | link target | no |
@@ -70,7 +71,7 @@ Other repositories carry a task that fetches from a link at `short[.]gy` when th
 | `brianwebpool[.]vercel[.]app` | link target, answered 451 with another text | no |
 | `165[.]140[.]86[.]190` | link target | no |
 
-OpenSourceMalware described these links on 2026-03-31 under the name TasksJacker and connects them to the account behind PolinRider. I found no shared host, wallet or file between these links and the script above. In December three of the apps answered public scans with the error 451, and `locservice[.]short[.]gy` answered 403 on 2026-12-25. With so few scans, I can't say that the links have stopped.
+OpenSourceMalware described these links on 2026-03-31 under the name TasksJacker and connects them to the account behind PolinRider. I found no shared host, wallet or file between these links and the script above. In December four of the apps answered public scans with the error 451, and `locservice[.]short[.]gy` answered 403 on 2026-12-25. With so few scans, I can't say that the links have stopped.
 
 ## Recap
 
@@ -172,7 +173,7 @@ I found no count of people who opened one of these folders.
 
 ## Indicators
 
-You can find all 13 indicators for this case in [indicators.csv](indicators.csv).
+You can find all 14 indicators for this case in [indicators.csv](indicators.csv).
 
 | Indicator | Type | Role |
 | --- | --- | --- |
@@ -188,6 +189,7 @@ You can find all 13 indicators for this case in [indicators.csv](indicators.csv)
 | `davhub88[.]vercel[.]app` | domain | (no role) |
 | `josehub88[.]vercel[.]app` | domain | (no role) |
 | `165.140.86[.]190` | IP address | (no role) |
+| `default-configuration[.]vercel[.]app` | domain | (no role) |
 | `0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3` | wallet address | (no role) |
 
 ## Files
