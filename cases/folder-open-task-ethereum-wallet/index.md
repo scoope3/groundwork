@@ -58,6 +58,12 @@ Whoever controls the wallet can name a new server with one transaction, and no r
 
 The wallet is `0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3`. SafeDep's post of 2026-11-24 says it had been in use since 2026-09-04.
 
+### Fake fonts
+
+In other repositories the same kind of task starts `node` on a file that is named like a font. I read 76 different task files of this kind, saved on 2026-12-26 and found in 81 public repositories of 68 owners. Nearly all use names from the Font Awesome icon set, most often `fa-solid-900.woff2`, which many websites really have. The command first checks that `node` is there and then runs the font file as a script, and in 75 of the 76 files the terminal stays hidden. I treat these owners as victims too.
+
+I decoded one of these files. It is 27 KB of JavaScript behind 941 blanks and has no font in it. It asks the same five Ethereum servers as the script above, uses the same paths `/0x/cls` and `/0x/ls` and sends the same `Sec-V` header. The wallet is a different one, `0xa322E5f3D311D3080e6f0121063e9aDC2490Ef1a`, which SafeDep's post of 2026-09-30 names. This makes it likely that both belong to one campaign, though a copied kit would look the same. JFrog and OpenSourceMalware described fake fonts of this kind earlier in 2026.
+
 ## The repositories
 
 Most of the 579 repositories with known dates are older than this wave. None of them was created in December, and 39 were created since 2026-10-01.
@@ -99,7 +105,7 @@ OpenSourceMalware described these links on 2026-03-31 under the name TasksJacker
 
 ## Recap
 
-1. A repository carries a changed `.vscode/tasks.json` and a script without a file ending beside it.
+1. A repository carries a changed `.vscode/tasks.json` and a script, which has no file ending or is named like a font.
 2. Somebody opens the folder in VS Code, trusts it, and automatic tasks are allowed.
 3. The hidden task starts `node` on the script.
 4. The script reads the latest transaction of a wallet from a public Ethereum server and gets the address of the attacker's server from it.
@@ -118,6 +124,13 @@ The editor starts `node` with a file that has no ending. All three rows have to 
 | Sysmon | 1 | ParentImage | ends with `\Code.exe`. Editors built on VS Code have their own name here |
 | Sysmon | 1 | Image | ends with `\node.exe` |
 | Sysmon | 1 | CommandLine | matches `[\\/]\.vscode[\\/][^\\/.\s"]+"?\s*$` |
+
+`node` is started on a font file, which has no honest reason that I know of. Both rows have to match in one event, and the pattern matches all 151 `node` calls on a font in those 76 files:
+
+| Log | Event ID | Field | Value |
+|---|---|---|---|
+| Sysmon | 1 | Image | ends with `\node.exe` |
+| Sysmon | 1 | CommandLine | matches `\.(woff2?\|ttf\|otf\|eot)"?\s*$` |
 
 The script starts its hidden second process. Honest tools can do this too:
 
@@ -143,7 +156,7 @@ SafeDep and StepSecurity report that the script reaches its server over plain HT
 
 **If you have repositories on GitHub**
 
-- In GitHub's search box, search `user:YOURNAME path:.vscode folderOpen`, or `org:NAME` in place of `user:YOURNAME` for an organisation. Open every `tasks.json` it lists and look for a command that runs a file without an ending in `.vscode`.
+- In GitHub's search box, search `user:YOURNAME path:.vscode folderOpen`, or `org:NAME` in place of `user:YOURNAME` for an organisation. Open every `tasks.json` it lists and look for a command that runs a file without an ending in `.vscode`, or one that runs `node` on a font file.
 - The search leaves out forks and other branches. Run `git log --all -- .vscode` in each clone as well.
 
 **If you find the task**
@@ -170,13 +183,13 @@ SafeDep and StepSecurity report that the script reaches its server over plain HT
 | `tasks.json`, version 6 of 7 | `649a5ec8a10a98ae90d2406e200dbe5fc015fb6e187f98ec9cdcca41887fbf82` |
 | `tasks.json`, version 7 of 7 | `4a2c37f10998d86992da9aa23cc378b5e96aa616383dc57843e57bdd63852719` |
 
-The ten scripts that were checked all have different hashes, so none is listed.
+The ten scripts that were checked all have different hashes, so none is listed. The fake font I decoded has the SHA-256 `fb23a2532b38d50370ff156bcc79e1c60ded946aa33bcea15fd73f7a8dcd1366`.
 
 ## Unknowns
 
-I ran nothing and contacted no server of the attackers, so which server the wallet names today and what it sends are open. I did not look into how the attackers got into these repositories. StepSecurity says that other PolinRider victims reported a stolen GitHub token. I don't know how many of the 700 are among the 7,609 in the public count.
+I ran nothing and contacted no server of the attackers, so which server the two wallets name today and what it sends are open. I did not look into how the attackers got into these repositories. StepSecurity says that other PolinRider victims reported a stolen GitHub token. I don't know how many of the 700 are among the 7,609 in the public count.
 
-The Hacker News and OpenSourceMalware connect the campaign to North Korea. That is their finding, and I did not test it. The same wallet and paths make it likely that these repositories belong to PolinRider, though a copied kit would look the same.
+The Hacker News and OpenSourceMalware connect the campaign to North Korea. That is their finding, and I did not test it. The same wallet and paths make it likely that the repositories with the script in `.vscode` belong to PolinRider, though a copied kit would look the same.
 
 I found no count of people who opened one of these folders.
 
