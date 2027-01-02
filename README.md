@@ -4,7 +4,7 @@ Before anyone gets robbed, there is groundwork.
 
 This repository holds fifteen case write-ups on attacks that use GitHub repositories, PyPI packages and fake web pages. Each case has its indicators and advice for defenders, some have Sigma rules, and the same indicators are in a feed (CSV, MISP and a STIX-style bundle).
 
-Nine of the fifteen cases start at a bait repository on GitHub, one starts with PyPI and npm packages that copy real MCP servers, one starts in projects whose owners are probably victims themselves, and two start with public setup instructions for an AI tool. One starts with a stranger's comment under a GitHub issue, and one, going by one person's write-up, with a video that promises a free AI subscription.
+Ten of the sixteen cases start at a bait repository on GitHub, one starts with PyPI and npm packages that copy real MCP servers, one starts in projects whose owners are probably victims themselves, and two start with public setup instructions for an AI tool. One starts with a stranger's comment under a GitHub issue, and one, going by one person's write-up, with a video that promises a free AI subscription.
 
 ## The layers
 
