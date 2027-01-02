@@ -24,6 +24,8 @@ A case page lists the indicators of the case in a table with their type and role
 
 E-mail addresses are never in the table, because they may belong to victims. Lure repositories are left out when a case has more than 50 of them. A value that is very long or has unusual characters is left out too, and the table ends after 200 entries. The page says how many of each kind it leaves out. Every indicator is in `indicators.csv`, where it has a row with its scope, evidence type and `description` sentence.
 
+Scripts and programs are read as code. Where a sample was run in a sandbox, the page says so. Servers of the attackers are not contacted beyond fetching a page or file.
+
 ## Detection rules
 
 The Detection section of a case page lists artifacts by log, event ID, field and value, and some pages also carry Sigma rules. The rows and the rules are made from commands, scripts and program code that were read for the case. Some rows also rest on sandbox runs, on public records or on reports by other researchers, who are credited on the page. A rule that looks for text in a command or a script is matched against those collected texts, and a rule for another log, such as the registry, rests on the code alone. Every rule is then run over ordinary scripts and over events recorded on ordinary Windows computers, to see what it hits there by mistake. None of these steps shows that a rule fires during a real attack, so a rule keeps the status experimental until it is proven on recorded events of the behaviour it describes.

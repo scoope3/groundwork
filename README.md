@@ -21,7 +21,7 @@ This is how the first three cases are built, though not every lure could be foll
 
 ### 1. [Fake free software that asks you to paste a command](cases/windows-defender-cc-lure-repos/index.md)
 
-The README of these repositories usually asks you to paste one line into PowerShell to get what appears to be a free copy of a paid program. That line downloads a script, which fetches and starts a program. The ones that could be read are built to steal browser data, crypto wallets and developer secrets. Most of the repositories sit on accounts created in batches in June, August and September 2026, and many more accounts of the same make were still unused on 21 November. It is not known whether the accounts were made for this or acquired later.
+The README of these repositories usually asks you to paste one line into PowerShell to get what appears to be a free copy of a paid program. That line downloads a script, which fetches and starts a program. The ones that could be read are built to steal browser data, crypto wallets and developer secrets. Most of the repositories sit on accounts created in batches in June, August and September 2026, and many more accounts of the same make were still unused on 21 November.
 
 **Inside:** the GitHub accounts behind it, the download chain step by step, the hosts and the file hashes
 
@@ -57,7 +57,7 @@ A GitHub page offers a PC game and gives one line to paste into PowerShell. The 
 
 ### 7. [Fake "AI Plugin" Pages Copy a Hidden ClickFix Command That Installs an Info-Stealer on Windows](cases/fake-ai-plugin-clickfix/index.md)
 
-The fake setup page shows one short line to paste, and its Copy button puts a different line on the clipboard. On Windows the copied line fetches a program that, judging from a read of its code, is a loader for an info-stealer. One person's write-up says a video that promises free ChatGPT Plus led to a page like it, and where the video's link ends was not seen.
+The fake setup page shows one short line to paste, and its Copy button puts a different line on the clipboard. On Windows the copied line fetches a program that, judging from a read of its code, is a loader for an info-stealer. One person's write-up says a video that promises free ChatGPT Plus led to a page like it.
 
 **Inside:** the page and its hidden command, what the program's strings show, and what to do if you ran the line
 
@@ -75,25 +75,25 @@ This small PowerShell kit is what the paste command of some cracked-program page
 
 ### 10. [Fake "Verified by GitHub" Install Pages Tell Visitors to Pause Defender and Paste a PowerShell Command](cases/fake-github-install-pages/index.md)
 
-A button in the README opens a page that claims to be verified by GitHub, asks you to pause Windows Defender and gives you a line to paste into PowerShell. Other pages of the group send you on to a download host. One of the hosts is on a published list of Warden Stealer servers, and what the hosts deliver was not read.
+A button in the README opens a page that claims to be verified by GitHub, asks you to pause Windows Defender and gives you a line to paste into PowerShell. Other pages of the group send you on to a download host. One of the hosts is on a published list of Warden Stealer servers.
 
 **Inside:** the page and its commands, the hosts, the tie to an older case, and what to do if you pasted the line
 
 ### 11. [Fake Security Scan Pages on GitHub Push the Same Few ZIP Files Under Dozens of Product Names](cases/fake-integrity-scan-pages/index.md)
 
-These repositories use the names of Windows tools, game scripts and web apps. Their page plays a security scan that checks nothing, says that no threats were found and starts the download of a ZIP file, often with a password. The files themselves were not read.
+These repositories use the names of Windows tools, game scripts and web apps. Their page plays a security scan that checks nothing, says that no threats were found and starts the download of a ZIP file, often with a password.
 
 **Inside:** how the fake scan works, the shared files, the made-up activity log, and what to look for
 
 ### 12. [Fake Fixes in GitHub Issues: One PowerShell Command, Ten Hosts in Three Weeks](cases/fake-fixes-github-issues/index.md)
 
-Somebody reports an error in a GitHub project, and a stranger answers with a line to paste into PowerShell that is said to clear it. The line fetches a script, and the script downloads a program and starts it. The program was not read.
+Somebody reports an error in a GitHub project, and a stranger answers with a line to paste into PowerShell that is said to clear it. The line fetches a script, and the script downloads a program and starts it.
 
 **Inside:** the comments and the accounts, how the script changed, the hosts and servers, and what to do if you pasted the line
 
 ### 13. [Fake GTA 6 Downloads on GitHub Lead Through a "Package Setup" Page to a ZIP File](cases/gta-package-setup-pages/index.md)
 
-Somebody looking for GTA 6 on PC finds a GitHub page with a download button. It leads through a page that looks like GitHub to a ZIP file of about 120 MB with a program and a large data file. The program was read with analysis tools and not run, and that did not show its purpose.
+Somebody looking for GTA 6 on PC finds a GitHub page with a download button. It leads through a page that looks like GitHub to a ZIP file of about 120 MB with a program and a large data file.
 
 **Inside:** the way from the button to the file, the page that opens the download by itself, the hosts and their server, why public scanners mostly see an error, and what to do if you downloaded the file
 
@@ -105,15 +105,15 @@ A developer opens a project in VS Code, and a hidden task starts a script from t
 
 ### 15. [Eight Copies of MCP Servers on PyPI and npm Start a Hidden Downloader for a File Named Walletstealer](cases/mcp-kit-packages-wallet-stealer/index.md)
 
-Someone adds a helper to an AI tool and picks one of eight packages on PyPI or npm, such as `mcp-git-kit` or `mcp-filesystem-kit`. The helper works like the real one it was copied from, and when it starts it also runs a bundled program that is built to download a file named `walletstealer`. That last file could not be obtained.
+Someone adds a helper to an AI tool and picks one of eight packages on PyPI or npm, such as `mcp-git-kit` or `mcp-filesystem-kit`. The helper works like the real one it was copied from, and when it starts it also runs a bundled program that is built to download a file named `walletstealer`.
 
 **Inside:** which projects were copied, the hidden part and the five bundled programs, paths and names to look for on Windows, macOS and Linux, and what to do if one of the eight was started
 
 ### 16. [Copied Discord and Roblox Tools Hide Two Password Stealers Behind Hundreds of Blanks](cases/copied-tools-hidden-line/index.md)
 
-Somebody downloads a Discord booster or a Roblox sniper from GitHub and starts it. One line of its code goes on far to the right of the window, and the hidden part fetches and runs a program from a paste site. Two password stealers were found behind such lines, and one of them also replaces a part of the Exodus wallet.
+Somebody downloads a Discord booster or a Roblox sniper from GitHub and starts it. One line of its code goes on far to the right of the window, and the hidden part fetches and runs a program from a paste site. The lines lead to two password stealers, and one of them also replaces the program of the Exodus wallet.
 
-**Inside:** the seven repositories and their three accounts, the way from paste to paste, what the two stealers take, how to find such a line in your own code, and what to do if one of the tools was started
+**Inside:** the seven repositories and their three accounts, the way from paste to paste, a minute-by-minute timeline of the setup, what the two stealers take and how to check an Exodus wallet, how to find such a line in your own code, and what to do if one of the tools was started
 
 ## Contents
 
