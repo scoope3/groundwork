@@ -109,6 +109,12 @@ Someone adds a helper to an AI tool and picks one of eight packages on PyPI or n
 
 **Inside:** which projects were copied, the hidden part and the five bundled programs, paths and names to look for on Windows, macOS and Linux, and what to do if one of the eight was started
 
+### 16. [Copied Discord and Roblox Tools Hide Two Password Stealers Behind Hundreds of Blanks](cases/copied-tools-hidden-line/index.md)
+
+Somebody downloads a Discord booster or a Roblox sniper from GitHub and starts it. One line of its code goes on far to the right of the window, and the hidden part fetches and runs a program from a paste site. Two password stealers were found behind such lines, and one of them also replaces a part of the Exodus wallet.
+
+**Inside:** the seven repositories and their three accounts, the way from paste to paste, what the two stealers take, how to find such a line in your own code, and what to do if one of the tools was started
+
 ## Contents
 
 * `feed/` has the IOC feed, and each day with something new has its own set of files with what was first published that day (CSV, STIX-style JSON, MISP JSON). There is also a rolling 30-day CSV of what is published now. Every CSV row and every MISP attribute names its case and the evidence types behind it.
