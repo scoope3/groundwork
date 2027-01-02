@@ -1,0 +1,113 @@
+{
+ "Event": {
+  "info": "Groundwork daily feed 2027-01-02",
+  "threat_level_id": "2",
+  "analysis": "2",
+  "distribution": "3",
+  "Tag": [
+   {
+    "name": "tlp:clear"
+   }
+  ],
+  "Attribute": [
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/user745222/discord-boost-tool",
+    "to_ids": true,
+    "comment": "case copied-tools-hidden-line; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/user745222/discord-fake-verification-bot",
+    "to_ids": true,
+    "comment": "case copied-tools-hidden-line; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/user745222/discord-boost-bot",
+    "to_ids": true,
+    "comment": "case copied-tools-hidden-line; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/madboiY/discord-promo-gen",
+    "to_ids": true,
+    "comment": "case copied-tools-hidden-line; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/madboiY/discord-boost-bot-py",
+    "to_ids": true,
+    "comment": "case copied-tools-hidden-line; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ExclusiveTools/Discord-Fake-Vouches-tool",
+    "to_ids": true,
+    "comment": "case copied-tools-hidden-line; lure_repo"
+   },
+   {
+    "type": "url",
+    "category": "Network activity",
+    "value": "https://github.com/ExclusiveTools/Roblox-limited-sniper",
+    "to_ids": true,
+    "comment": "case copied-tools-hidden-line; lure_repo"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "84cba2ec22766566c729832738ac3a084be9eeb5f1faa9667761cabbfe546246",
+    "to_ids": false,
+    "comment": "case copied-tools-hidden-line; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "82e66eeb3514001a72c154ee624303aa940a2a879e2760052cb3bb1ddebc36f8",
+    "to_ids": false,
+    "comment": "case copied-tools-hidden-line; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "5df64ad6d2c6258f70c49c63692585e09be39af861e23841e903deb992e260a5",
+    "to_ids": false,
+    "comment": "case copied-tools-hidden-line; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "1e6941d798df3b5b4eb6ed79b6247c56c697008bcebcdb72d8edff6d8b2db965",
+    "to_ids": false,
+    "comment": "case copied-tools-hidden-line; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "0d4e9711c98113c012da81ea57844d8f1a6640d3ce496bfbc5879fbc8787a163",
+    "to_ids": false,
+    "comment": "case copied-tools-hidden-line; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "2ed1489f636ce16f39e55f810406ed053f25ad361c827432f9b3bd65a5281a57",
+    "to_ids": false,
+    "comment": "case copied-tools-hidden-line; file_hash"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "7e2983afa780c0f2ee77594759a0a4fca6395e249396a8f468c8949c00f797dc",
+    "to_ids": false,
+    "comment": "case copied-tools-hidden-line; file_hash"
+   }
+  ]
+ }
+}

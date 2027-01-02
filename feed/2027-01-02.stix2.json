@@ -1,0 +1,216 @@
+{
+ "type": "bundle",
+ "id": "bundle--bdfd5829-c210-578c-a23a-e66dd8ef6fd9",
+ "objects": [
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a76b09c7-a926-5c61-82de-0f5d13e4913f",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "url https://github.com/user745222/discord-boost-tool",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/user745222/discord-boost-tool']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b80b0b24-f07e-590a-8dab-bf779dd7bd97",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "url https://github.com/user745222/discord-fake-verification-bot",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/user745222/discord-fake-verification-bot']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7e139d97-2953-5e82-9ca7-e8772d0f7fb5",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "url https://github.com/user745222/discord-boost-bot",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/user745222/discord-boost-bot']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--926a8821-a20c-5539-92ba-4b3378e2928e",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "url https://github.com/madboiY/discord-promo-gen",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/madboiY/discord-promo-gen']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1c88b514-c6df-5b81-b787-4ef4fc1d5250",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "url https://github.com/madboiY/discord-boost-bot-py",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/madboiY/discord-boost-bot-py']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--35d68b71-ec7d-5bc0-b8e2-fc8f1f6cb7ca",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "url https://github.com/ExclusiveTools/Discord-Fake-Vouches-tool",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/ExclusiveTools/Discord-Fake-Vouches-tool']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--893f7f19-1cf7-581a-9c57-7c7fc115d619",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "url https://github.com/ExclusiveTools/Roblox-limited-sniper",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[url:value = 'https://github.com/ExclusiveTools/Roblox-limited-sniper']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c89c5ef7-f1af-5582-9a40-19a993ba136a",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "sha256 84cba2ec22766566c729832738ac3a084be9eeb5f1faa9667761cabbfe546246",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '84cba2ec22766566c729832738ac3a084be9eeb5f1faa9667761cabbfe546246']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--55d979f7-051b-55d1-ac67-c4a4d0c60556",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "sha256 82e66eeb3514001a72c154ee624303aa940a2a879e2760052cb3bb1ddebc36f8",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '82e66eeb3514001a72c154ee624303aa940a2a879e2760052cb3bb1ddebc36f8']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8cae940e-22f6-525d-ba99-59d7b62619a0",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "sha256 5df64ad6d2c6258f70c49c63692585e09be39af861e23841e903deb992e260a5",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '5df64ad6d2c6258f70c49c63692585e09be39af861e23841e903deb992e260a5']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--31773eeb-32b0-566a-83ad-c808e829a52b",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "sha256 1e6941d798df3b5b4eb6ed79b6247c56c697008bcebcdb72d8edff6d8b2db965",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '1e6941d798df3b5b4eb6ed79b6247c56c697008bcebcdb72d8edff6d8b2db965']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1b32b8e6-d398-560c-8d21-8ef2b6bad538",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "sha256 0d4e9711c98113c012da81ea57844d8f1a6640d3ce496bfbc5879fbc8787a163",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '0d4e9711c98113c012da81ea57844d8f1a6640d3ce496bfbc5879fbc8787a163']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2bdbf16c-bc34-58c6-9a50-30071378100b",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "sha256 2ed1489f636ce16f39e55f810406ed053f25ad361c827432f9b3bd65a5281a57",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '2ed1489f636ce16f39e55f810406ed053f25ad361c827432f9b3bd65a5281a57']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0dbe7809-d05f-5d52-93de-43220abcccb8",
+   "created": "2027-01-02T00:00:00.000Z",
+   "modified": "2027-01-02T00:00:00.000Z",
+   "name": "sha256 7e2983afa780c0f2ee77594759a0a4fca6395e249396a8f468c8949c00f797dc",
+   "pattern_type": "stix",
+   "valid_from": "2027-01-02T00:00:00.000Z",
+   "pattern": "[file:hashes.'SHA-256' = '7e2983afa780c0f2ee77594759a0a4fca6395e249396a8f468c8949c00f797dc']",
+   "labels": [
+    "malicious-activity",
+    "ai-devtool-supply-chain"
+   ]
+  }
+ ]
+}
