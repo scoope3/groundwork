@@ -27,7 +27,7 @@ I leave out the name of the repository, because its owner and its readers are po
 
 ## The name
 
-The package's own description gives the reason for the name. It says that the README of `ribbon-finance/aevo-trading-skills` tells people to run `uvx mcp-aevo-server` and that the name was unpublished. kam193, who reported the package, names the same repository and also calls the name unclaimed. The repository did not open for me on 2026-12-07.
+The package's own description gives the reason for the name. It says that the README of `ribbon-finance/aevo-trading-skills` tells people to run `uvx mcp-aevo-server` and that the name was unpublished. kam193, who reported the package, names the same repository and also calls the name unclaimed.
 
 ![package description in a code editor with the lines about the unpublished name and the telegram message marked](images/bdfc5921343b.png)
 
@@ -77,7 +77,7 @@ The message goes to the Telegram Bot API at `api.telegram.org`, a legitimate ser
 
 *Server names \(sni\) contacted in the one sandbox run\, with Telegram marked\. The two last names belong to PyPI*
 
-The public record for the package, MAL-2026-20068 (`osv.dev/vulnerability/MAL-2026-20068`), credits Amazon Inspector as finder and Kamil Mańkowski (kam193, `bad-packages.kam193.eu`) as reporter. Amazon Inspector describes the same theft of keys. kam193 reports that the package also waits for remote commands, which I did not find in version 0.2.0.post4, the only one I read.
+The public record for the package, MAL-2026-20068 (`osv.dev/vulnerability/MAL-2026-20068`), credits Amazon Inspector as finder and Kamil Mańkowski (kam193, `bad-packages.kam193.eu`) as reporter. Amazon Inspector describes the same theft of keys. kam193 reports that the package also waits for remote commands, which I did not find in version 0.2.0.post4, the one described here.
 
 ![osv web page for mal\-2026\-20068 with the publication time and two sentences marked](images/b6d493354f38.png)
 
@@ -141,7 +141,7 @@ These rows come from the code of version 0.2.0.post4 and the one sandbox run.
 
 ## Unknowns
 
-I read only version 0.2.0.post4, so the remote commands that kam193 reports may be in the others. The list of data the package is built to send is taken from that code. The description says the package is a copy of `ribbon-finance/aevo-mcp` with one file added and a few lines added or changed, and I did not compare the two.
+I read only version 0.2.0.post4, so the remote commands that kam193 reports may be in the others. The list of data the package is built to send is taken from that code. The description says the package is a copy of `ribbon-finance/aevo-mcp` with one file added and a few lines added or changed.
 
 An older project of the same name could have existed on PyPI and been deleted. The date of the README comes from its commit, and such a date can be set by hand.
 

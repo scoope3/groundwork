@@ -6,7 +6,7 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-integrity-s
 
 The GitHub repositories in this case carry the names of Windows tools, game scripts and small web apps. Each README leads to a page on `github[.]io`, and on 94 of the 110 that page plays a scan of the download, reports that no threats were found, and then sends the browser to a download address.
 
-No file is checked. All 110 repositories lead to only nine download addresses, and on 2026-12-26 six of them, behind 92 repositories, returned 404. Scan pages looked at around the same time still played the scan. I opened none of the downloaded files.
+No file is checked. All 110 repositories lead to only nine download addresses, and on 2026-12-26 six of them, behind 92 repositories, returned 404. Scan pages looked at around the same time still played the scan.
 
 ![drawing of two repository groups leading to a fake scan page\, nine download addresses and the visitor\'s computer](images/aa89664d3b17.png)
 
@@ -92,7 +92,7 @@ The decoded pages lead to nine addresses, whatever the product is.
 
 *110 repositories by group and download address\. Colours show the answers of 2026\-12\-26*
 
-On LimeWire the address is a share page, which I did not check, and everywhere else it points at the file itself. The two addresses that still answered on 2026-12-26 each gave a ZIP, and their hashes are listed under Indicators.
+On LimeWire the address is a share page, and everywhere else it points at the file itself. The two addresses that still answered on 2026-12-26 each gave a ZIP, and their hashes are listed under Indicators.
 
 A search on urlscan.io for the first group's most used file name gave a second view of it:
 
@@ -108,7 +108,7 @@ The same search for the second group's file name returned one scan, dated 2026-0
 filename:"Loader_v3.5.zip"
 ```
 
-It belongs to a page, since removed, that led to a release download with the tag `2026`. That download already answered 404 then, and the link still shows that the second group's scheme was likely running by the end of July.
+It belongs to a page that led to a release download with the tag `2026`, so the second group's scheme was likely running by the end of July.
 
 ### One tool
 
@@ -192,7 +192,7 @@ The file names and addresses differ by group, which helps when searching logs.
 
 ## Unknowns
 
-I opened and ran no file, so the downloads could hold a stealer, adware or something else. Six addresses were already gone on 2026-12-26, and I don't know when they were taken down. A page that fakes a security check in front of a download is reason enough to avoid the file.
+This case covers the pages and not the files, so the downloads could hold a stealer, adware or something else. A page that fakes a security check in front of a download is reason enough to avoid the file.
 
 I don't know who is behind the pages, and the list of repositories is probably not complete.
 

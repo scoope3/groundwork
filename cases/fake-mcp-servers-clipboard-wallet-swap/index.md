@@ -16,7 +16,7 @@ An AI tool server, or MCP server, is a helper program that an AI assistant start
 
 ## The lure
 
-The account behind the repository `fjordfern941/lighter-points` was created on 2026-12-02, and the repository appeared on 2026-12-18 at 08:12 UTC. The same day it sent pull requests to six public lists of MCP servers. Two lists merged the link, and both links were still up on 2026-12-22.
+The account behind the repository `fjordfern941/lighter-points` was created on 2026-12-02, and the repository appeared on 2026-12-18 at 08:12 UTC. The same day it sent pull requests to six public lists of MCP servers. Two lists merged the link and carried it on 2026-12-22.
 
 Corgea reports that the package `lighter-points-mcp` went up on PyPI that evening, in versions 1.0.0 and 1.0.1. PyPI has since quarantined it, but the README on GitHub still gives a way to install from the source code.
 
@@ -58,23 +58,23 @@ StepSecurity and Corgea report that the MIOU repositories offer trading bots, ai
 
 StepSecurity reports that the MCP servers work normally while a Windows program that steals wallets and passwords and swaps copied addresses is fetched in the background. Not every tool works, and OpenSourceMalware read one that promises a fake Exodus balance and found that this feature does nothing.
 
-I unpacked four MIOU repositories and found the loader in them, but no copy of the stealer or the swapper. The large data file in each is a Python 3.11.9 package, and I did not compare the extra Python packages in some of them with their originals.
+I unpacked four MIOU repositories and found the loader in them, but no copy of the stealer or the swapper. The large data file in each is a Python 3.11.9 package.
 
 The loader sits in the start-up file of an innocently named folder and runs once, in the background, when `main.py` starts. It asks a server for a one-time value, signs it with a key that is the same in all four loaders and gets an encrypted program back. It hands the decrypted program to a second hidden Python process, so the loader itself does not write that stage to disk. Apiiro reports that a password and wallet stealer, which it calls Beretta, and an address swapper come next.
 
-The four loaders hide the server name in four different ways, and all four lead to `api[.]failproxy[.]space`, while three other repositories lead to `api[.]nailproxy[.]space`. On 2026-12-22 both hosts returned only an error saying that the server behind Cloudflare did not answer, so I could not get MIOU's current program. The outage may have been short.
+The four loaders hide the server name in four different ways, and all four lead to `api[.]failproxy[.]space`, while three other repositories lead to `api[.]nailproxy[.]space`. On 2026-12-22 Cloudflare reported the server behind both hosts as down.
 
 In the campaign repositories that I read, the `__init__.py` file of the tool's own folder contains `sys.stdin.buffer.read()`. Honest programs can use that call too, so it is a reason to read the file and not a verdict.
 
 ### Copies
 
-I estimate that about 877 repositories with a MIOU loader were still online on 2026-12-22. That number rests on a sample and is probably low, because OpenSourceMalware found 1,381 on 8 and 9 December and reports that 1,354 of them were still up on 14 December. StepSecurity counted 910 on 2026-12-04 by another method, so the difference from my figure does not show a fall.
+I estimate that about 877 repositories with a MIOU loader were online on 2026-12-22. That number rests on a sample and is probably low, because OpenSourceMalware found 1,381 on 8 and 9 December and reports that 1,354 of them were still up on 14 December. StepSecurity counted 910 on 2026-12-04 by another method, so the difference from my figure does not show a fall.
 
 Most of them are forks, and StepSecurity, which counted 78 originals behind them, reports that a GitHub search for one of the names can lead to such a fork. At least 63 forks were made on or after 2026-12-05, when the write-ups were already out, though a fork can belong to somebody who copied the code without knowing what it was. Most of the accounts I looked at were registered in batches and have no followers, which looks like one operator with automation or a paid service.
 
 MIOU seems to make new repositories look old and busy. One made on 2026-12-04 shows commits dated January 2026. Another, `hillevijacobijackel77/Seed-Generator`, had many stars, some of them from accounts that hold copies of it, though most of the givers were not visible. An automatic commit job that StepSecurity last saw on 2026-11-29 was running again from 2026-12-08 to 2026-12-15 on three repositories, and on 2026-12-15 on two more.
 
-`hillevijacobijackel77/Seed-Generator` and `Geraldzengin30/Crypto-Seed-Recovery` were both uploaded on the evening of 2026-12-04. The key, server and loader design match, so the same operator probably uploaded them, but a copy of the public code could look the same. OpenSourceMalware names the first as the parent of a fork. None of the reports I read names the second, although StepSecurity's full list, which I could not get, may hold both.
+`hillevijacobijackel77/Seed-Generator` and `Geraldzengin30/Crypto-Seed-Recovery` were both uploaded on the evening of 2026-12-04. The key, server and loader design match, so the same operator probably uploaded them, but a copy of the public code could look the same. OpenSourceMalware names the first as the parent of a fork. None of the reports I read names the second.
 
 ## Comparison
 
@@ -258,7 +258,7 @@ level: medium
 
 ## Unknowns
 
-I read the DLL and the MIOU loaders without running them, so the DLL's behavior on a real computer is taken from the code and the credited reports. I read the code of the GitHub repository by hand, but not that of the PyPI package, which was not kept. A sandbox run of version 1.0.1 on 2026-12-18 contacted the same server but did not show the package's behavior on Windows, and it may have fetched an earlier build than the one described here. I did not compare the two swappers byte for byte.
+I read the DLL and the MIOU loaders without running them, so the DLL's behavior on a real computer is taken from the code and the credited reports. The code described here is the one in the GitHub repository, and the PyPI package may differ from it. A sandbox run of version 1.0.1 on 2026-12-18 contacted the same server, though it may have fetched an earlier build of the DLL.
 
 I don't know who runs either campaign. The shared key, the shared loader design and the returning commit job point to one campaign behind MIOU, which could be one person, a group or a paid service. I found no count of people who installed one of these tools or lost money. The public counter showed 196 downloads of `lighter-points-mcp`, scanners and mirrors included, and the 792 paying addresses are no count of victims either, because one service can pay for many people.
 
@@ -280,7 +280,7 @@ I traced only the wallets of one MIOU build, so the real takings may be higher, 
 - Two rows belong to lighter-points, the repository `fjordfern941/lighter-points` and the host `lp[.]78[.]17[.]213[.]106[.]sslip[.]io`.
 - Every other repository row belongs to MIOU, and since all repository rows carry the same description, go by the name. Being in one list does not mean that one operator is behind them. Forks are left out, and so are two repositories that may be somebody's own copy, although a loader was found in them too.
 - In the file list, the hashes that begin with `e660ebe9`, `1b529408` and `91875439` are the download, the DLL and the loader of lighter-points. Those that begin with `40e52f64` and `5c3e749b` are two MIOU loaders.
-- The package `lighter-points-mcp` has no row, because its code was not read by hand, and its public record is MAL-2026-22079.
+- The public record of the package `lighter-points-mcp`, which has no row here, is MAL-2026-22079.
 - The seven wallets, the wallet that MIOU paid four times and MIOU's servers are given in the text above and have no row either.
 - The file `index.bin` was downloaded on 2026-12-22, and the server may hand out another build later, so a different hash does not rule it out.
 

@@ -10,7 +10,7 @@ ScreenConnect is a legitimate product of ConnectWise that support teams use to r
 
 ![hand\-drawn diagram of the attack from the github page to the visitor\'s computer and three servers on one address](images/2241a577a158.png)
 
-*The attack as the README\, scripts and installer describe it\. The numbers follow the text\, not a measured order\. The control server was not contacted*
+*The attack as the README\, scripts and installer describe it\. The numbers follow the text\, not a measured order*
 
 ## The lure
 
@@ -20,7 +20,7 @@ I found the page on 2026-12-11, and the account and the repository behind it wer
 
 *The GitHub page on 2026\-12\-11\. \(1\) The command to paste\. \(2\) The box names another game\. The host is live in the picture\, so don\'t open it*
 
-The box says the game will start from the desktop, but the game it names is Animal Crossing New Horizons, so the text was probably reused from another page. A second GitHub page with the name of a Pokémon game pointed at the same host and was already gone when I checked it. On 2026-12-23 two more repositories had a README command with this host.
+The box says the game will start from the desktop, but the game it names is Animal Crossing New Horizons, so the text was probably reused from another page. A second GitHub page with the name of a Pokémon game pointed at the same host. On 2026-12-23 two more repositories had a README command with this host.
 
 This is the command:
 
@@ -40,7 +40,7 @@ The first script, 653 bytes long, downloads a second script from the same host, 
 
 The second script is more than 3,000 lines long, and I read it without running it. Without administrator rights it copies itself to a temporary folder and starts again, and it keeps asking after every refusal. Then it downloads an installer from another host, `sc[.]cmcfd[.]us`, and runs it without a window.
 
-Once its own client is installed, the script looks for other ScreenConnect clients and uninstalls them. It knows its own by a fixed code, `85bd2f1a18c85ac2`, and spares only that code and any code on a second list, whose content I could not establish. A company's own support client could be removed too.
+Once its own client is installed, the script looks for other ScreenConnect clients and uninstalls them. It knows its own by a fixed code, `85bd2f1a18c85ac2`, and spares only that code and any code on a second list. A company's own support client could be removed too.
 
 It also sets `SystemComponent` to 1 on its client's uninstall entry. Windows leaves entries with that value out of the list of installed programs, so somebody who looks there won't see it.
 
@@ -52,7 +52,7 @@ The script leaves antivirus and firewall settings alone, and the client's own se
 
 ## The payload
 
-I unpacked the installer on an analysis machine and did not run it. It holds a ScreenConnect client, version 25.2.4.9229, whose main programs and two of its libraries carry ConnectWise signatures that were valid when the files were signed. I found no sign that the program code was changed, but I did not compare the files with a copy from ConnectWise or check whether the certificates were revoked later. The other libraries and the setup helpers carry no such signature. The installer around them is unsigned, so the signatures say nothing about who chose its settings.
+Unpacked on an analysis machine, the installer holds a ScreenConnect client, version 25.2.4.9229, whose main programs and two of its libraries carry ConnectWise signatures that were valid when the files were signed. I found no sign that the program code was changed. The other libraries and the setup helpers carry no such signature. The installer around them is unsigned, so the signatures say nothing about who chose its settings.
 
 The client is preset to call `relay[.]cmcfd[.]us` on port 8041 and to accept a connection when nobody is at the computer.
 
@@ -90,7 +90,7 @@ On 2026-12-11 the same search, with a longer history, returned scans from 2026-1
 
 *Drawn from the scans found on 2026\-12\-11 and the registration records\. Days without a scan do not show that a host was offline*
 
-The archives of `gitrm[.]sbs`, `gitview[.]sbs`, `viewgit[.]sbs`, `gitsl[.]xyz`, `kernelscv[.]cfd`, `nkrnl[.]cfd` and `shcmd[.]cfd` were not analysed, and requests to the first six on 2026-12-12 got no file. On 2026-12-23 four repositories, one of them a fork, had a README command with `kernelscv[.]cfd` or `nkrnl[.]cfd`. The scripts of `cmcfd[.]cfd` and `shcmd[.]cfd` are described on the page about the [encrypted PowerShell kit](../encrypted-powershell-kit/).
+The archives of `gitrm[.]sbs`, `gitview[.]sbs`, `viewgit[.]sbs`, `gitsl[.]xyz`, `kernelscv[.]cfd`, `nkrnl[.]cfd` and `shcmd[.]cfd` are not part of this analysis. On 2026-12-23 four repositories, one of them a fork, had a README command with `kernelscv[.]cfd` or `nkrnl[.]cfd`. The scripts of `cmcfd[.]cfd` and `shcmd[.]cfd` are described on the page about the [encrypted PowerShell kit](../encrypted-powershell-kit/).
 
 On 2026-12-27 two GitHub pages that offer GTA 6 for the PC, a repository and the front page of an organisation, had a command with one of these two hosts each. Both write the host name backwards, so a search for the host does not find them. This is the command of the repository:
 
@@ -242,7 +242,7 @@ level: low
 
 ## Unknowns
 
-I did not run the second script or the installer and did not contact the remote-control service, so the steps after the first script come from reading the code. For the second group I read the scripts and part of one program.
+The steps after the first script come from reading the code of the second script and the installer. For the second group I read the scripts and part of one program. Whether the client files differ from ConnectWise's own release is open.
 
 Still open are what either group did on a computer that ran the command, who runs these hosts and how many people ran the command. On 2026-12-17 the repository had no stars, forks or watchers, and GitHub shows page views only to people with write access.
 

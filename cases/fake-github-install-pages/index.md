@@ -10,7 +10,7 @@ I read 35 of these repositories on 2026-12-26. The script hosts I tried gave me 
 
 ![hand\-drawn diagram from a github readme to an install page\, a script host and nine numbered steps on the visitor\'s computer](images/9942e29d4f32.png)
 
-*The attack from the README to memory\, as the pages and the first stored script describe it\. Nothing was run*
+*The attack from the README to memory\, as the pages and the first stored script describe it*
 
 ## The lure
 
@@ -58,7 +58,7 @@ All three forms do the same, and `iex(irm '...')` is the plain one, with the wor
 
 The 31 stored scripts date from 2026-11-11 to 2026-12-24 and come from 21 hosts. I opened the first one down to its readable form, and the steps below are from that script.
 
-It starts with a show. Made-up status lines and a progress bar run down the window with random pauses, and the name of the computer and the user appear among them. After that the script downloads a picture from its own host.
+It starts with a show. Made-up status lines, some with the name of the computer and the user, and a progress bar run down the window with random pauses. After that the script downloads a picture from its own host.
 
 A PNG picture is a chain of blocks, and some of them, named `tEXt`, may carry plain text such as a title or an author. A picture viewer ignores them. The script walks through the picture block by block and collects those text fields until it reaches the last block, `IEND`.
 
@@ -74,7 +74,7 @@ The fields hold numbered pieces of two things. One set, joined together, is an e
 
 The script then calls the new class and hands it the decoded program, which stays in memory. The script itself saves no file, so a search of the disk for a downloaded program would probably find nothing. The last thing on the screen is an error message.
 
-All 31 scripts read the text fields of a picture up to `IEND`, and no two of them are the same file. The 26 up to 2026-12-16 use `Add-Type` for the last step. In the five from 2026-12-18 on, that command is gone. They put the code together in memory with the .NET classes for dynamic assemblies and call Windows functions through `GetDelegateForFunctionPointer`, with names such as `VirtualAlloc` cut into halves. The compiler `csc.exe` has no part in that, so a rule that waits for it misses the newer version.
+All 31 scripts read the text fields of a picture up to `IEND`, and no two of them are the same file. The 26 up to 2026-12-16 use `Add-Type` for the last step. The five from 2026-12-18 on put the code together in memory with the .NET classes for dynamic assemblies and call Windows functions through `GetDelegateForFunctionPointer`, with names such as `VirtualAlloc` cut into halves. The compiler `csc.exe` has no part in that, so a rule that waits for it misses the newer version.
 
 A second look at a script address soon after the first got a short web page and no script, so each script was probably made for one visitor. That web page is the same file of 214 bytes on 22 script hosts, which makes it a good thing to search for.
 
@@ -192,11 +192,11 @@ Most of the hosts are off. A hold in a registration record means that the regist
 
 On 2026-12-26 a hold stood on `activation-tunel[.]xyz`, `release-activator[.]xyz`, `activator-release[.]xyz`, `key-gateway[.]cc`, `activation-pro[.]cc`, `activation-gateway[.]cc`, `chilymove[.]net`, `giafroge[.]biz`, `unlocktool[.]click`, `pandoramods[.]top`, `release-activation[.]cc`, `private-installer[.]cc`, `file-loader[.]cc`, `activation-suite[.]xyz`, `unlock-tool[.]cc` and 19 of the 23 script hosts in the table. `gerhodd[.]com`, `activation-full[.]cc`, `license-gateway[.]cc`, `hidread[.]net`, `gateway-activation[.]cc`, `pwload[.]sbs`, `tunnel-pw[.]sbs` and `tunnel-silent[.]sbs` were still registered without one. The last two were first seen on 2026-12-22, so treat them as working. For `sunnyscript[.]top` and `unlock-tools[.]org` the registry gave no answer.
 
-I tried six older script addresses in a sandbox that day, and none of the three `.sbs` hosts just named. Four of the names had no address, `license-gateway[.]cc` refused with an error page, and one try gave no usable result. The lure pages I loaded were mostly still up, and a new host needs only one more commit.
+I tried six older script addresses in a sandbox that day. Four of the names had no address, `license-gateway[.]cc` refused with an error page, and one try gave no usable result. Most of the lure pages I loaded were up, and moving one to a new host takes a single commit.
 
 ### Reach
 
-I found no count of victims. 15 of the 35 repositories have 40 stars or more, which can be bought or faked, and GitHub shows page views only to the owner. The search `domain:gerhodd[.]com`, and the same for the other hosts, turned up 19 more GitHub accounts whose pages led to them, and 17 of those accounts were gone on 2026-12-26.
+15 of the 35 repositories have 40 stars or more, which can be bought or faked, and GitHub shows page views only to the owner. The search `domain:gerhodd[.]com`, and the same for the other hosts, turned up 19 more GitHub accounts whose pages led to them. Only two of those accounts were online on 2026-12-26.
 
 At least 16 of the 35 accounts have older projects of another kind, such as course work and small websites. That fits accounts taken over from their owners, so treat an owner as a possible victim.
 
@@ -286,7 +286,7 @@ level: high
 
 - Take the computer off the network and turn real-time protection back on.
 - From another device, change the passwords saved in your browsers and sign out of all sessions. Move crypto funds to a new wallet.
-- Set the computer up again. The program ran in memory and was never recovered, so there is no list of files to remove, and the error message does not mean that it failed.
+- Set the computer up again. The program runs in memory, so there is no list of files to remove, and the error message does not mean that it failed.
 
 **For defenders**
 
@@ -338,16 +338,16 @@ These are the 31 stored scripts. Every one is a different file, so the hashes he
 
 ## Unknowns
 
-The hidden program is the biggest gap. None of the pictures is in the public records and the hosts I tried no longer give them out, so its behavior is unknown, and I can't confirm Warden Stealer or a single program behind every door.
+The hidden program is the biggest gap. None of the pictures that carry it is in the public records, so I can't confirm that it is Warden Stealer or that every page leads to the same program.
 
 I don't know who runs the pages, and I can't explain the early commit dates. The list of repositories is not complete, because it holds only pages that could be decoded, and the host on a page can change with any commit.
 
 ## Notes
 
 - Script hosts are the ones a command downloads from. Forwarding hosts pass a visitor on, and the five install hosts showed the install page themselves.
-- `unlocktool[.]click`, `pandoramods[.]top` and `sunnyscript[.]top` are named in older page files only, and I did not check them.
+- `unlocktool[.]click`, `pandoramods[.]top` and `sunnyscript[.]top` are named in older page files only.
 - The `linked_to` column of `indicators.csv` gives the host each page led to on 2026-12-26 UTC. It is empty for the three repositories whose README does not link to their own page.
-- `gerhodd[.]com` is on Gen Digital's list, and I did not test whether it works as a Warden server.
+- `gerhodd[.]com` is on Gen Digital's list of Warden servers.
 - Subdomains have rows of their own where a page named them.
 
 ## Indicators

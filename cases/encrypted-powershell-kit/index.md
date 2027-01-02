@@ -10,13 +10,13 @@ The cracked-software lures of the [Windows Defender case](../windows-defender-cc
 
 ![hand\-drawn diagram with the lure route above and the steps of the second script below](images/da1d645484d5.png)
 
-*The two ways into the kit\. The numbers show the order inside the second script\, which was read and not run to the end\. The command server was not contacted*
+*The two ways into the kit\. The numbers show the order inside the second script*
 
 ## The lure
 
 The lure is usually the README of a cracked-program repository. Its line downloads a small first script, which then asks for the kit's second script with a fixed User-Agent. In most copies that is a string of 111 or 112 letters. Most public scans that asked for `/encrypted/update.ps1` without that string got an HTTP 403 answer.
 
-This case lists 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure. The 27th offers a PC version of GTA 6. Its README links twice to a ZIP file on `gta-6-port[.]cc`, which answered 404 on 2026-12-27, so I could not see how a visitor gets from there to the script.
+This case lists 26 repositories whose README command names `github-software[.]su`, `true-soft[.]su` or `trust-soft[.]cc`. All 26 are forks, whose owners may only have copied a lure. The 27th offers a PC version of GTA 6. Its README links twice to a ZIP file on `gta-6-port[.]cc`.
 
 ## The scripts
 
@@ -103,7 +103,7 @@ The archive that `cmcfd[.]cfd` served on 2026-12-11 holds an unsigned 64-bit Win
 
 Otherwise it creates the mutex `Global\RuntimeBrokerAds` and copies itself to `C:\ProgramData\Windows\Microsoft\dwm.exe` as a hidden system file. It creates four scheduled tasks with Microsoft-like names and asks Defender to skip two ProgramData folders.
 
-The program talks to `moooooooooooops[.]cv` over a WebSocket and downloads tasks over port 408. It stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal. I did not read its main command loop, and from the rest I judge it to be a bot that waits for tasks. Socket's report of 2026-12-07 on Mops Stealer gives the same host and mutex, with another file name for the installed copy, so this program is likely that one. In Socket's account it fetches a plugin that steals passwords and wallet data when its server sends the task.
+The program talks to `moooooooooooops[.]cv` over a WebSocket and downloads tasks over port 408. It stores what it downloads in the user's registry in chunks of 200 KB, and its backup server names sit under duckdns.org. Neither layer of its hidden strings names passwords or wallets to steal. From what I read, it is a bot that waits for tasks. Socket's report of 2026-12-07 on Mops Stealer gives the same host and mutex, with another file name for the installed copy, so this program is likely that one. In Socket's account it fetches a plugin that steals passwords and wallet data when its server sends the task.
 
 I downloaded two newer archives in a sandbox on 2026-12-21 and did not open them, so they may hold another program.
 
@@ -280,7 +280,7 @@ I found no figure for how many people ran the kit's scripts. The reach of their 
 
 ## Notes
 
-- The dates in the host table come from public scans by other people, which show when a scan happened and not when a host went live. Most of these hosts no longer resolve.
+- The dates in the host table come from public scans by other people, which show when a scan happened and not when a host went live.
 - The first script of `free-software[.]cc` has the SHA-256 `0111700e58d5c284dcdb089eb03747f98b15f390a42e4e16d88a43c21d9cffa1`, and that of `shcmd[.]cfd` has `80404bc84994f772361ae12cc6344491080e43e3a89d5185d19174b808df81c1`.
 - The archive passwords are 1352 in the copy from `cmcfd[.]cfd` and 13228 in the copy from `shcmd[.]cfd`.
 

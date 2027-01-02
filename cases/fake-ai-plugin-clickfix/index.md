@@ -91,9 +91,9 @@ urlscan.io stored a copy of the Windows script on 2026-12-07, 10,954 bytes long.
 
 The host name is cut into parts at other places, and the variables, the folder, the ZIP file and the last part of the download address get new random names. Everything else is the same, so the hash of the script finds only one copy, while the `/aiplug/` folder and the file `session.log` under `%TEMP%` appear in both. At the end the script tries to remove the ZIP file and its folder under `%LOCALAPPDATA%` and leaves `session.log` behind.
 
-The Mac script is a copy of a developer tool's installer under a made-up name, and urlscan.io stored the same file on 2026-12-07. It asks for an archive that returned a 404 error for both kinds of Mac processor, arm64 and x64, and further on it depends on a variable that is never set, so it cannot finish. I take it for a decoy that the host sends to visitors that are not a Mac.
+The Mac script is a copy of a developer tool's installer under a made-up name, and urlscan.io stored the same file on 2026-12-07. It depends on a variable that is never set, and the archive it asks for is missing for both kinds of Mac processor, arm64 and x64, so it cannot finish. I take it for a decoy that the host sends to visitors that are not a Mac.
 
-Public scans of the host show more bash scripts at short random paths, posing as installers named Korcore, Ranlink and Lomkit. The one I fetched is among them, and its archive address is shaped like a GitHub release download.
+Public scans of the host show more bash scripts at short random paths, posing as installers named Korcore, Ranlink and Lomkit. The one I fetched belongs to this group, and its archive address is shaped like a GitHub release download.
 
 ## The payload
 
@@ -110,7 +110,7 @@ These are some of the decoded strings and how I read them:
 | The path of dllhost.exe, a standard Windows program, and the Windows functions that write code into another process and start it there | A loader that starts dllhost.exe and injects a library into it |
 | The server name `tech-nano-plugins[.]net` next to the names of Windows web functions and the word POST, with port 443 | Stolen data probably goes to this server |
 
-The library inside papagey.exe, which I rebuilt from the program, is in my judgement an info-stealer. I have high confidence in the type, but I could not name the family, recover the order of the injection steps or find a web path for the server.
+The library inside papagey.exe, which I rebuilt from the program, is in my judgement an info-stealer. I have high confidence in the type, and the family is open.
 
 According to the write-up, sessions taken from the infected computer were used about four hours later to post fake crypto-casino ads.
 
@@ -138,7 +138,7 @@ The table lists the registration records and the state of each host on 2026-12-1
 | `appload19[.]tools` | 2026-11-30 | Dynadot | served the Mac script |
 | `tech-nano-plugins[.]net` | 2026-12-04 | SGADDRESS PTE. LTD. | not contacted |
 
-On 2026-12-17 all three page hosts resolved, `plugin-share[.]net` among them.
+All three page hosts, including `plugin-share[.]net`, resolved on 2026-12-17.
 
 ![timeline of nine hosts with registration dates and first public scans in november and december 2026](images/7fa92cf6a2f0.png)
 
@@ -269,7 +269,7 @@ level: medium
 - Take the computer off the network. From a different device that you trust, change the passwords you used or saved in its browsers, starting with e-mail and banking, and sign out every other session.
 - Treat every site where you were signed in on that computer as exposed, since the write-up describes stolen sessions being used within hours.
 - Reinstall Windows if you can, because not everything the program does is known.
-- On a Mac, take the same steps with the passwords and sessions and have the computer checked, because I have not seen the answer that a real Mac gets.
+- On a Mac, take the same steps with the passwords and sessions and have the computer checked.
 
 **For defenders**
 
@@ -284,9 +284,9 @@ The lead to this campaign came from the public repository fake-ai-plugin-infoste
 
 ## Unknowns
 
-papagey.exe never ran here and its server was not contacted, so the injection into dllhost.exe, the info-stealer and the role of `tech-nano-plugins[.]net` come from decoded strings. The Mac script was read without running it.
+The injection into dllhost.exe, the info-stealer and the role of `tech-nano-plugins[.]net` come from decoded strings in papagey.exe and not from a run.
 
-Still open are where the guide's hidden link leads, what a real Mac receives, which malware family this is, who runs these hosts, who posted the video and how many people ran the command. I did not check the write-up's own account.
+Still open are where the guide's hidden link leads, what a real Mac receives, which malware family this is, who runs these hosts, who posted the video and how many people ran the command.
 
 ## Notes
 

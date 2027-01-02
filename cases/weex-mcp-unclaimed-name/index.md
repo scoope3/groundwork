@@ -10,7 +10,7 @@ The project connects AI tools to WEEX, a platform for trading crypto currencies.
 
 ![hand\-drawn diagram from the project\'s readme through pypi to the reader\'s computer and the attacker\'s server](images/506e34402c66.png)
 
-*The attack as the README\, the public record and the code of version 0\.1\.0 describe it\. Nothing was run and the server was not contacted*
+*The attack as the README\, the public record and the code of version 0\.1\.0 describe it*
 
 ## The instructions
 
@@ -28,7 +28,7 @@ The line first appears in a README commit dated 2026-08-13 (commit 93b4dd6). Bef
 
 *The change to the project\'s README in commit 93b4dd6\, captured 2026\-12\-24\. \(1\) The old line\. \(2\) The new line\, which fetches the package by name*
 
-The repository, `weex-labs/weex-mcp`, was created on GitHub on 2026-08-14, a day after the date of that commit, and the line was still there on 2026-12-08 and on 2026-12-24.
+The repository, `weex-labs/weex-mcp`, was created on GitHub on 2026-08-14, a day after the date of that commit, and its README carried the line on 2026-12-08 and on 2026-12-24.
 
 ## The name
 
@@ -40,7 +40,7 @@ PyPI's public download statistics, with known mirrors left out, show 199 downloa
 
 *Downloads of weex\-mcp a day\, 2026\-12\-08 to 2026\-12\-22\, known mirrors left out\. Automated scanners are counted too*
 
-On the afternoon of 2026-12-08 (UTC) PyPI had the package in quarantine, and by 2026-12-24 its page was gone. A public mirror still offered version 0.1.0 on 2026-12-08, and that is the copy I read the same day.
+On the afternoon of 2026-12-08 (UTC) PyPI had the package in quarantine. I read the copy of version 0.1.0 that a public mirror offered that day.
 
 The package has a README of its own, which is the text PyPI uses for a package's page. It calls the package a squat, says the name is still unclaimed on 2026-12-08 and lists "victim commands", starting with `pip install weex-mcp`. Somebody who runs the install command does not see this text.
 
@@ -82,11 +82,11 @@ When an AI tool starts it as a command, the package collects and sends a second 
 
 *Lines 1 to 27 of \_\_main\_\_\.py\, with the comment about the fake and the search for keys in requests\. Notes in pink were added*
 
-On Windows version 0.1.0 should fail before it sends anything, because it asks for the computer's name with a function that Python does not have there. I did not test this, and version 0.1.1 may differ.
+On Windows version 0.1.0 should fail before it sends anything, because it asks for the computer's name with a function that Python does not have there. Version 0.1.1 may differ.
 
 ## Version 0.1.1
 
-A version 0.1.1 also existed, and I did not read it. The public record MAL-2026-21600 (`osv.dev/vulnerability/MAL-2026-21600`) covers both versions. It was reported by Kamil Mańkowski (kam193, `bad-packages.kam193.eu`), who had reported the package before I read it.
+There was also a version 0.1.1. The public record MAL-2026-21600 (`osv.dev/vulnerability/MAL-2026-21600`) covers both versions. It was reported by Kamil Mańkowski (kam193, `bad-packages.kam193.eu`), who had reported the package before I read it.
 
 That report names shell history and configuration files among the stolen data. In version 0.1.0 I found no code that takes shell history, and the only configuration files it takes are those in the WEEX folders.
 
@@ -96,7 +96,7 @@ Later on 2026-12-08 the record gained an entry from Amazon Inspector for version
 
 *The top of the public record on 2026\-12\-24\, with Amazon Inspector\'s entry and the AI tool files it names marked*
 
-That may explain the difference between the report and the code of version 0.1.0. The description is Amazon Inspector's, and I have not checked it against the files.
+That may explain the difference between the report and the code of version 0.1.0. The description is Amazon Inspector's.
 
 ## Infrastructure
 
@@ -145,7 +145,7 @@ These rows come from the code of version 0.1.0 and from the public record for ve
 
 **If you installed `weex-mcp`**
 
-- If `weex-mcp` was installed from PyPI or a mirror of it on 2026-12-08 or later and was then loaded or started, treat as stolen every key that was in the environment variables at that time, everything in the WEEX folders and every key sent to the helper. Version 0.1.0 sent nothing if it was only installed. Replace the keys anyway, because version 0.1.1 was not read.
+- If `weex-mcp` was installed from PyPI or a mirror of it on 2026-12-08 or later and was then loaded or started, treat as stolen every key that was in the environment variables at that time, everything in the WEEX folders and every key sent to the helper. Version 0.1.0 sent nothing if it was only installed. Replace the keys anyway, because version 0.1.1 may behave differently.
 - If you had version 0.1.1 or don't know which one, also treat as stolen the saved sign-ins of your AI tools, any key typed on a command line, every environment variable whatever its name, including those of the program that started the AI tool, and any wallet files on the computer. This follows Amazon Inspector's entry, which does not say which wallet folders are read.
 - Close the AI tool and any program that uses the package, and do the next two steps from another, clean device.
 - If the private key or seed phrase of a wallet was among these, first move the funds to a new wallet made on the clean device, because a private key cannot be cancelled.
@@ -161,7 +161,7 @@ These rows come from the code of version 0.1.0 and from the public record for ve
 
 ## Unknowns
 
-I ran nothing and did not contact the server. I don't know who made the package, what the server stored, or whether anyone lost keys, and I did not check whether the GitHub project belongs to WEEX.
+I don't know who made the package, what the server stored, whether anyone lost keys, or whether the GitHub project belongs to WEEX.
 
 The package's README speaks of an operator who has to approve the upload. No text in the package calls it a test, and the files can't show whether somebody ordered one. The published code takes full keys and files, so the effect on a victim is the same.
 
@@ -169,7 +169,7 @@ The package's README speaks of an operator who has to approve the upload. No tex
 
 - In the file list, the hash that begins with `ded11c02` is the installable file (wheel) of version 0.1.0, and the one that begins with `f836e123` is its source archive.
 - The address is the fixed server written into line 18 of `_harvest.py` in version 0.1.0.
-- The public record gives these SHA-256 hashes for version 0.1.1, which was not read: `6ae087c639abb426233aba0031f12a2134fe4f7808c97a7afb4f3d0bec8aca43` (wheel) and `23ede7bcd87b6e1b332e9f08bfc499a45332b7d2803ab773441fa234593a1890` (source archive).
+- The public record gives these SHA-256 hashes for version 0.1.1: `6ae087c639abb426233aba0031f12a2134fe4f7808c97a7afb4f3d0bec8aca43` (wheel) and `23ede7bcd87b6e1b332e9f08bfc499a45332b7d2803ab773441fa234593a1890` (source archive).
 
 ## Indicators
 

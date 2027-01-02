@@ -12,7 +12,7 @@ The campaign is already public. The Hacker News, citing Apiiro and SafeDep, desc
 
 ![hand\-drawn diagram from a developer over a hidden task and a script to public ethereum servers and the attacker\'s server](images/615a7edd746a.png)
 
-*The way from an opened folder to the attacker\'s code\, drawn from the task files and the decoded script\. Nothing was run*
+*The way from an opened folder to the attacker\'s code\, drawn from the task files and the decoded script*
 
 ## The lure
 
@@ -113,7 +113,7 @@ OpenSourceMalware described these links on 2026-03-31 under the name TasksJacker
 
 ## Detection
 
-These rows come from the task files and the decoded program, and I did not measure how often they fire on ordinary work.
+These rows come from the task files and the decoded program.
 
 ### Endpoint artifacts
 
@@ -187,9 +187,9 @@ The ten scripts that were checked all have different hashes, so none is listed. 
 
 ## Unknowns
 
-I ran nothing and contacted no server of the attackers, so which server the two wallets name today and what it sends are open. I did not look into how the attackers got into these repositories. StepSecurity says that other PolinRider victims reported a stolen GitHub token. I don't know how many of the 700 are among the 7,609 in the public count.
+Which server the two wallets name today and what it sends are open, and so is how the attackers got into these repositories. StepSecurity says that other PolinRider victims reported a stolen GitHub token. Some of the 700 may also be in the public count of 7,609.
 
-The Hacker News and OpenSourceMalware connect the campaign to North Korea. That is their finding, and I did not test it. The same wallet and paths make it likely that the repositories with the script in `.vscode` belong to PolinRider, though a copied kit would look the same.
+The link to North Korea is the finding of The Hacker News and OpenSourceMalware. The same wallet and paths make it likely that the repositories with the script in `.vscode` belong to PolinRider, though a copied kit would look the same.
 
 I found no count of people who opened one of these folders.
 

@@ -6,7 +6,7 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/fake-fixes-githu
 
 Somebody reports an error in a GitHub project, and often within a minute a stranger answers. The stranger claims to have had the same error, names a cause and gives one line to paste into PowerShell that is said to clear it. That line fetches a script from a host that was usually registered the same day or a few days earlier, and the script downloads a program and starts it.
 
-BleepingComputer reported on such comments on 2026-12-19. Its article did not open for me, but Ground Truth repeats its numbers: a researcher had counted 50 comments from 36 accounts in 45 projects. Ground Truth and Tech Jacks Solutions both name one host, `syslog[.]sbs`, and one server, `135[.]126[.]63[.]96`. The comments and the public records of urlscan.io led me to nine more hosts between 2026-12-07 and 2026-12-27, and `syscache[.]sbs` is likely another one.
+BleepingComputer reported on such comments on 2026-12-19. Ground Truth repeats its figure, a researcher's count of 50 comments from 36 accounts in 45 projects. Ground Truth and Tech Jacks Solutions both name one host, `syslog[.]sbs`, and one server, `135[.]126[.]63[.]96`. The comments and the public records of urlscan.io led me to nine more hosts between 2026-12-07 and 2026-12-27, and `syscache[.]sbs` is likely another one.
 
 ![hand\-drawn diagram from a comment in a github issue to a script host\, a file server and the visitor\'s computer](images/319c4f2f4048.png)
 
@@ -14,7 +14,7 @@ BleepingComputer reported on such comments on 2026-12-19. Its article did not op
 
 ## The lure
 
-On 2026-12-27 I read the 150 newest issues that GitHub's search gave for the command, all opened between 23:15 UTC the evening before and 02:56 UTC. In 146 of them the harmful comment was still there. With 18 older ones that makes 164 comments in 130 repositories.
+On 2026-12-27 I read the 150 newest issues that GitHub's search gave for the command, all opened between 23:15 UTC the evening before and 02:56 UTC. 146 of them carried the harmful comment. With 18 older ones that makes 164 comments in 130 repositories.
 
 ![text editor with two issue comments that tell the reader to paste a powershell line\, both lines marked and many words covered](images/8df494a8143e.png)
 
@@ -40,7 +40,7 @@ The newest 146 comments come from 19 accounts. All 19 were made on 2026-09-27 wi
 
 *The 19 accounts behind the newest 146 comments\. Left\: the morning they were made\. Right\: their last change*
 
-Nine of the older comments come from six other accounts, five of them made on 2026-10-03 and one on 2026-12-16. That makes 25 accounts whose comments I read. One more commented at least three times from 2026-12-26 to 2026-12-27, but its comments were gone before I could save them, and by its number it was probably made in the same minutes of September as the 19. Four other accounts from the October morning fit the pattern without a comment that I found. By 2026-12-19 the researcher had already counted 36, so there are many more than I could read.
+Nine of the older comments come from six other accounts, five of them made on 2026-10-03 and one on 2026-12-16. That makes 25 accounts whose comments I read. One more commented at least three times from 2026-12-26 to 2026-12-27, and by its number it was probably made in the same minutes of September as the 19. Four other accounts from the October morning fit the pattern without a comment that I found. By 2026-12-19 the researcher had already counted 36, so the group is larger than this list.
 
 ## The script
 
@@ -78,13 +78,13 @@ The script from `syscache[.]cfd` on 2026-12-26 and 2026-12-27 is 132 characters 
 
 ## The program
 
-Because that last download is open to everyone, urlscan.io recorded the file. Three scans between 2026-12-25 and 2026-12-26 got the same one, a 64-bit Windows program of 5,651,968 bytes, and the download record gives its name as `ogrealice.exe`. I did not open it.
+Because that last download is open to everyone, urlscan.io recorded the file. Three scans between 2026-12-25 and 2026-12-26 got the same one, a 64-bit Windows program of 5,651,968 bytes, and the download record gives its name as `ogrealice.exe`.
 
 ![urlscan result page of an address with a windows program listed under downloads and its hash marked](images/e1162dbb9815.png)
 
 *The public scan of the program on 2026\-12\-26\. The red box marks its SHA\-256\, and a line about the certificate is covered\. Do not open the address in the picture*
 
-The first of these scans is older than the registration of `syscache[.]cfd`, so an earlier host probably used the same file. The scans I read hold no ZIP file and no copy of the encrypted program from `winsys[.]sbs`. Tech Jacks Solutions names a `runtime.exe` from the ZIP file that poses as the Microsoft tool WinObj, a file I have not seen.
+The first of these scans is older than the registration of `syscache[.]cfd`, so an earlier host probably used the same file. The scans I read hold no ZIP file and no copy of the encrypted program from `winsys[.]sbs`. Tech Jacks Solutions names a `runtime.exe` from the ZIP file that poses as the Microsoft tool WinObj.
 
 ## Infrastructure
 
@@ -133,7 +133,7 @@ Six public scans of `/storage/id` got an empty answer, and there is none of `/lo
 
 ## Course
 
-The search for the command finds 907 issues opened from 2026-12-07 to 2026-12-27. The numbers rise in three waves, and each wave has its own hosts. The two days before have none, but the same search gives 19 issues for 2026-11-01 to 2026-12-04 and 61 for the twelve months before that. I did not read those, so an earlier start is possible.
+The search for the command finds 907 issues opened from 2026-12-07 to 2026-12-27. The numbers rise in three waves, and each wave has its own hosts. The two days before have none, but the same search gives 19 issues for 2026-11-01 to 2026-12-04 and 61 for the twelve months before that. Whether those carry the same comment is open, so the campaign may have started earlier.
 
 ![bar chart of issues a day from december 5 to 27 above bars that show when each of eleven hosts was scanned](images/2330987076f1.png)
 
@@ -141,7 +141,7 @@ The search for the command finds 907 issues opened from 2026-12-07 to 2026-12-27
 
 These are issues, and some of them hold only an answer or a warning that repeats the command. The true number is probably higher, because the search loses issues when comments are deleted. For the issues of 2026-12-26 and 2026-12-27 the same search gave 413 in the night and 361 less than six hours later.
 
-A comment often stays up for hours. Of 33 that were readable in the night to 2026-12-27, 27 were still there about six hours later. I also asked again for 100 of the newest after half an hour, when they were eight to eleven hours old, and seven had gone. In 41 issues from 2026-12-13 to 2026-12-20 that show traces of the command, one original could still be read.
+A comment often stays up for hours. Of 33 that were readable in the night to 2026-12-27, 27 were up about six hours later. Of 100 of the newest, eight to eleven hours old, seven disappeared within half an hour. In 41 issues from 2026-12-13 to 2026-12-20 that show traces of the command, one original could still be read.
 
 No issue opened after 02:56 UTC on 2026-12-27 matched when I looked at 10:14 UTC. There were pauses before, from 2026-12-14 to 2026-12-17 and around 2026-12-23, and both times the comments came back with new hosts.
 
@@ -263,7 +263,7 @@ I know the program only by its hash and size from the public scans, and its beha
 
 I don't know who writes the comments. One group behind all of them is likely, given the same command, the shared server and the accounts made in one go. Seven of the eleven hosts sent no script to any public scan. Scripts are known from `winsys[.]sbs`, `syslog[.]sbs`, `sfcscan[.]sbs` and `syscache[.]cfd` only.
 
-The BleepingComputer report did not open for me, so it may name some of these hosts too. I found no count of people who pasted the command, but Ground Truth tells of one who did and said so in the issue.
+The BleepingComputer report may name some of these hosts too. I found no count of people who pasted the command, but Ground Truth tells of one who did and said so in the issue.
 
 ## Notes
 

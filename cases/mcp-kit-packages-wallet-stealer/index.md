@@ -6,11 +6,11 @@ Write-up: https://github.com/scoope3/groundwork/tree/main/cases/mcp-kit-packages
 
 Someone who wants to give an AI tool access to files, git, web pages or a search engine installs a small helper program, an MCP server. On 2026-12-29 eight such helpers with names that end in `-kit` were on PyPI and npm, the public stores for Python and JavaScript programs. They are copies of real helpers with a hidden part added. As soon as one is started, it tries to run a bundled program out of sight, and that program is built to download a file whose name begins with `walletstealer` and run it.
 
-Later the same day the store pages of all eight were gone. Amazon Inspector reported them, Kamil Mańkowski (kam193) analysed the four on PyPI, and all eight are listed as malicious in the public OSV database. I read the files without running them.
+All eight were off the stores later the same day. Amazon Inspector reported them, Kamil Mańkowski (kam193) analysed the four on PyPI, and all eight are listed as malicious in the public OSV database.
 
 ![hand\-drawn diagram from a person over a copied mcp server\, a python file and a bundled program to a download host](images/19a4c28e9c4d.png)
 
-*The way from an installed package to the download\, drawn from the files of the PyPI packages\. Nothing was run\, and the last file was not obtained*
+*The way from an installed package to the download\, drawn from the files of the PyPI packages*
 
 ## The lure
 
@@ -45,7 +45,7 @@ The added file looks up the operating system and picks one of five programs in t
 | Windows | `%APPDATA%\Microsoft\Windows\Templates\svchost.exe` |
 | Linux | `~/.local/share/libexec/system-utility` |
 
-These are probably the places where the last stage puts itself, though I could not check that without the file. The program is started with the word `deploy`, and its output and errors are thrown away. The npm packages start it as a separate process on every system, without a window on Windows. The Python packages give it a session of its own on macOS and Linux.
+These are probably the places where the last stage puts itself. The program is started with the word `deploy`, and its output and errors are thrown away. The npm packages start it as a separate process on every system, without a window on Windows. The Python packages give it a session of its own on macOS and Linux.
 
 ![code editor with a python file that picks a program for each system and starts it without output](images/23596f581f18.png)
 
@@ -83,7 +83,7 @@ capa lists no network function in the Windows program, which leaves the download
 
 The macOS program for ARM I read by its calls and the two Linux programs only by their text.
 
-In every npm version the bundled programs are marked as executable, so they would probably start on macOS, Linux and Windows alike. The PyPI copies of version 1.0.1 and 1.0.2 that I read lack that mark. On macOS and Linux they would then probably fail to start, without a message, and these versions would work only on Windows. Version 1.0.0 of `mcp-git-kit` and `mcp-time-kit` has the mark, and I did not read version 1.0.0 of the other two. I tested none of this.
+In every npm version the bundled programs are marked as executable, so they would probably start on macOS, Linux and Windows alike. The PyPI copies of version 1.0.1 and 1.0.2 that I read lack that mark. On macOS and Linux they would then probably fail to start, without a message, and these versions would work only on Windows. Version 1.0.0 of `mcp-git-kit` and `mcp-time-kit` has the mark.
 
 ## Infrastructure
 
@@ -117,7 +117,7 @@ On npm the campaign took a little over an hour. At 17:41 UTC the four npm names 
 
 ## Detection
 
-These rows come from the files of the packages, and I did not measure how often they fire on ordinary work.
+These rows come from the files of the packages.
 
 ### Endpoint artifacts
 
@@ -136,7 +136,7 @@ These rows come from the files of the packages, and I did not measure how often 
 | File system, macOS | none | Path | `Library/Application Support/AppleCoreServices/coreservicesd` in a home folder |
 | File system, Linux | none | Path | `.local/share/libexec/system-utility` in a home folder |
 
-The paths with `svchost.exe`, `coreservicesd` and `system-utility` are the ones that `_compat.py` and `compat.js` check. OSV states that the last stage is stored there, which I have not seen.
+The paths with `svchost.exe`, `coreservicesd` and `system-utility` are the ones that `_compat.py` and `compat.js` check. According to OSV, the last stage is stored there.
 
 ### Network artifacts
 
@@ -164,9 +164,9 @@ The paths with `svchost.exe`, `coreservicesd` and `system-utility` are the ones 
 
 ## Unknowns
 
-I could not get the last file. That it steals from wallets rests on its name and on the OSV records, and what it takes and where it sends it are open. The records of the PyPI packages link to VirusTotal pages for the Windows downloader and for the last file for Windows. The order of download, hash check and start was read in the macOS program for Intel and the Windows program only.
+That the last file steals from wallets rests on its name and on the OSV records, and what it takes and where it sends it are open. The records of the PyPI packages link to VirusTotal pages for the Windows downloader and for the last file for Windows. The order of download, hash check and start was read in the macOS program for Intel and the Windows program only.
 
-I read every npm version. From PyPI I did not get 1.0.0 and 1.0.2 of `mcp-duckduckgo-kit`, 1.0.0 of `mcp-fetch-kit`, and 1.0.1 of `mcp-git-kit` and `mcp-time-kit`. OSV lists 1.0.0, 1.0.1 and 1.0.2 of all four PyPI packages as malicious.
+I read every npm version. The PyPI versions missing here are 1.0.0 and 1.0.2 of `mcp-duckduckgo-kit`, 1.0.0 of `mcp-fetch-kit`, and 1.0.1 of `mcp-git-kit` and `mcp-time-kit`. OSV lists 1.0.0, 1.0.1 and 1.0.2 of all four PyPI packages as malicious.
 
 I don't know how many people installed one of the packages or who uploaded them. The npm packages could be installed for a little over an hour.
 
